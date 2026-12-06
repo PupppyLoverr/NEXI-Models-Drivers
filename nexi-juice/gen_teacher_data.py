@@ -41,7 +41,7 @@ BRIEFS = [
     "A homepage for an architecture studio doing radical adaptive reuse.",
 ]
 
-PROMPT = """You are a world-class design director. Given this client brief, produce a design direction spec as JSON.
+PROMPT = """You are a world-class design director. Do not deliberate or explain — output the JSON object immediately. Given this client brief, produce a design direction spec as JSON.
 
 BRIEF: {brief}
 
@@ -69,7 +69,7 @@ def main():
         t0 = time.time()
         r = llm.create_chat_completion(
             [{"role": "user", "content": PROMPT.format(brief=brief, schema=SPEC_SCHEMA)}],
-            temperature=0.4, max_tokens=1000)
+            temperature=0.4, max_tokens=800)
         txt = r["choices"][0]["message"]["content"]
         # extract last json object
         import re
