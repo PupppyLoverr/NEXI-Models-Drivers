@@ -51,10 +51,10 @@ class SdTurboEngine:
                                AutoPipelineForText2Image)
         self._p = AutoPipelineForText2Image.from_pretrained(
             model_id or self.MODEL_ID, torch_dtype=torch.float32,
-            variant="fp32", safety_checker=None,
+            safety_checker=None,
             requires_safety_checker=False)
         self._p.set_progress_bar_config(disable=True)
-        self._i2i = AutoPipelineForImage2Image(**self._p.components)
+        self._i2i = AutoPipelineForImage2Image.from_pipe(self._p)
         self._i2i.set_progress_bar_config(disable=True)
 
     def generate(self, prompt: str, steps: int = 1, size: int = 512,

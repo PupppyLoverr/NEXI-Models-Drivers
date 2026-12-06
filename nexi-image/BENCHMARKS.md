@@ -50,3 +50,13 @@ under CPU contention).
 - DPMSolverMultistep, 10 steps: 161.9 s — not faster, solver overhead/step.
 Verdict: 15 steps is the floor for this checkpoint. Real speed needs a
 distilled model (sd-turbo class) or GPU offload — documented, not shipped.
+
+## sd-turbo measured (2026-12-06, CPU, fp32, uncontended)
+
+| metric | sd-turbo 1-step | bk-sdm (previous) |
+|---|---|---|
+| time per 512px image | **11.3 s** | minutes |
+| steps | 1 | 15-25 |
+| quality | coherent, photographic (see demo/image/bench_*.png) | weaker |
+
+`stabilityai/sd-turbo` at 1 step is the new default engine — ~10-20x faster on CPU with better quality. Engine selection: `ENGINES["sd-turbo"]` in nexi_image/engine.py. Raw bench: nexi-image/results/.
