@@ -80,3 +80,14 @@ Update (same day, measured on-process): Q2_K_XL steady RSS **9.6 GB** (2k ctx),
 load peak 12.5 GB. The community "6-8 GB RAM" claim is optimistic —
 realistically 10-12 GB with context. IQ2_XXS (7.0 GB file) would land ~8 GB
 steady. Quality spot-checks pass at temperature 0 (capital + math correct).
+
+## UD-IQ2_XXS measured (2026-12-06, this machine, uncontended)
+
+| metric | IQ2_XXS | Q3_K_XL (prev. recommended) |
+|---|---|---|
+| file size | 8.49 GB | 13.6 GB |
+| peak RSS | **9.01 GB** | 14.77 GB |
+| speed | **4.72 tok/s** | 3.3 tok/s |
+| correctness spot-checks | 3/3 pass | pass |
+
+IQ2_XXS is now the **recommended build**: faster AND smaller, reasoning behavior intact on spot checks (raw outputs in `bench_iq2_xxs.json`). The "6-8 GB RAM" community claim measures at 9 GB RSS in practice with context — still a 5.8 GB reduction vs Q3_K_XL. Caveat: spot-checks only; full quality-parity eval on the 12-task suite is open.

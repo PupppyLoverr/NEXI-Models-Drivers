@@ -1,0 +1,29 @@
+{
+ "gguf": "/home/ubuntu/.cache/huggingface/hub/models--unsloth--Inkling-2-Mini-GGUF/snapshots/8078d149286eec7193795413b9e0643da6d11fa1/Inkling-2-Mini-UD-IQ2_XXS.gguf",
+ "file_gb": 8.49,
+ "load_s": 1.2,
+ "load_rss_gb": 8.85,
+ "peak_rss_gb": 9.01,
+ "checks": [
+  {
+   "prompt": "What is the capital of France? Answer in",
+   "pass": true,
+   "output": "The user asks: What is the capital of France? Answer in one word. Need answer one word. Capital of France is Paris. Need final only one word. Ensure no extra punctuation? One word: Paris.Paris",
+   "tok_s": 4.95
+  },
+  {
+   "prompt": "What is 17 + 25? Answer with just the nu",
+   "pass": true,
+   "output": "The user asks a simple arithmetic question: 17 + 25. 17 + 25 = 42. They want just the number. Need answer only number. Ensure no extra text. Final should be just 42.42",
+   "tok_s": 4.49
+  },
+  {
+   "prompt": "Write a one-line Python function that re",
+   "pass": true,
+   "output": "The user wants a one-line Python function that returns the square of x. This is a simple coding request. I should provide a concise answer.\n\nA one-line function: `def square(x): return x * x` or `def ",
+   "tok_s": 4.72
+  }
+ ],
+ "pass_rate": 1.0,
+ "avg_tok_s": 4.72
+}
