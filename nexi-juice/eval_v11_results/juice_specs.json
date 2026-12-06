@@ -1,0 +1,102 @@
+[
+ {
+  "brief": "Landing page for a mobile app that teaches sight-reading to piano students with daily five-minute drills",
+  "spec": {
+   "concept": "The Daily Sheet - a quiet, confident page that shows progress, not the app.",
+   "palette": [
+    "#FAF9F4",
+    "#2A221A",
+    "#D94A1A",
+    "#7A8B55"
+   ],
+   "typography": "Display: Space Grotesk. Body: Inter.",
+   "layout_archetype": "A big centered hero with a live-looking sheet preview, then a tiny strip showing daily drills completed",
+   "motion": "A subtle rising-brief-line in the hero",
+   "signature_element": "A live-looking five-minute drill preview with highlighted correct notes"
+  },
+  "raw": "{\n \"concept\": \"The Daily Sheet - a quiet, confident page that shows progress, not the app.\",\n \"palette\": [\n  \"#FAF9F4\",\n  \"#2A221A\",\n  \"#D94A1A\",\n  \"#7A8B55\"\n ],\n \"typography\": \"Display: Space Grotesk. Body: Inter.\",\n \"layout_archetype\": \"A big centered hero with a live-looking sheet preview, then a tiny strip showing daily drills completed\", \"motion\": \"A subtle rising-brief-line in the hero\", \"signature_element\": \"A live-looking five-minute drill preview with highlighted correct notes\"}\n}",
+  "valid_json": true
+ },
+ {
+  "brief": "Homepage for a third-generation locksmith shop offering 24/7 emergency callouts",
+  "spec": {
+   "concept": "Trust over panic. A calm, professional page that turns the emergency into a solved problem.",
+   "palette": [
+    "#1A2E1A  - primary dark slate",
+    "#F4F1EA  - off-white background",
+    "#D95E1A  - warning red (only for the emergency badge)",
+    "#2F8A6B  - success green"
+   ],
+   "motion": "A slow-rolling hero with a lock-icon that pulses on scroll. Subtle fade-in on sections.",
+   "motion_of_objects": "The lock icon animates first; other elements react with a 160% delay",
+   "motion_of_text": "No jitter; a steady rhythm (1800ms word spacing)",
+   "motion_of_sections": [
+    "hero (entrance)",
+    "the_problem (tilted card)",
+    "the_solution (straight card)",
+    "trust_badge (pulsing pulse)"
+   ],
+   "typography": "Display: Space Grotesk. Body: Inter. Weight range 1-5.",
+   "motion_style": "Professional technical animation \u2014 not flashy",
+   "anti_motion": [
+    "flash",
+    "jumping elements",
+    "random splashes"
+   ]
+  },
+  "raw": "{\n \"concept\": \"Trust over panic. A calm, professional page that turns the emergency into a solved problem.\",\n \"palette\": [\n  \"#1A2E1A  - primary dark slate\",\n  \"#F4F1EA  - off-white background\",\n  \"#D95E1A  - warning red (only for the emergency badge)\",\n  \"#2F8A6B  - success green\"\n ],\n \"motion\": \"A slow-rolling hero with a lock-icon that pulses on scroll. Subtle fade-in on sections.\",\n \"motion_of_objects\": \"The lock icon animates first; other elements react with a 160% delay\",\n \"motion_of_text\": \"No jitter; a steady rhythm (1800ms word spacing)\",\n \"motion_of_sections\": [\n  \"hero (entrance)\",\n  \"the_problem (tilted card)\",\n  \"the_solution (straight card)\",\n  \"trust_badge (pulsing pulse)\"\n ],\n \"typography\": \"Display: Space Grotesk. Body: Inter. Weight range 1-5.\",\n \"motion_style\": \"Professional technical animation \u2014 not flashy\",\n \"anti_motion\": [\n  \"flash\",\n  \"jumping elements\",\n  \"random splashes\"\n]\n}",
+  "valid_json": true
+ },
+ {
+  "brief": "Landing page for a cooperative grocery store that sources everything within 100 miles",
+  "spec": {
+   "concept": "The Local Ledger - a transparent, community-focused page that shows where your groceries come from.",
+   "palette": [
+    "#1A4D2B",
+    "#F8F5E8",
+    "#D9BB6A",
+    "#2F5A30"
+   ],
+   "typography": "Display: Fraunces. Body: Inter.",
+   "layout_archetype": "Split-hero with a live-feeling inventory feed",
+   "motion": "Scroll-triggered item reveal; a live-clock in the header",
+   "signature_element": "A live-feel inventory feed with real-looking timestamps",
+   "anti_patterns": [
+    "stock-photo gallery",
+    "corporate orange",
+    "generic e-commerce hero"
+   ]
+  },
+  "raw": "{\n \"concept\": \"The Local Ledger - a transparent, community-focused page that shows where your groceries come from.\",\n \"palette\": [\n  \"#1A4D2B\",\n  \"#F8F5E8\",\n  \"#D9BB6A\",\n  \"#2F5A30\"\n],\n \"typography\": \"Display: Fraunces. Body: Inter.\",\n \"layout_archetype\": \"Split-hero with a live-feeling inventory feed\",\n \"motion\": \"Scroll-triggered item reveal; a live-clock in the header\",\n \"signature_element\": \"A live-feel inventory feed with real-looking timestamps\",\n \"anti_patterns\": [\n  \"stock-photo gallery\",\n  \"corporate orange\",\n  \"generic e-commerce hero\"\n]\n}",
+  "valid_json": true
+ },
+ {
+  "brief": "Portfolio site for a wedding photographer who shoots only film, no digital",
+  "spec": null,
+  "raw": "{\n \"concept\": \"The Dark Room - a studio-fey page that feels like a real wedding darkroom\",\n \"palette\": [\n  \"#0B0B0A\",\n  \" \"#F4EFE5\",\n  \"#7A4A2E\",\n  \"#2A2A20\"\n ],\n \"typography\": \"Display: Space Grotesk. Body: JetBrains Mono.\",\n \"layout_archetype\": \"Asymmetric editorial with a large hero and a gallery that leads the flow\",\n \"motion\": \"Slow reveal on scroll, a single accent pulse on the portfolio\",\n \"signature_element\": \"A carousel of the wedding darkroom images with the photo credited in monospace\",\n \"anti_patterns\": [\n  \"gradient blobs\",\n  \"glassmary\",\n  \"generic hero\"\n ]\n}",
+  "valid_json": false
+ },
+ {
+  "brief": "Booking page for a floating sauna moored on a city harbor, with winter plunge sessions",
+  "spec": {
+   "concept": "A warm, amber-tinged photojournalism spread \u2014 the sauna as the subject, the harbor as the frame.",
+   "palette": [
+    "#0A1F1E",
+    "#EFE6D0",
+    "#CF7A3B",
+    "#2A3F2B"
+   ],
+   "typography": "Display: Cormorant G1. Body: DM Sans.",
+   "layout_archetype": "Long-scroll single-image spread with a hero, a two-column info section, and a limited-catalog gallery",
+   "motion": "Image parallax; a warm glow that pulses on scroll",
+   "signature_element": "A single large photo of the sauna in the harbor, tilted just to the left of center",
+   "anti_patterns": [
+    "blue trust signals",
+    "gradient buttons",
+    "grid of 8+ products"
+   ]
+  },
+  "raw": "{\n \"concept\": \"A warm, amber-tinged photojournalism spread \u2014 the sauna as the subject, the harbor as the frame.\",\n \"palette\": [\n  \"#0A1F1E\",\n  \"#EFE6D0\",\n  \"#CF7A3B\",\n  \"#2A3F2B\"\n ],\n \"typography\": \"Display: Cormorant G1. Body: DM Sans.\",\n \"layout_archetype\": \"Long-scroll single-image spread with a hero, a two-column info section, and a limited-catalog gallery\",\n \"motion\": \"Image parallax; a warm glow that pulses on scroll\",\n \"signature_element\": \"A single large photo of the sauna in the harbor, tilted just to the left of center\",\n \"anti_patterns\": [\n  \"blue trust signals\",\n  \"gradient buttons\",\n  \"grid of 8+ products\"\n]\n}",
+  "valid_json": true
+ }
+]
