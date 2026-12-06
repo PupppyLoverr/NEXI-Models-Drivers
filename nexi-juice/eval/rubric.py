@@ -86,7 +86,7 @@ def score_page(html):
         aa = sum(1 for r in rates if r >= 4.5)/len(rates)
         checks['contrast_aa'] = (aa, f'{aa*100:.0f}% of {len(rates)} pairs pass AA')
     else:
-        checks['contrast_aa'] = (0.5, 'no explicit color+background pairs to test')
+        checks['contrast_aa'] = (0.2, 'no explicit color+background pairs to test')
 
     # palette cohesion: distinct saturated hues
     cols = hex_colors(css)
@@ -128,6 +128,16 @@ def score_page(html):
     if low.count('unlock') + low.count('supercharge') + low.count('elevate') + low.count('delve') >= 2: tells.append('ai-copy-cliches')
     if re.search(r'backdrop-filter\s*:\s*blur', css) and 'glass' in low: tells.append('glassmorphism-cliche')
     checks['no_slop_cliches'] = (0.0 if len(tells) >= 2 else 0.5 if tells else 1.0, f'tells: {tells}' if tells else 'no slop tells')
+
+    # substance gate: a page with little copy or almost no CSS cannot earn
+    # vacuous credit for "absence of bad things" — quality is unverifiable.
+    insubstantial = wc < 60 or len(css.strip()) < 200
+    if insubstantial:
+        for k in ('fonts_count', 'no_lorem', 'no_slop_cliches', 'contrast_aa',
+                  'radius_consistency', 'spacing_scale', 'type_hierarchy',
+                  'palette_cohesion'):
+            v, note = checks[k]
+            checks[k] = (0.0, note + ' [zeroed: insubstantial page]')
 
     weights = {'fonts_count': 8, 'type_hierarchy': 12, 'spacing_scale': 12, 'contrast_aa': 12,
                'palette_cohesion': 10, 'radius_consistency': 6, 'no_lorem': 10,
