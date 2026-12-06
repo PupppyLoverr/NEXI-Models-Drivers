@@ -27,12 +27,18 @@ def main():
     llm = Llama(model_path=gguf, n_ctx=2048, n_threads=7, verbose=False)
     specs = []
     for brief in EVAL_BRIEFS:
-        r = llm.create_chat_completion([{"role": "user", "content": PROMPT.format(brief=brief)}],
-                                       temperature=0.5, max_tokens=900)
-        txt = r["choices"][0]["message"]["content"]
-        spec = extract_json(txt)
-        specs.append({"brief": brief, "spec": spec, "raw": txt, "valid_json": spec is not None})
-        print(f"spec {len(specs)}/{len(EVAL_BRIEFS)} valid={spec is not None}", flush=True)
+        spec, txt, tries = None, "", 0
+        for temp in (0.5, 0.7, 0.9, 0.4):
+            tries += 1
+            r = llm.create_chat_completion([{"role": "user", "content": PROMPT.format(brief=brief)}],
+                                           temperature=temp, max_tokens=900)
+            txt = r["choices"][0]["message"]["content"]
+            cand = extract_json(txt)
+            if cand and isinstance(cand, dict) and len(cand) >= 3 and cand.get("palette") and cand.get("concept"):
+                spec = cand
+                break
+        specs.append({"brief": brief, "spec": spec, "raw": txt, "valid_json": spec is not None, "attempts": tries})
+        print(f"spec {len(specs)}/{len(EVAL_BRIEFS)} valid={spec is not None} tries={tries}", flush=True)
     json.dump(specs, open(f"{outdir}/juice_specs.json", "w"), indent=1)
     print(f"wrote {outdir}/juice_specs.json")
 

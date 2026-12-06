@@ -15,13 +15,13 @@ BRIEF: {brief}
 DESIGN SPEC (follow exactly — palette, fonts, spacing, copy hooks):
 {json.dumps(spec, indent=1)}
 
-Rules: one HTML file, embedded <style>, no external assets, real copy throughout, semantic tags. Output ONLY the html."""
+Rules: one HTML file, ALL styling in one embedded <style> block in <head> — absolutely NO external assets, NO <link> tags, NO google fonts or any CDN (use system font stacks like Georgia/Helvetica/monospace with fallbacks), real copy throughout, semantic tags, reasonable length (finish the page within budget — prefer complete-and-focused over long-and-truncated). Output ONLY the html, starting with <html>."""
     else:
         p = f"""Build a complete single-file HTML page for this brief.
 
 BRIEF: {brief}
 
-Rules: one HTML file, embedded <style>, no external assets, real copy throughout, semantic tags. Output ONLY the html."""
+Rules: one HTML file, ALL styling in one embedded <style> block in <head> — absolutely NO external assets, NO <link> tags, NO google fonts or any CDN (use system font stacks like Georgia/Helvetica/monospace with fallbacks), real copy throughout, semantic tags, reasonable length (finish the page within budget — prefer complete-and-focused over long-and-truncated). Output ONLY the html, starting with <html>."""
     r = llm.create_chat_completion([{"role": "user", "content": p}], temperature=0.3, max_tokens=max_tokens)
     txt = r["choices"][0]["message"]["content"]
     txt = re.sub(r'^\s*```(?:html)?\s*', '', txt)
