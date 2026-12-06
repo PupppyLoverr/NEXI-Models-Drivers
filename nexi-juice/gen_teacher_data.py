@@ -69,7 +69,7 @@ def main():
         t0 = time.time()
         r = llm.create_chat_completion(
             [{"role": "user", "content": PROMPT.format(brief=brief, schema=SPEC_SCHEMA)}],
-            temperature=0.4, max_tokens=1400)
+            temperature=0.4, max_tokens=1000)
         txt = r["choices"][0]["message"]["content"]
         # extract last json object
         import re
