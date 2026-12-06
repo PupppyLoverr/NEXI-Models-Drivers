@@ -6,10 +6,10 @@ import sys, json, re
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 from gen_teacher_data import BRIEFS
 
-EXAMPLE = """BRIEF: Neighborhood coffee roaster with weekly cupping sessions
+EXAMPLE = """BRIEF: Vintage bicycle restoration workshop run by two retired frame builders
 
 SPEC:
-{"concept": "The Quiet Desk — a warm, editorial page that feels like a well-set printed menu: generous margins, ink-on-paper contrast, one confident accent", "palette": ["#1A1410", "#E8DCC8", "#C97B4A", "#3D2E22"], "typography": {"display": "Georgia serif at 56px+ for headlines, tight tracking", "body": "Helvetica system stack 16-18px, 1.6 line height"}, "spacing": "8pt grid, section padding 96px, card gaps 24px", "copy_hooks": ["Roast dates printed on every bag", "Cupping every Saturday 9am"], "signature_elements": ["torn-paper edge divider", "roast-date stamp in mono type"], "anti_patterns": ["no gradients", "no stock-photo hero", "no lorem ipsum"]}
+{"concept": "The Workshop Ledger — a warm, editorial page that feels like a well-kept service logbook: generous margins, ink-on-paper contrast, one confident accent", "palette": ["#1A1410", "#E8DCC8", "#C97B4A", "#3D2E22"], "typography": {"display": "Georgia serif at 56px+ for headlines, tight tracking", "body": "Helvetica system stack 16-18px, 1.6 line height"}, "spacing": "8pt grid, section padding 96px, card gaps 24px", "copy_hooks": ["Every bike photographed before and after", "Service logbook handed over with the keys"], "signature_elements": ["ledger-line ruled dividers", "serial-number stamp in mono type"], "anti_patterns": ["no gradients", "no stock-photo hero", "no lorem ipsum"]}
 
 PAGE:
 <html>
@@ -30,14 +30,14 @@ h2 { font-family: Georgia, serif; font-size: 34px; margin: 0 0 16px; }
 </style>
 </head>
 <body>
-<section class="hero"><h1>Roasted Thursday. On your shelf Friday.</h1><p class="stamp">ROAST DATE: THIS WEEK</p><p>Every bag carries its roast date in mono type, because freshness is the whole point. Small lots, single origin, never more than nine days off the roaster.</p></section>
-<section class="section"><h2>Saturday cupping, 9am sharp</h2><p>Bring nothing. We line up three roasts, two grind sizes, and one strong opinion. You leave knowing what you actually like, not what the bag told you to like.</p>
+<section class="hero"><h1>Ridden fifty years. Ready for fifty more.</h1><p class="stamp">SERIAL NO: VERIFIED</p><p>Every frame is photographed the day it arrives and the day it leaves. You get the logbook with the keys — every part, every torque spec, every scratch we did not hide.</p></section>
+<section class="section"><h2>Open bench, first Saturday</h2><p>Bring your bike. We put it on the stand, tell you what it needs and what it does not, and charge nothing for the verdict.</p>
 <div class="cards">
-<div class="card"><h3>Single origin</h3><p>One farm, one lot, one harvest window. The label names the farmer because the farmer did the work.</p></div>
-<div class="card"><h3>Nine-day rule</h3><p>If a bag sits longer than nine days it goes to the cupping table, never the shelf.</p></div>
-<div class="card"><h3>Trade straight</h3><p>Pricing printed per kilo, farmgate and retail side by side. No mystery math.</p></div>
+<div class="card"><h3>Period correct</h3><p>Original parts sourced or restored, never modern replicas unless you ask. Patina kept where it tells the story.</p></div>
+<div class="card"><h3>Two-mechanic rule</h3><p>Nothing leaves the shop until both of us have ridden it. If we would not ride it, you do not pay for it.</p></div>
+<div class="card"><h3>Priced in the open</h3><p>Every job quoted line by line before we touch a bolt. The invoice matches the quote or we eat the difference.</p></div>
 </div></section>
-<footer class="footer">OPEN MON-SAT 7-4 — CUPPING SAT 9AM — ROAST DATES ON EVERY BAG</footer>
+<footer class="footer">OPEN TUE-SAT 8-5 — OPEN BENCH FIRST SATURDAY — LOGBOOK WITH EVERY BIKE</footer>
 </body>
 </html>
 
@@ -62,12 +62,18 @@ def valid_spec(s):
     return (isinstance(s, dict) and len(s) >= 4 and s.get("concept") and len(str(s.get("concept"))) > 40
             and s.get("palette") and len([c for c in s["palette"] if re.match(r"^#[0-9a-fA-F]{6}$", str(c))]) >= 3)
 
+EXEMPLAR_PAGE = EXAMPLE[EXAMPLE.index("PAGE:"):EXAMPLE.index("\n\nBRIEF: {brief}")]
+def _ngrams(text, n=6):
+    w = re.sub(r"<[^>]+>|\s+", " ", re.sub(r"<style>.*?</style>", "", text, flags=re.S)).lower().split()
+    return set(tuple(w[i:i+n]) for i in range(len(w)-n+1))
+EXEMPLAR_NGRAMS = _ngrams(EXEMPLAR_PAGE)
 def valid_page(html):
     if not html or "</html>" not in html: return False
     if "<style>" not in html or "css goes here" in html.lower(): return False
     css = re.search(r"<style>(.*?)</style>", html, re.S)
     if not css or len(css.group(1).strip()) < 300: return False
     text = re.sub(r"<[^>]+>|\\s+", " ", re.sub(r"<style>.*?</style>", "", html, flags=re.S))
+    if len(_ngrams(html) & EXEMPLAR_NGRAMS) > 0: return False
     return len(text.split()) >= 60 and "fonts.googleapis" not in html and "<link" not in html
 
 def main():
