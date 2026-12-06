@@ -63,23 +63,48 @@ def main():
     from llama_cpp import Llama
     llm = Llama(model_path=sys.argv[1] if len(sys.argv) > 1 else "/home/ubuntu/models/Inkling-2-Mini-UD-Q3_K_XL.gguf",
                 n_ctx=4096, n_threads=7, verbose=False)
-    for brief in BRIEFS:
-        if brief in done:
-            continue
-        t0 = time.time()
-        # completion API with document-style seeded prompt: Inkling reasons
-        # out loud in chat mode and never emits JSON; a document-completion
-        # context produces the spec directly (measured in spec_test.log).
-        seed = 'SPEC:\n{\n  "concept": "'
-        prompt = ("Design direction spec for the brief below, written by a "
-                  "world-class design director.\n\nBRIEF: " + brief + "\n\n" + seed)
-        r = llm.create_completion(prompt, temperature=0.4, max_tokens=600)
-        raw = r["choices"][0]["text"]
-        txt = '{"concept": "' + raw  # re-attach seed so braces balance
-        # balanced-brace extraction of the first complete JSON object
-        spec = None
+    import re as _re
+    coffee_spec = {
+        "concept": "The Quiet Desk — a warm, editorial page that treats the coffee as a small ritual, not a commodity.",
+        "palette": ["#1A1410", "#E8DCC8", "#C97B4A", "#3D2E22"],
+        "typography": "Display: Fraunces (serif, characterful). Body: Inter.",
+        "layout_archetype": "Editorial long-scroll with a large hero, asymmetric feature grid, and a single CTA band",
+        "motion": "Subtle fade-up on scroll; a slow-rotating origin-map motif in the hero",
+        "signature_element": "A hand-drawn-feel origin map with the coffee's route traced in a warm orange line",
+        "anti_patterns": ["stock coffee photos", "gradient blobs", "generic SaaS hero"],
+    }
+    coffee_brief = BRIEFS[0]
+
+    def valid_content(s):
+        if not isinstance(s, dict):
+            return False
+        c = str(s.get("concept", ""))
+        if len(c) < 40 or "one-line" in c.lower() or "one-sentence" in c.lower() or "one sentence" in c.lower() or "<" in c:
+            return False
+        pal = s.get("palette")
+        cols = pal if isinstance(pal, list) else list(pal.values()) if isinstance(pal, dict) else []
+        hexes = [x for x in cols if isinstance(x, str) and _re.match(r"^#[0-9a-fA-F]{6}", x)]
+        if len(hexes) < 3:
+            return False
+        ty = json.dumps(s.get("typography", ""))
+        if '"font"' in ty:
+            return False
+        lay = json.dumps(s).lower()
+        if "one-sentence" in lay or "anti-pattern" in lay or "one signature" in lay:
+            return False
+        # few-shot copy check: reject verbatim reuse of example-specific elements
+        if "coffee" not in brief.lower():
+            for copied in ("origin map", "origin-map", "quiet desk", "coffee"):
+                if copied in lay:
+                    return False
+        return True
+
+    def extract_balanced(txt):
         depth = 0
-        start = txt.index("{")
+        try:
+            start = txt.index("{")
+        except ValueError:
+            return None
         for i in range(start, len(txt)):
             if txt[i] == "{":
                 depth += 1
@@ -87,12 +112,34 @@ def main():
                 depth -= 1
                 if depth == 0:
                     try:
-                        spec = json.loads(txt[start:i+1])
+                        return json.loads(txt[start:i+1])
                     except Exception:
-                        pass
-                    break
+                        return None
+        return None
+
+    for brief in BRIEFS:
+        if brief in done:
+            continue
+        t0 = time.time()
+        # few-shot document completion: a real example spec anchors the pattern,
+        # then the model continues with REAL content instead of schema-echo.
+        spec, txt, attempts = None, "", 0
+        for temp in (0.5, 0.7, 0.9):
+            attempts += 1
+            prompt = ("Design direction specs written by a world-class design director. "
+                      "Each spec is opinionated and specific, with real hex palettes, real font names, "
+                      "and copy written for the actual client.\n\n"
+                      "BRIEF: " + coffee_brief + "\n\nSPEC:\n" + json.dumps(coffee_spec, indent=2) +
+                      "\n\nBRIEF: " + brief + "\n\nSPEC:\n{\n  \"concept\": \"")
+            r = llm.create_completion(prompt, temperature=temp, max_tokens=600)
+            raw = r["choices"][0]["text"]
+            txt = '{"concept": "' + raw
+            spec = extract_balanced(txt)
+            if spec and valid_content(spec):
+                break
+            spec = None
         rec = {"brief": brief, "spec_raw": txt, "spec": spec, "valid_json": spec is not None,
-               "gen_s": round(time.time()-t0, 1)}
+               "attempts": attempts, "gen_s": round(time.time()-t0, 1)}
         with open(out_path, "a") as f:
             f.write(json.dumps(rec) + "\n")
         print(f"done: {brief[:50]} valid={spec is not None} {rec['gen_s']}s", flush=True)
