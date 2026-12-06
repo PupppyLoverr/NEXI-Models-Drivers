@@ -1,0 +1,527 @@
+[
+ {
+  "brief": "Landing page for a mobile app that teaches sight-reading to piano students with daily five-minute drills",
+  "base": {
+   "score": 62.3,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "4 families: ['arial', 'georgia', 'helvetica', 'helvetica neue']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [40.0, 28.8], ratio 1.39"
+    },
+    "spacing_scale": {
+     "score": 0.44,
+     "note": "44% of 9 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "0% of 3 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "2 distinct saturated colors, 6 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.5,
+     "note": "85 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "html": "/home/ubuntu/juice_eval_v12/page_base_0.html",
+   "png": "/home/ubuntu/juice_eval_v12/shot_base_0.png"
+  },
+  "juice": {
+   "score": 0.6,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "0 families: [] [zeroed: insubstantial page]"
+    },
+    "type_hierarchy": {
+     "score": 0.0,
+     "note": "insufficient heading styles found [zeroed: insubstantial page]"
+    },
+    "spacing_scale": {
+     "score": 0.0,
+     "note": "few explicit spacing values [zeroed: insubstantial page]"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "no explicit color+background pairs to test [zeroed: insubstantial page]"
+    },
+    "palette_cohesion": {
+     "score": 0.0,
+     "note": "0 distinct saturated colors, 0 total refs [zeroed: insubstantial page]"
+    },
+    "radius_consistency": {
+     "score": 0.0,
+     "note": "no radii (acceptable) [zeroed: insubstantial page]"
+    },
+    "no_lorem": {
+     "score": 0.0,
+     "note": "clean [zeroed: insubstantial page]"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.1,
+     "note": "20 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 0.0,
+     "note": "no slop tells [zeroed: insubstantial page]"
+    }
+   },
+   "html": "/home/ubuntu/juice_eval_v12/page_juice_0.html",
+   "png": "/home/ubuntu/juice_eval_v12/shot_juice_0.png"
+  }
+ },
+ {
+  "brief": "Homepage for a third-generation locksmith shop offering 24/7 emergency callouts",
+  "base": {
+   "score": 68.4,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 0.4,
+     "note": "sizes [40.0, 32.0], ratio 1.25"
+    },
+    "spacing_scale": {
+     "score": 0.3,
+     "note": "few explicit spacing values"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "0% of 5 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "3 distinct saturated colors, 5 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "2 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 1.0,
+     "note": "nav/links present"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "120 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "html": "/home/ubuntu/juice_eval_v12/page_base_1.html",
+   "png": "/home/ubuntu/juice_eval_v12/shot_base_1.png"
+  },
+  "juice": {
+   "score": 67.1,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['inter', 'segoe ui', 'tahoma']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [40.0, 28.8], ratio 1.39"
+    },
+    "spacing_scale": {
+     "score": 0.92,
+     "note": "92% of 12 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 0.43,
+     "note": "43% of 7 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "3 distinct saturated colors, 13 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "2 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.5,
+     "note": "91 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "html": "/home/ubuntu/juice_eval_v12/page_juice_1.html",
+   "png": "/home/ubuntu/juice_eval_v12/shot_juice_1.png"
+  }
+ },
+ {
+  "brief": "Landing page for a cooperative grocery store that sources everything within 100 miles",
+  "base": {
+   "score": 70.6,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [40.0, 28.8], ratio 1.39"
+    },
+    "spacing_scale": {
+     "score": 0.5,
+     "note": "50% of 4 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 0.2,
+     "note": "no explicit color+background pairs to test"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "0 distinct saturated colors, 3 total refs"
+    },
+    "radius_consistency": {
+     "score": 0.7,
+     "note": "no radii (acceptable)"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "134 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "html": "/home/ubuntu/juice_eval_v12/page_base_2.html",
+   "png": "/home/ubuntu/juice_eval_v12/shot_base_2.png"
+  },
+  "juice": {
+   "score": 76.5,
+   "checks": {
+    "fonts_count": {
+     "score": 1.0,
+     "note": "2 families: ['fraunces', 'georgia']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [48.0, 40.0, 19.2], ratio 2.50"
+    },
+    "spacing_scale": {
+     "score": 0.53,
+     "note": "53% of 17 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 0.43,
+     "note": "43% of 7 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "3 distinct saturated colors, 15 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.5,
+     "note": "78 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "html": "/home/ubuntu/juice_eval_v12/page_juice_2.html",
+   "png": "/home/ubuntu/juice_eval_v12/shot_juice_2.png"
+  }
+ },
+ {
+  "brief": "Portfolio site for a wedding photographer who shoots only film, no digital",
+  "base": {
+   "score": 55.8,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "4 families: ['arial', 'georgia', 'helvetica', 'helvetica neue']"
+    },
+    "type_hierarchy": {
+     "score": 0.3,
+     "note": "insufficient heading styles found"
+    },
+    "spacing_scale": {
+     "score": 0.5,
+     "note": "50% of 6 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "0% of 52 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 53 total refs"
+    },
+    "radius_consistency": {
+     "score": 0.7,
+     "note": "no radii (acceptable)"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "146 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "html": "/home/ubuntu/juice_eval_v12/page_base_3.html",
+   "png": "/home/ubuntu/juice_eval_v12/shot_base_3.png"
+  },
+  "juice": {
+   "score": 0.6,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "4 families: ['arial', 'georgia', 'helvetica', 'helvetica neue'] [zeroed: insubstantial page]"
+    },
+    "type_hierarchy": {
+     "score": 0.0,
+     "note": "sizes [48.0, 36.0], ratio 1.33 [zeroed: insubstantial page]"
+    },
+    "spacing_scale": {
+     "score": 0.0,
+     "note": "80% of 10 spacing values on 4px grid [zeroed: insubstantial page]"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "17% of 6 pairs pass AA [zeroed: insubstantial page]"
+    },
+    "palette_cohesion": {
+     "score": 0.0,
+     "note": "2 distinct saturated colors, 9 total refs [zeroed: insubstantial page]"
+    },
+    "radius_consistency": {
+     "score": 0.0,
+     "note": "1 distinct radii [zeroed: insubstantial page]"
+    },
+    "no_lorem": {
+     "score": 0.0,
+     "note": "clean [zeroed: insubstantial page]"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.1,
+     "note": "30 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 0.0,
+     "note": "no slop tells [zeroed: insubstantial page]"
+    }
+   },
+   "html": "/home/ubuntu/juice_eval_v12/page_juice_3.html",
+   "png": "/home/ubuntu/juice_eval_v12/shot_juice_3.png"
+  }
+ },
+ {
+  "brief": "Booking page for a floating sauna moored on a city harbor, with winter plunge sessions",
+  "base": {
+   "score": 10.6,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "3 families: ['arial', 'georgia', 'helvetica'] [zeroed: insubstantial page]"
+    },
+    "type_hierarchy": {
+     "score": 0.0,
+     "note": "insufficient heading styles found [zeroed: insubstantial page]"
+    },
+    "spacing_scale": {
+     "score": 0.0,
+     "note": "27% of 11 spacing values on 4px grid [zeroed: insubstantial page]"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "0% of 4 pairs pass AA [zeroed: insubstantial page]"
+    },
+    "palette_cohesion": {
+     "score": 0.0,
+     "note": "2 distinct saturated colors, 6 total refs [zeroed: insubstantial page]"
+    },
+    "radius_consistency": {
+     "score": 0.0,
+     "note": "2 distinct radii [zeroed: insubstantial page]"
+    },
+    "no_lorem": {
+     "score": 0.0,
+     "note": "clean [zeroed: insubstantial page]"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.1,
+     "note": "50 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 0.0,
+     "note": "no slop tells [zeroed: insubstantial page]"
+    }
+   },
+   "html": "/home/ubuntu/juice_eval_v12/page_base_4.html",
+   "png": "/home/ubuntu/juice_eval_v12/shot_base_4.png"
+  },
+  "juice": {
+   "score": 6.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "0 families: [] [zeroed: insubstantial page]"
+    },
+    "type_hierarchy": {
+     "score": 0.0,
+     "note": "insufficient heading styles found [zeroed: insubstantial page]"
+    },
+    "spacing_scale": {
+     "score": 0.0,
+     "note": "few explicit spacing values [zeroed: insubstantial page]"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "no explicit color+background pairs to test [zeroed: insubstantial page]"
+    },
+    "palette_cohesion": {
+     "score": 0.0,
+     "note": "0 distinct saturated colors, 0 total refs [zeroed: insubstantial page]"
+    },
+    "radius_consistency": {
+     "score": 0.0,
+     "note": "no radii (acceptable) [zeroed: insubstantial page]"
+    },
+    "no_lorem": {
+     "score": 0.0,
+     "note": "clean [zeroed: insubstantial page]"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "1148 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 0.0,
+     "note": "no slop tells [zeroed: insubstantial page]"
+    }
+   },
+   "html": "/home/ubuntu/juice_eval_v12/page_juice_4.html",
+   "png": "/home/ubuntu/juice_eval_v12/shot_juice_4.png"
+  }
+ }
+]
