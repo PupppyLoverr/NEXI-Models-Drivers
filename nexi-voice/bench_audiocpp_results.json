@@ -1,0 +1,42 @@
+{
+ "ming3_tts_plain": {
+  "wall_s": 16.67,
+  "peak_rss_gb": 1.38,
+  "audio_s": 3.9,
+  "rtf": 4.28,
+  "rc": 0,
+  "wav": "/tmp/acpp_bench/ming_plain.wav"
+ },
+ "ming3_tts_emotion_happy": {
+  "wall_s": 14.61,
+  "peak_rss_gb": 1.38,
+  "audio_s": 3.9,
+  "rtf": 3.75,
+  "rc": 0,
+  "wav": "/tmp/acpp_bench/ming_emotion_happy.wav"
+ },
+ "ming3_tts_emotion_sad": {
+  "wall_s": 14.56,
+  "peak_rss_gb": 1.38,
+  "audio_s": 3.9,
+  "rtf": 3.73,
+  "rc": 0,
+  "wav": "/tmp/acpp_bench/ming_emotion_sad.wav"
+ },
+ "ming3_tts_voice_design": {
+  "wall_s": 18.89,
+  "peak_rss_gb": 1.4,
+  "audio_s": 5.4,
+  "rtf": 3.5,
+  "rc": 0,
+  "wav": "/tmp/acpp_bench/ming_voice_design.wav"
+ },
+ "moonshine_cpp_stt": {
+  "wall_s": 0.46,
+  "peak_rss_gb": 0.09,
+  "transcript": "Hello, this is a plain test of the Ming Voice.",
+  "reference": "Hello, this is a plain test of the Ming voice.",
+  "wer": 0.0,
+  "rc": 0
+ }
+}

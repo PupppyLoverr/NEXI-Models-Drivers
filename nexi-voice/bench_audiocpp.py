@@ -53,15 +53,14 @@ def main():
     if ming and os.path.exists(ming):
         for name, extra in [
             ("plain", []),
-            ("emotion_happy", ["--request-option", "template_name=emotion",
-                               "--request-option", "emotion=happy"]),
-            ("emotion_sad", ["--request-option", "template_name=emotion",
-                             "--request-option", "emotion=sad"]),
+            ("emotion_happy", ["--emotion", "happy"]),
+            ("emotion_sad", ["--emotion", "sad"]),
             ("voice_design", ["--task", "vdes", "--request-option",
                               "instruct=A warm excited young woman, fast paced, energetic"]),
         ]:
             wav = str(tmp / f"ming_{name}.wav")
-            cmd = [cli, "--family", "ming3_tts", "--backend", "cpu",
+            base_task = [] if "--task" in extra else ["--task", "tts"]
+            cmd = [cli] + base_task + ["--family", "ming3_tts", "--backend", "cpu",
                    "--model", ming, "--text",
                    "Good evening. The harbor is quiet tonight, and the last ferry has already left.",
                    "--out", wav, "--request-option", "language=en"] + extra
