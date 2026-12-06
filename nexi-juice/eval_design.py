@@ -8,12 +8,14 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent / "eval"))
 from rubric import score_page
 
+# HELD-OUT briefs — deliberately disjoint from the 20 training briefs in
+# gen_teacher_data.py (no coffee/motion/Italian/analytics/ceramics overlap).
 EVAL_BRIEFS = [
-    "Landing page for a coffee subscription service that roasts single-origin beans and ships monthly",
-    "Portfolio site for a motion designer who does kinetic typography for music videos",
-    "Landing page for a family-run Italian restaurant known for wood-fired pizza and a natural wine list",
-    "Product page for a privacy-first analytics tool for indie hackers",
-    "Site for a ceramics studio that runs weekend workshops",
+    "Landing page for a mobile app that teaches sight-reading to piano students with daily five-minute drills",
+    "Homepage for a third-generation locksmith shop offering 24/7 emergency callouts",
+    "Landing page for a cooperative grocery store that sources everything within 100 miles",
+    "Portfolio site for a wedding photographer who shoots only film, no digital",
+    "Booking page for a floating sauna moored on a city harbor, with winter plunge sessions",
 ]
 
 def rubric_only(html):
