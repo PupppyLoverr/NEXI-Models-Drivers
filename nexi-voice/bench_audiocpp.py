@@ -81,8 +81,21 @@ def main():
                "--backend", "cpu", "--audio", test_wav, "--text-out", txt_out]
         dt, rss, rc = measure(cmd)
         transcript = open(txt_out).read().strip() if os.path.exists(txt_out) else ""
+        ref = os.environ.get("STT_REFERENCE", "")
+        wer = None
+        if ref and transcript:
+            rw, hw = ref.lower().split(), transcript.lower().split()
+            # simple wer via edit distance on words
+            d = [[0]*(len(hw)+1) for _ in range(len(rw)+1)]
+            for i in range(len(rw)+1): d[i][0] = i
+            for j in range(len(hw)+1): d[0][j] = j
+            for i in range(1, len(rw)+1):
+                for j in range(1, len(hw)+1):
+                    d[i][j] = min(d[i-1][j]+1, d[i][j-1]+1, d[i-1][j-1]+(rw[i-1]!=hw[j-1]))
+            wer = round(d[len(rw)][len(hw)]/len(rw), 4)
         results["moonshine_cpp_stt"] = {"wall_s": round(dt, 2), "peak_rss_gb": round(rss, 2),
-                                        "transcript": transcript, "rc": rc}
+                                        "transcript": transcript, "reference": ref,
+                                        "wer": wer, "rc": rc}
         print(f"moonshine cpp: {dt:.1f}s rss={rss:.2f}GB transcript={transcript[:60]!r}", flush=True)
 
     json.dump(results, open(outj, "w"), indent=1)
