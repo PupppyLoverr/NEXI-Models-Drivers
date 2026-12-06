@@ -67,19 +67,30 @@ def main():
         if brief in done:
             continue
         t0 = time.time()
-        r = llm.create_chat_completion(
-            [{"role": "user", "content": PROMPT.format(brief=brief, schema=SPEC_SCHEMA)}],
-            temperature=0.4, max_tokens=800)
-        txt = r["choices"][0]["message"]["content"]
-        # extract last json object
-        import re
-        m = re.findall(r'\{.*\}', txt, re.S)
+        # completion API with document-style seeded prompt: Inkling reasons
+        # out loud in chat mode and never emits JSON; a document-completion
+        # context produces the spec directly (measured in spec_test.log).
+        seed = 'SPEC:\n{\n  "concept": "'
+        prompt = ("Design direction spec for the brief below, written by a "
+                  "world-class design director.\n\nBRIEF: " + brief + "\n\n" + seed)
+        r = llm.create_completion(prompt, temperature=0.4, max_tokens=600)
+        raw = r["choices"][0]["text"]
+        txt = '{"concept": "' + raw  # re-attach seed so braces balance
+        # balanced-brace extraction of the first complete JSON object
         spec = None
-        for cand in reversed(m):
-            try:
-                spec = json.loads(cand); break
-            except Exception:
-                continue
+        depth = 0
+        start = txt.index("{")
+        for i in range(start, len(txt)):
+            if txt[i] == "{":
+                depth += 1
+            elif txt[i] == "}":
+                depth -= 1
+                if depth == 0:
+                    try:
+                        spec = json.loads(txt[start:i+1])
+                    except Exception:
+                        pass
+                    break
         rec = {"brief": brief, "spec_raw": txt, "spec": spec, "valid_json": spec is not None,
                "gen_s": round(time.time()-t0, 1)}
         with open(out_path, "a") as f:
