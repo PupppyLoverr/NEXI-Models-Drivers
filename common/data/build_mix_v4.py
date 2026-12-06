@@ -23,12 +23,14 @@ def extract_final(resp: str) -> str:
 
 def reformat(resp: str) -> str:
     final = extract_final(resp)
-    if final in resp and resp.strip().endswith(final.strip().strip('`')):
-        return resp
     body = resp.strip()
     if body.endswith(final):
-        return resp
-    return body + "\n\n### Final answer\n" + final
+        reasoning = body[:-len(final)].rstrip()
+    else:
+        reasoning = body
+    if not reasoning:
+        return body
+    return reasoning + "\n\n### Final answer\n" + final
 
 def main():
     out = Path("common/data/mix_v4")
