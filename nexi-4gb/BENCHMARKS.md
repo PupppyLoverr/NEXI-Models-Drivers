@@ -94,3 +94,33 @@ Strict 12-task suite (execution-verified), with final-answer extraction for reas
 | **total** | **9/12** | **9/12** |
 
 Honest read: the distillation target hit — math went 1/3 → 3/3 (v3 now reasons before answering, Inkling-style). Regressions: fib off-by-one (genuine bug), fmt-json/toolcall only pass with reasoning-noise extraction, fmt-bullets truncated mid-reasoning. csv failure unchanged (treats CSV text as a filepath — data gap). Net: same total, better reasoning composition, worse output discipline. v3 teaches us reasoning transfers; v4 needs reasoning traces that END with clean final answers.
+
+## v4 (xlam + traces reformatted reasoning-then-`### Final answer`, 500 steps) — measured 2026-12-06
+
+GGUF Q4_K_M: 1.29 GB file, 2.07 GB peak RSS, load 1.0 s, 22.4 tok/s. Raw results in `eval_v4.json` (repo copy), harness `common/eval_text/`.
+
+| category | v2 | v3 | v4 |
+|---|---|---|---|
+| coding | 3/4 | 2/4 | 3/4 |
+| math | 1/3 | **3/3** | 1/3 |
+| format | 3/3 | 2/3 | **3/3** |
+| knowledge | 2/2 | 2/2 | 2/2 |
+| **total** | **9/12** | **9/12** | **9/12** |
+
+Honest read — the v4 experiment worked and didn't, instructively:
+- **Format discipline: fixed.** v4 passes fmt-json/fmt-bullets/fmt-toolcall
+  STRICTLY — exact output, no reasoning noise, no extraction hacks needed.
+  The reason-then-clean-answer reformat did its job. fib's off-by-one is also
+  fixed (correct base cases now).
+- **Math correctness regressed vs v3** (3/3 → 1/3). v4 answers math directly
+  with short clean answers — and gets them wrong. Interpretation: with only
+  ~15 marked traces in 8k rows, the model learned the FORMAT (clean final
+  answers) more strongly than the REASONING habit; at inference it skips
+  reasoning entirely on math. Clean but wrong beats noisy but right on the
+  strict scorer — but not on actual utility. Honest verdict: v4 is the
+  better tool-calling/format model, v3 remains the better math reasoner,
+  neither dominates. A v5 needs either more marked traces or explicit
+  reasoning-at-inference prompting to combine both.
+- csv failure unchanged across all versions (treats CSV text as filepath —
+  training data gap, not regression).
+- Speed 22.4 tok/s, footprint unchanged. Published: nexiloopofficial/nexi-4-v4-GGUF.

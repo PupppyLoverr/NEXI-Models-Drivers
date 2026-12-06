@@ -1,0 +1,115 @@
+{
+  "model": "nexi-4-v4",
+  "gguf": "/home/ubuntu/models/nexi-4-v4-Q4_K_M.gguf",
+  "load_s": 1.0,
+  "peak_rss_gb": 2.07,
+  "total_pass": 9,
+  "total": 12,
+  "by_cat": {
+    "coding": "3/4",
+    "math": "1/3",
+    "format": "3/3",
+    "knowledge": "2/2"
+  },
+  "gen_tokens": 383,
+  "gen_s": 17.1,
+  "tok_s": 22.44,
+  "results": [
+    {
+      "id": "code-fib",
+      "cat": "coding",
+      "pass": true,
+      "note": "pass",
+      "s": 2.2,
+      "out": "```python\ndef fib(n):\n    if n == 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fib(n-1) + fib(n-2)\n```"
+    },
+    {
+      "id": "code-revwords",
+      "cat": "coding",
+      "pass": true,
+      "note": "pass",
+      "s": 1.3,
+      "out": "```python\ndef rev_words(s):\n    words = s.split()\n    return ' '.join(reversed(words))\n```"
+    },
+    {
+      "id": "code-twosum",
+      "cat": "coding",
+      "pass": true,
+      "note": "pass",
+      "s": 5.6,
+      "out": "```python\ndef two_sum(nums, target):\n    hash_map = {}\n    for i, num in enumerate(nums):\n        complement = target - num\n        if complement in hash_map:\n            return (hash_map[complement], i)\n        hash_map[num] = i\n    return None\n```\nThis function iterates through the list of numbers, and for each number, it checks if the complement (target - num) exists in the hash map. If it does, it returns the index of the complement and the current index. If not, it adds the current number to the hash map. If no complement is found after iterating through the list, it returns None."
+    },
+    {
+      "id": "code-csv",
+      "cat": "coding",
+      "pass": false,
+      "note": "exec fail: FileNotFoundError: [Errno 2] No such file or directory: 'name,value\\na,3\\nb,7\\nc,5'",
+      "s": 3.5,
+      "out": "```python\nimport csv\n\ndef max_value(csv_text):\n    values = []\n    with open(csv_text, newline='') as csvfile:\n        reader = csv.reader(csvfile)\n        for row in reader:\n            if len(row) > 0 and row[0] == 'value':\n                continue\n            values.append(float(row[1]))\n    return max(values)\n```"
+    },
+    {
+      "id": "math-gsm",
+      "cat": "math",
+      "pass": true,
+      "note": "found '100'",
+      "s": 0.4,
+      "out": "100"
+    },
+    {
+      "id": "math-logic",
+      "cat": "math",
+      "pass": false,
+      "note": "missing 'dave'",
+      "s": 0.2,
+      "out": "Carol"
+    },
+    {
+      "id": "math-pct",
+      "cat": "math",
+      "pass": false,
+      "note": "missing '60'",
+      "s": 0.3,
+      "out": "180"
+    },
+    {
+      "id": "fmt-json",
+      "cat": "format",
+      "pass": true,
+      "note": "json ok",
+      "s": 0.9,
+      "out": "{\"city\":\"Tokyo\",\"country\":\"Japan\",\"population_m\":13927276}"
+    },
+    {
+      "id": "fmt-bullets",
+      "cat": "format",
+      "pass": true,
+      "note": "3 bullets",
+      "s": 0.5,
+      "out": "- Red\n- Blue\n- Yellow"
+    },
+    {
+      "id": "fmt-toolcall",
+      "cat": "format",
+      "pass": true,
+      "note": "json ok",
+      "s": 1.6,
+      "out": "{\n    \"name\": \"get_weather\",\n    \"arguments\": {\n        \"city\": \"Paris\",\n        \"units\": \"metric\"\n    }\n}"
+    },
+    {
+      "id": "know-capital",
+      "cat": "knowledge",
+      "pass": true,
+      "note": "found 'canberra'",
+      "s": 0.2,
+      "out": "Canberra"
+    },
+    {
+      "id": "know-physics",
+      "cat": "knowledge",
+      "pass": true,
+      "note": "found 'photon'",
+      "s": 0.2,
+      "out": "Photon"
+    }
+  ]
+}
