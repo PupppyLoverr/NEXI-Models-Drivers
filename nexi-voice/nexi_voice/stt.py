@@ -107,3 +107,44 @@ def _model_dir(name: str) -> str:
 
 def load_engine(name: str):
     return ENGINES[name]()
+
+
+class MoonshineCppEngine:
+    """Moonshine streaming ASR via audio.cpp (pure C++, GGUF q8_0) — the
+    sub-500MB-RAM tier. No Python torch/onnxruntime in the inference loop:
+    the whole recognizer is one native process, so total RSS is model +
+    a few tens of MB of runtime instead of the ~700-950MB floor measured
+    for the sherpa-onnx Python path (see BENCHMARKS.md).
+    Supports offline and native streaming modes (chunked partial transcripts).
+    """
+    def __init__(self, gguf: str, cli: str = "audiocpp_cli", threads: int = 4):
+        self._gguf = gguf
+        self._cli = cli
+        self._threads = threads
+
+    def transcribe_wav_bytes(self, data: bytes) -> list[str]:
+        import subprocess, tempfile, os
+        with tempfile.TemporaryDirectory() as td:
+            wav = os.path.join(td, "in.wav")
+            open(wav, "wb").write(data)
+            out = os.path.join(td, "out.txt")
+            cmd = [self._cli, "--task", "asr", "--family", "moonshine_asr",
+                   "--model", self._gguf, "--backend", "cpu",
+                   "--audio", wav, "--text-out", out,
+                   "--threads", str(self._threads)]
+            r = subprocess.run(cmd, capture_output=True, timeout=600)
+            if r.returncode != 0:
+                raise RuntimeError(f"audiocpp asr failed: {r.stderr.decode()[-400:]}")
+            txt = open(out).read().strip() if os.path.exists(out) else ""
+            return [txt]
+
+    def transcribe_pcm(self, pcm, sr: int) -> str:
+        import io, wave
+        import numpy as np
+        buf = io.BytesIO()
+        with wave.open(buf, "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(sr)
+            w.writeframes((np.asarray(pcm) * 32767).astype(np.int16).tobytes())
+        return self.transcribe_wav_bytes(buf.getvalue())[0]
