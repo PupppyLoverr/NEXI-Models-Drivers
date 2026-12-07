@@ -1,0 +1,52 @@
+SPEC:
+{
+ "concept": "Wedding photographer \u2014 cinematic, grainy, intimate \u2014 the page feels like a dark portfolio, not a site", "palette": [ "#0F0f0f", "#C8B295", "#1A1A1A", "#3A2F3A" ], "typography": { "display": "Georgia serif, 64px+, tight tracking", "body": "sans-serif 16px, line-height 1.8" }, "spacing": "generous padding, 8px grid", "antiheroic": "no stock photos, no bright lighting, no lorem ipsum", "tests": [ "no lorem ipsum", "no stock photo gallery", "hero section has a concept, not a description" ], "overwrite": ""}
+
+PAGE:
+<html>
+<head>
+<style>
+body { margin: 0; background: #0F0f0f; color: #C8B295; font-family: sans-serif; font-size: 17px; line-height: 1.8; }
+h1 { font-family: Georgia, serif; font-size: 62px; letter-spacing: -1.2px; margin: 0 0 20px; line-height: 1.2; }
+.hero { padding: 80px 10vw; background: #0F0f0f; }
+.hero h1 { color: #C8B295; }
+.section { padding: 64px 10vw; border-top: 1px solid #3A2F3A; }
+.cards { display: flex; gap: 24px; margin-top: 32px; }
+.card { flex: 1; background: #1A1A1A; padding: 28px; border-radius: 6px; }
+.card h3 { font-family: Georgia, serif; font-size: 22px; margin: 0 0 10px; }
+.footer { padding: 48px 10vw; font-family: monospace; font-size: 13px; color: #8A8A8A; border-top: 1px solid #3A2F3A; }
+</style>
+</head>
+<body>
+<section class="hero"><h1>Film, no digital, no hurry.</h1><p>We shoot on rollfilm, print the negatives, and let you decide the story.</p></section>
+<section class="section"><h2>What it costs</h2><div class="cards">
+<div class="card"><h3>200 francs</h3><p>Film, 10 prints, no edit. You see the story before you commit.</p></div>
+<div class="card"><h3>450 francs</h3><p>Film, 20 prints, no edit. One session, one story.</p></div>
+<div class="card"><h3>1000 francs</h3><p>Film, 50 prints, no edit. A gallery, not a portfolio.</p></div>
+</div></section>
+<footer class="footer">OPEN THE FIRST SESSION — NO COMMITMENT</footer>
+</body>
+<html>
+<head>
+<style>
+body { margin: 0; background: #0F0f0f; color: #C8B295; font-family: sans-serif; font-size: 17px; line-height: 1.8; }
+h1 { font-family: Georgia, serif; font-size: 62px; letter-spacing: -1.2px; margin: 0 0 20px; line-height: 1.2; }
+.hero { padding: 80px 10vw; background: #0F0f0f; }
+.hero h1 { color: #C8B295; }
+.section { padding: 64px 10vw; border-top: 1px solid #3A2F3A; }
+.cards { display: flex; gap: 24px; margin-top: 32px; }
+.card { flex: 1; background: #1A1A1A; padding: 28px; border-radius: 6px; }
+.card h3 { font-family: Georgia, serif; font-size: 22px; margin: 0 0 10px; }
+.footer { padding: 48px 10vw; font-family: monospace; font-size: 13px; color: #8A8A8A; border-top: 1px solid #3A2F3A; }
+</style>
+</head>
+<body>
+<section class="hero"><h1>Film, no digital, no hurry.</h1><p>We shoot on rollfilm, print the negatives, and let you decide the story.</p></section>
+<section class="section"><h2>What it costs</h2><div class="cards">
+<div class="card"><h3>200 francs</h3><p>Film, 10 prints, no edit. You see the story before you commit.</p></div>
+<div class="card"><h3>450 francs</h3><p>Film, 20 prints, no edit. One session, one story.</p></div>
+<div class="card"><h3>1000 francs</h3><p>Film, 50 prints, no edit. A gallery, not a portfolio.</p></div>
+</div></section>
+<footer class="footer">OPEN THE FIRST SESSION — NO COMMITMENT</footer>
+</body>
+</html>

@@ -1,0 +1,63 @@
+SPEC:
+{
+ "concept": "A warm, musical palette with a playful serif sans-serif, feeling like a well-used practice book",
+
+ "palette": [
+  "#F7E3EC - background",
+  "#1A1A1A - text",
+  "#C9702A - accent",
+  "#FF9D5C - highlight",
+  "#2B2B2B #footer palette"
+ ],
+
+ "typography": {
+  "display": "Georgia serif at 36px+ for headlines",
+  "body": "Helvetica Neue sans-serif 18-20px, 1.6 line height"
+ },
+
+ "spacing": "generous padding 80px+ on page, card grids with 24px gap",
+
+ "copy_hooks": [
+  "Five-minute daily drills",
+  "No theory needed — just the piano"
+ ],
+
+ "signature_elements": [
+  "piano roll motif as background pattern",
+  "script-style accent on hero section"
+ ],
+
+ "anti_patterns": [
+  "no dark mode",
+  "no stock photo hero",
+  "no lorem ipsum"
+ ]
+}
+
+PAGE:
+<html>
+<head>
+<style>
+body { margin: 0; background: #F7E3EC; color: #1A1A1A; font-family: Helvetica Neue, Arial, sans-serif; font-size: 18px; line-height: 1.6; }
+h1 { font-family: Georgia, serif; font-size: 42px; letter-spacing: -1px; margin: 0 0 16px; line-height: 1.2; }
+.hero { padding: 80px 10vw; background: #1A1A1A; color: #F7E3EC; }
+.hero h1 { color: #C9702A; }
+.hero p { max-width: 560px; font-size: 20px; }
+.section { padding: 72px 10vw; }
+.cards { display: flex; gap: 24px; margin-top: 32px; }
+.card { flex: 1; background: #2B2B2B; color: #F7E3EC; padding: 28px; border-radius: 8px; }
+.card h3 { font-family: Georgia, serif; font-size: 22px; margin: 0 0 8px; color: #C9702A; }
+.footer { padding: 48px 10vw; background: #2B2B2B; color: #F7E3EC; font-family: monospace; font-size: 14px; }
+</style>
+</head>
+<body>
+<h1>The piano's own reading book</h1>
+<p class="hero">Five-minute daily drills. The piano needs not a manual — it needs a song list. See what you can already do.</p>
+<section class="section"><h2>What the app does</h2><div class="cards">
+<div class="card"><h3>Five-minute drills</h3><p>Each session is exactly five minutes. One problem, one step, one answer. No theory, no expectation.</p></div>
+<div class="card"><h3>No chart needed</h3><p>You only need a piano. The app generates the pieces and checks what you can play — not what the book says you should know.</p></div>
+<div class="card"><h3>Daily progress</h3><p>Every day you see what you can already do. The app tells you what is missing — and what is ready.</p></div>
+</div></section>
+<footer class="footer">APP AVAILABLE FOR DOWNLOAD — FIRST DRAFT IS FREE</footer>
+</body>
+</html>

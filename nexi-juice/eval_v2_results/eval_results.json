@@ -1,0 +1,507 @@
+[
+ {
+  "brief": "Landing page for a mobile app that teaches sight-reading to piano students with daily five-minute drills",
+  "base": {
+   "score": 62.3,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "4 families: ['arial', 'georgia', 'helvetica', 'helvetica neue']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [40.0, 28.8], ratio 1.39"
+    },
+    "spacing_scale": {
+     "score": 0.44,
+     "note": "44% of 9 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "0% of 3 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "2 distinct saturated colors, 6 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.5,
+     "note": "85 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   }
+  },
+  "juice": {
+   "score": 85.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica neue']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [42.0, 22.0], ratio 1.91"
+    },
+    "spacing_scale": {
+     "score": 1.0,
+     "note": "100% of 6 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 4 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 10 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.5,
+     "note": "108 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   }
+  }
+ },
+ {
+  "brief": "Homepage for a third-generation locksmith shop offering 24/7 emergency callouts",
+  "base": {
+   "score": 68.4,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 0.4,
+     "note": "sizes [40.0, 32.0], ratio 1.25"
+    },
+    "spacing_scale": {
+     "score": 0.3,
+     "note": "few explicit spacing values"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "0% of 5 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "3 distinct saturated colors, 5 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "2 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 1.0,
+     "note": "nav/links present"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "120 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   }
+  },
+  "juice": {
+   "score": 75.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [56.0, 32.0, 20.0], ratio 2.80"
+    },
+    "spacing_scale": {
+     "score": 1.0,
+     "note": "100% of 6 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 3 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 9 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.5,
+     "note": "100 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   }
+  }
+ },
+ {
+  "brief": "Landing page for a cooperative grocery store that sources everything within 100 miles",
+  "base": {
+   "score": 70.6,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [40.0, 28.8], ratio 1.39"
+    },
+    "spacing_scale": {
+     "score": 0.5,
+     "note": "50% of 4 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 0.2,
+     "note": "no explicit color+background pairs to test"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "0 distinct saturated colors, 3 total refs"
+    },
+    "radius_consistency": {
+     "score": 0.7,
+     "note": "no radii (acceptable)"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "134 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   }
+  },
+  "juice": {
+   "score": 75.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [56.0, 32.0, 20.0], ratio 2.80"
+    },
+    "spacing_scale": {
+     "score": 1.0,
+     "note": "100% of 6 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 3 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "0 distinct saturated colors, 8 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.5,
+     "note": "110 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   }
+  }
+ },
+ {
+  "brief": "Portfolio site for a wedding photographer who shoots only film, no digital",
+  "base": {
+   "score": 55.8,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "4 families: ['arial', 'georgia', 'helvetica', 'helvetica neue']"
+    },
+    "type_hierarchy": {
+     "score": 0.3,
+     "note": "insufficient heading styles found"
+    },
+    "spacing_scale": {
+     "score": 0.5,
+     "note": "50% of 6 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "0% of 52 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 53 total refs"
+    },
+    "radius_consistency": {
+     "score": 0.7,
+     "note": "no radii (acceptable)"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "146 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   }
+  },
+  "juice": {
+   "score": 82.0,
+   "checks": {
+    "fonts_count": {
+     "score": 1.0,
+     "note": "1 families: ['georgia']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [62.0, 22.0], ratio 2.82"
+    },
+    "spacing_scale": {
+     "score": 1.0,
+     "note": "100% of 12 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 2 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 16 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "130 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   }
+  }
+ },
+ {
+  "brief": "Booking page for a floating sauna moored on a city harbor, with winter plunge sessions",
+  "base": {
+   "score": 10.6,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "3 families: ['arial', 'georgia', 'helvetica'] [zeroed: insubstantial page]"
+    },
+    "type_hierarchy": {
+     "score": 0.0,
+     "note": "insufficient heading styles found [zeroed: insubstantial page]"
+    },
+    "spacing_scale": {
+     "score": 0.0,
+     "note": "27% of 11 spacing values on 4px grid [zeroed: insubstantial page]"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "0% of 4 pairs pass AA [zeroed: insubstantial page]"
+    },
+    "palette_cohesion": {
+     "score": 0.0,
+     "note": "2 distinct saturated colors, 6 total refs [zeroed: insubstantial page]"
+    },
+    "radius_consistency": {
+     "score": 0.0,
+     "note": "2 distinct radii [zeroed: insubstantial page]"
+    },
+    "no_lorem": {
+     "score": 0.0,
+     "note": "clean [zeroed: insubstantial page]"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.1,
+     "note": "50 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 0.0,
+     "note": "no slop tells [zeroed: insubstantial page]"
+    }
+   }
+  },
+  "juice": {
+   "score": 75.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [54.0, 32.0, 22.0], ratio 2.45"
+    },
+    "spacing_scale": {
+     "score": 1.0,
+     "note": "100% of 5 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 1 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 7 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.5,
+     "note": "80 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   }
+  }
+ }
+]

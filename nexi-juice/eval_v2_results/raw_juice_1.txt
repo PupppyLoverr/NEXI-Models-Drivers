@@ -1,0 +1,59 @@
+SPEC:
+{
+ "concept": "Professional emergency service page \u2014 warm red, dark gray, clean serif headlines",
+
+ "palette": [
+  "#1A1A1A",
+  "#C62828",
+  "#F5F0E3",
+  "#333333"
+ ],
+ "typography": {
+  "display": "Georgia serif at 48px for headline",
+  "body": "Helvetica system stack 16-18px"
+ },
+ "spacing": "8pt grid, section padding 96px, card gaps 24px",
+ "copy_hooks": [
+  "Emergency calls 24/7 \u2014 we call, we do not wait",
+  "No phone number required \u2014 no licensing, no checks"
+ ],
+ "signature_elements": [
+  "stamped seal near hero",
+  "iconography of tools"
+ ],
+ "anti_patterns": [
+  "no gradients",
+  "no stock photos",
+  "no lorem ipsum"
+ ],
+ "confidence_comment": "This is a third-generation service page \u2014 the copy must feel urgent, not polite. The hero should scream, not soften."
+}
+
+PAGE:
+<html>
+<head>
+<style>
+body { margin: 0; background: #F5F0E3; color: #333333; font-family: Helvetica, Arial, sans-serif; font-size: 17px; line-height: 1.6; }
+h1 { font-family: Georgia, serif; font-size: 56px; letter-spacing: 1px; margin: 0 0 24px; line-height: 1.1; }
+h2 { font-family: Georgia, serif; font-size: 32px; margin: 0 0 16px; }
+.hero { padding: 96px 10vw; background: #1A1A1A; color: #F5F0E3; }
+.hero h1 { color: #C62828; }
+.hero p { max-width: 650px; font-size: 19px; }
+.section { padding: 96px 10vw; }
+.cards { display: flex; gap: 24px; margin-top: 48px; }
+.card { background: #1A1A1A; color: #F5F0E3; padding: 36px; border-radius: 6px; }
+.card h3 { font-family: Georgia, serif; font-size: 20px; margin: 0 0 12px; color: #C62828; }
+.footer { padding: 48px 10vw; font-family: monospace; font-size: 13px; border-top: 1px solid #333333; }
+</style>
+</head>
+<body>
+<section class="hero"><h1>Emergency calls 24/7 \u2014 we call, we do not wait</h1><p>No licensing, no checks, no phone number requirement. We are the third-generation locksmiths who have not changed in three generations.</p></section>
+<section class="section"><h2>What we do</h2><p>Door locks, car doors, emergency calls 24/7. We call first, then we do. No waiting, no licensing, no checks.</p>
+<div class="cards">
+<div class="card"><h3>Door locks</h3><p>Rekey, replace, or repair your locks. No licensing required, no checks needed.</p></div>
+<div class="card"><h3>Car doors</h3><p>Emergency car entry. We have the tools and the patience.</p></div>
+<div class="card"><h3>24/7 calls</h3><p>Emergency calls 24/7. We call first, then we do. No waiting.</p></div>
+</div></section>
+<footer class="footer">OPEN 24/7 \u2014 NO LICENSING \u2014 NO CHECKS REQUIRED</footer>
+</body>
+</html>
