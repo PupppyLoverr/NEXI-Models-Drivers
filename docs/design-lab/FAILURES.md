@@ -39,3 +39,15 @@ IQ2_XXS aggressive quantization. Mitigation that works: the ngram gate +
 temperature escalation — retries eventually produce zero-overlap original
 pages. Cost: time. Lesson for future pipelines: do not rely on instructions
 to prevent copying; rely on validation + domain-locked exemplar copy.
+
+## F6 — Training OOM at seq 2816 (T+11.2h)
+
+First training launch killed by OOM before step 1. Cause: fp32 CPU training
+memory is dominated by backward activations scaling with seq len; train_lora's
+own header documents seq 1024-2048 as the CPU budget ceiling — 2816 exceeded it
+(est. activation peak ~27GB + 8GB fp32 weights > 31GB RAM). Detection: shell
+"Killed" (SIGKILL) in pipeline log. Fix: seq 2048 (proven in juice-v2 run).
+Cost: 2 of 15 mix examples (2079, 2249 tokens) lose page tails to truncation —
+accepted tradeoff vs gradient checkpointing's ~35% step-time penalty; 78/90
+mixed examples retain complete pages. Lesson restated: the memory ceiling is
+a hard constraint — verify against documented limits before overriding.
