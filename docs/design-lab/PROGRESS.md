@@ -243,3 +243,19 @@ exemplar)
 **Blocker:** none
 **Next 30min:** mobile brief behavior — phone-width layouts vs the
 landscape-oriented exemplar is the sharpest structural test in the set
+
+## Update 12 — T+8h
+
+**Elapsed:** 8h / 48h
+**Completed:**
+- 11/40 pairs banked — pace now 3+/hour on non-adjacent briefs
+- VALIDATION BUG FIXED (documented): word-count gate was landing-page-calibrated
+  and rejected legitimately terse dashboards/mobile UIs — worse, retries would
+  have taught PADDED designs. Recalibrated: css>=1200 (structural richness)
+  + words>=60 (anti-lazy floor). Pair 11 harvested validly terse
+- yield projection: 20-26 pairs by T+11h cutoff
+**Training status:** gen 11/40 under supervisor; mobile category up next
+**Benchmark status:** unchanged
+**Resources:** stable
+**Blocker:** none
+**Next 30min:** mobile brief behavior (first true phone-width layouts)
