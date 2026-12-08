@@ -42,7 +42,29 @@ data-correctness upgrades:
    no-copy prompt instruction) — validation proven live when it rejected
    a verbatim-copy attempt
 
-## 4. Training (PENDING — updates as it completes)
+## 3b. Teacher generation campaign (T+0h to T+11h, measured)
+
+- 15 valid pairs banked of 40 attempted by cutoff (1 hard fail:
+  language-flashcard mobile — copied exemplar at all 3 temps)
+- Category coverage of banked data: SaaS 8/8, dashboard 5/5, mobile 2/5,
+  ecommerce+ 0 — coverage skew is an honest limitation; mobile briefs were
+  the strongest copy-magnets and consumed retry budget
+- Validation evolution (all logged in PROGRESS.md): word-count and
+  section-count gates proved category-blind and were recalibrated to
+  element-density >=10 — discriminates correctly (rich mobile 22, rich
+  landing 13, thin-v2 6)
+- Anti-copy enforcement worked live: wholesale-copy attempts (overlap 251)
+  rejected; originals emerged at temp 0.9 with overlap 0
+- llama.cpp seed-determinism discovery: identical (seed,temp) replays
+  byte-identical output across process restarts — crash-resume does not
+  explore; only temp changes do
+- Mix: 15 rows x6 = 90 examples; token lens max 2249 < 2816 — zero
+  truncation; v2-augmentation hedge did not trigger (15 >= 12 threshold)
+
+## 4. Training (IN PROGRESS — updates as it completes)
+
+Config: 150 steps, seq-len 2816, rank 16, lr 2e-4, grad-accum 6, CPU.
+Started T+11h. Checkpoints every 100 steps + auto-resume.
 
 ## 5. Evaluation (PENDING)
 
