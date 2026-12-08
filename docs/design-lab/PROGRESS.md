@@ -26,3 +26,31 @@
   verified in both directions (accepts original rich pages, rejects exemplar
   copies).
 - IQ2_XXS cache corrupted from prior disk cleanup — re-downloading 7GB.
+
+## Update 2 — T+0.5h
+
+**Elapsed:** 0.5h / 48h
+**Completed:**
+- juice-v2 audit fully verified (checkpoints, GGUF, eval numbers match report)
+- KEY AUDIT FINDING: v2's thin pages are a DATA problem — teacher pages measure
+  671-992 tokens; training did not truncate. v3 fix targets the source.
+- v3 pipeline built: 40 training briefs across mission categories (8 SaaS,
+  5 dashboard, 5 mobile, 6 e-commerce, 5 editorial, 5 portfolio, 6 unconventional),
+  10 disjoint held-out eval briefs, richer exemplar (~1800 tok, 4 sections),
+  stricter validation (>=120 words copy, >=600 chars CSS, anti-copy ngrams —
+  verified both directions), resume-capable incremental writes
+- 3-way eval harness (base vs v2 vs v3) with desktop+mobile screenshots,
+  functional checks (media queries, viewport meta, external assets, structure),
+  per-category breakdowns
+- training chain orchestrator written (wait-for-data -> mix -> train 200 steps
+  seq 3072 -> merge -> GGUF -> eval), resume-safe at every stage
+- teacher generation LAUNCHED: Inkling-IQ2 at 800% CPU, 10GB RSS
+
+**Training status:** teacher data generation in progress, pair 1/40 generating
+**Benchmark status:** baseline deferred to post-training 3-way sweep (CPU
+contention rule: all heavy jobs strictly serial)
+**Resources:** RAM 10.5GB used by generator, disk 32GB free, no GPU
+**Blocker:** none — but noting IQ2 cache corruption cost ~10min (false-positive
+download completion due to symlinked blob; verified real file by GGUF magic bytes)
+**Next 30min:** monitor first teacher pairs for validation-pass rate; decide
+seq_len from measured token distribution; commit pipeline docs
