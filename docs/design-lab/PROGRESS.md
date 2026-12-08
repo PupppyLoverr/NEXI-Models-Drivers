@@ -54,3 +54,25 @@ contention rule: all heavy jobs strictly serial)
 download completion due to symlinked blob; verified real file by GGUF magic bytes)
 **Next 30min:** monitor first teacher pairs for validation-pass rate; decide
 seq_len from measured token distribution; commit pipeline docs
+
+## Update 3 — T+0.5h (GPU development)
+
+**Elapsed:** 0.5h / 48h
+**Completed:**
+- GPU probe on this VM: honestly negative (no nvidia-smi, no /dev/nvidia*,
+  cpu-only torch) — reported to user immediately
+- GPU path opened: user started a second session (devin-0bef93416895477da25084cc8a119d02)
+  whose VM HAS a Tesla T4 (driver not installed). Coordination message sent:
+  driver install -> CUDA torch -> verification -> standby for training handoff
+- GPU training script written + pushed (nexi-juice/v3/gpu/train_gpu.py):
+  CUDA fp16 LoRA, same config as CPU path, optional 4-bit for larger bases
+- All work verified pushed: git clean, 11 models + 2 datasets on HF
+**Training status:** teacher pair 1/40 generating (~15min in — long exemplar
+prompt + up to 4500 max tokens; first output expected imminently)
+**Benchmark status:** unchanged (post-training sweep)
+**Resources:** this VM 10.7GB RSS teacher gen; GPU VM provisioning in progress
+**Blocker:** first-pair latency higher than v2's (richer exemplar cost) —
+if per-pair time exceeds ~15min consistently, will trim max_tokens to 3500
+at the cost of some page length, or cut to 30 briefs
+**Next 30min:** first validation results; GPU driver status from worker session;
+seq_len decision
