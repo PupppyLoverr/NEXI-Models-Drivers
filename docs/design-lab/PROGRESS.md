@@ -315,3 +315,20 @@ landscape-oriented exemplar is the sharpest structural test in the set
 **Resources:** training will use ~all CPU; RAM ~10-20GB
 **Blocker:** none
 **Next 30min:** measure actual step time, prep eval + report skeleton
+
+## Update 16 — T+12h
+
+**Elapsed:** 12h / 48h
+**Completed:**
+- F6 OOM fully diagnosed: first seq-2816 run OOM-killed pre-step-1; restart at
+  seq 2048 died silently after step 2 — because v3 examples are ~2x longer than
+  v2's, REAL activation memory (not the cap) overflowed. Gradient checkpointing
+  enabled in train_lora.py — memory now 11GB/31GB used, stable
+- Training RUNNING HEALTHY: 278s/step, ETA ~11.5h -> done ~T+23.5h,
+  eval ~T+25h, leaving ~23h iteration slack inside the 48h window
+- posttrain watcher armed: merge -> GGUF -> 3-way eval fires automatically
+**Training status:** step 2/150, healthy, checkpointed-memory config
+**Benchmark status:** unchanged
+**Resources:** CPU 740%, RAM 11GB used — headroom confirmed
+**Blocker:** none — cost of the fix is +4h training time, absorbed by slack
+**Next 30min:** monitor; first checkpoint at step 100 in ~7.5h
