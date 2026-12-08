@@ -7,3 +7,5 @@
 {"t_hours": 2.6, "phase": "teacher_gen", "note": "config LOCKED after gate calibration: no more restarts. pair 1/40 banked. cutoff lever: kill at pair ~30 if time pressure", "pairs_ok": 1}
 {"t_epoch": 1796734827, "pairs_ok": 0
 0, "auto": true}
+{"t_epoch": 1796736629, "pairs_ok": 0
+0, "auto": true}
