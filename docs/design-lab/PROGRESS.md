@@ -227,3 +227,19 @@ the richness+responsiveness axes regardless
 **Next 30min:** pairs 6-7; verify mobile/dashboard category behavior
 (upcoming briefs 9-13 test non-landing-page layouts vs the landscape-biased
 exemplar)
+
+## Update 11 — T+7h
+
+**Elapsed:** 7h / 48h
+**Completed:**
+- 10/40 pairs banked (25%) — all 8 SaaS + 2 dashboards
+- structural adaptation confirmed: dashboard briefs produce genuinely
+  different concepts ("quiet instrument panel") not landing-page copies
+- pace improvement: pairs 5-10 mostly first-try passes (~3 pairs/hour)
+- yield projection revised UP: 20-24 pairs by T+11h cutoff
+**Training status:** teacher gen 10/40, mobile category next (briefs 11-13)
+**Benchmark status:** unchanged
+**Resources:** stable
+**Blocker:** none
+**Next 30min:** mobile brief behavior — phone-width layouts vs the
+landscape-oriented exemplar is the sharpest structural test in the set
