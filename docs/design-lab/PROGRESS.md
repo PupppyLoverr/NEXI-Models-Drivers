@@ -291,3 +291,27 @@ landscape-oriented exemplar is the sharpest structural test in the set
 **Resources:** stable
 **Blocker:** none — copy-magnet briefs cost ~45min each but resolve
 **Next 30min:** final mobile + first ecommerce briefs
+
+## Update 15 — T+11h — TRAINING STARTED
+
+**Elapsed:** 11h / 48h
+**Completed:**
+- teacher generation cutoff hit: **15 valid pairs banked** (1 fail-row skipped
+  by mix filter — empty-row writes were a known gen-script artifact, filtered
+  downstream by design)
+- copy-magnet postmortem: mobile briefs copied the exemplar most often
+  (language-flashcard failed all 3 temps); retry order 0.7→0.5→0.9 resolved
+  the rest. Mobile category coverage: 2/5 briefs — honest coverage limitation
+- phantom-process bug caught and fixed minutes before cutoff: a leftover bash
+  wrapper matched the pipeline's generator detection — would have deadlocked
+  the pipeline forever. Killed; detection clean
+- **mix built: 15 rich rows x6 = 90 examples, token lens max 2249 — zero
+  truncation at seq 2816** (the core v2 lesson honored)
+- v2-augmentation hedge correctly did NOT trigger (15 >= 12) — pure rich data
+- **training started automatically**: 150 steps, seq 2816, rank 16, lr 2e-4,
+  accum 6 — est ~7h → T+18h, then merge→GGUF→3-way eval automatically
+**Training status:** RUNNING step 0/150
+**Benchmark status:** eval harness ready, fires post-training
+**Resources:** training will use ~all CPU; RAM ~10-20GB
+**Blocker:** none
+**Next 30min:** measure actual step time, prep eval + report skeleton
