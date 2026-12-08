@@ -1,0 +1,20 @@
+# Failures and lessons — design lab
+
+## F1. GPU driver install bricked worker VM (T+0.5h)
+nvidia-driver-xxx apt install + reboot on the T4 VM -> VM never reconnected.
+Lesson: driver swaps on cloud VMs are boot-critical; timebox GPU provisioning
+to 30min and prefer runfile/CUDA-only userland installs that don't touch boot.
+Cost: ~40min detour, no impact on main pipeline (CPU teacher gen continued).
+
+## F2. v3 teacher pairs 1-3 discarded — responsive blindness (T+1.2h)
+The v3 exemplar (inherited from v2) had no viewport meta / media queries.
+First teacher pair scored 96/100 craft but ZERO responsive signals — the
+deficiency would have trained directly into the model. Caught at pair 3/40
+instead of post-training by dry-running the eval harness on teacher output.
+Cost: ~1h regeneration. Lesson: validate training data against EVERY mission
+requirement axis before scaling generation, not just craft quality.
+
+## F3. IQ2 cache false-positive (T+0.2h)
+hf_hub_download reported DONE on a corrupted symlinked blob. Verified real
+file presence by GGUF magic bytes + size before use. Lesson: trust bytes,
+not metadata, after any manual cache cleanup.
