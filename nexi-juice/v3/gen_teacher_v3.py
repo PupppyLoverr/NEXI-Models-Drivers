@@ -72,6 +72,8 @@ h3 { font-family: Georgia, serif; }
 
 BRIEF: {brief}
 
+IMPORTANT: every phrase in your output must be original to THIS brief. Do not reuse any sentence, tagline, footer line or structural copy from the example above — it teaches format only, never content.
+
 SPEC:
 """
 
@@ -130,7 +132,7 @@ def main():
     for brief in BRIEFS_V3:
         if brief in done_briefs: continue
         got = None
-        for temp in (0.5, 0.7, 0.9):
+        for temp in (0.7, 0.5, 0.9):
             r = llm.create_completion(EXAMPLE.replace("{brief}", brief), temperature=temp, max_tokens=4500)
             txt = r["choices"][0]["text"]
             idx = len(rows)
