@@ -31,7 +31,9 @@ if v2path.exists():
         v2_rows.append({"messages": [
             {"role": "user", "content": f"Produce a design direction spec as JSON, then build the complete page implementing it.\n\nBRIEF: {r['brief']}"},
             {"role": "assistant", "content": assistant}]})
-print(f"v2 augmentation rows: {len(v2_rows)}")
+if len(rows) >= 12:
+    v2_rows = []  # sufficient rich data — thin pages would only dilute the richness fix
+print(f"v2 augmentation rows used: {len(v2_rows)} (conditional on rich yield < 12)")
 
 # token stats with the training tokenizer
 from transformers import AutoTokenizer
