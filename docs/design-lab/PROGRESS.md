@@ -124,3 +124,26 @@ teacher output (96/100 on craft for a passing page)
 + eval = tight. Mitigation armed: kill generator after pair ~30 if needed;
 pipeline proceeds with whatever exists (>=12 pairs minimum gate)
 **Next 30min:** measure retry rate under new prompt; first valid responsive pair
+
+## Update 6 — T+3h
+
+**Elapsed:** 3h / 48h
+**Completed:**
+- anti-copy gate CALIBRATED after evidence: single-phrase leakage (4 chained
+  ngrams) now accepted, wholesale copying (>=10 ngrams) rejected — validated
+  live: pair-2 attempts showed overlap 251 and 39, both correctly rejected
+- exemplar's most-copied phrase rewritten (the transferable "real excerpt
+  from a real job" construction was the copy-magnet)
+- pair 1/40 HARVESTED from a passing attempt without regeneration
+- HARD TIME CAP armed: teacher generation killed automatically at T+8h
+  (18:29 UTC); pipeline proceeds with whatever valid pairs exist (est 15-20).
+  Rationale: chasing all 40 pairs would consume the entire iteration budget;
+  v2 proved the mechanism with 19 — richer data matters more than more briefs
+- FINAL_REPORT.md live draft + TRAINING.md complete (2 of 8 deliverables early)
+**Training status:** teacher gen pair 2/40 in retries — invoicing brief is
+semantically adjacent to exemplar's ledger concept = copy-magnet. Rate
+~20min/pair expected average
+**Benchmark status:** unchanged
+**Resources:** steady; no regen-restart since config lock
+**Blocker:** none new — accepted retry economics as designed cost
+**Next 30min:** pair 2 resolution; pace measurement under calibrated gate
