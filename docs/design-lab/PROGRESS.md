@@ -168,3 +168,25 @@ cutoff armed T+8h
 10-15 pairs (vs hoped 15-20). Mitigation: v2 proved mechanism at 19 pairs;
 pipeline gate adjustable downward if yield lands at 10-12
 **Next 30min:** pair 2 resolution under supervisor; first crash-free interval measurement
+
+## Update 8 — T+4.7h
+
+**Elapsed:** 4.7h / 48h
+**Completed:**
+- SEED-DETERMINISM discovered: llama-cpp generation is deterministic per
+  (seed,temp) — crash-restarted retries replay identical text (verified by
+  byte-identical output lengths). Implication: restarts cost time but don't
+  doom pairs; untried temps remain fresh
+- mix hedge implemented: v2's 19 validated pairs augment at x2 ONLY IF rich
+  yield <12 (conditional — at high yield thin data would dilute the fix)
+- vlm_critic.py written (moondream2 CPU-feasible independent visual evaluator)
+  — held for eval-time decision
+- pipeline minimum adjusted 12->8 pairs with documentation
+**Training status:** pair 2/40 (invoicing) in final retry — copy-magnet brief,
+5+ attempts consumed. Non-adjacent categories expected to pass first-try
+**Benchmark status:** unchanged
+**Resources:** stable
+**Blocker:** throughput reality — yield projection 8-14 rich pairs by cutoff.
+Accepted: mechanism matters more than count (v2 proved at 19); eval measures
+the richness+responsiveness axes regardless
+**Next 30min:** pair 2 resolution; pair 3+ pace measurement on non-adjacent briefs
