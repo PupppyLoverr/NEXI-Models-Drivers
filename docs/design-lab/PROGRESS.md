@@ -190,3 +190,22 @@ pipeline gate adjustable downward if yield lands at 10-12
 Accepted: mechanism matters more than count (v2 proved at 19); eval measures
 the richness+responsiveness axes regardless
 **Next 30min:** pair 2 resolution; pair 3+ pace measurement on non-adjacent briefs
+
+## Update 9 — T+5.5h
+
+**Elapsed:** 5.5h / 48h
+**Completed:**
+- pair 2 banked at temp 0.9 with ZERO exemplar overlap — retry loop's design
+  validated end-to-end (copied attempts rejected, original accepted)
+- PACE CONFIRMED: pair 3 passed first-try (~15min, non-adjacent brief) —
+  copy-magnet behavior is specific to ledger-adjacent briefs, not general
+- TRAINING REBALANCED: 150 steps x accum 6 x seq 2816 (~7h vs ~16h est) —
+  still 6-8 epochs over unique data; a measured result + iteration window
+  beats a perfect run that never finishes
+- cutoff extended T+8h -> T+11h: training slack reinvested in brief diversity
+  (a measured v2 limitation); projection 20-28 rich pairs
+**Training status:** 3/40 banked, generator healthy under supervisor
+**Benchmark status:** unchanged
+**Resources:** stable, disk 31GB free
+**Blocker:** none
+**Next 30min:** pairs 4-5; first SaaS-category completion rate measurement
