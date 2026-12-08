@@ -259,3 +259,19 @@ landscape-oriented exemplar is the sharpest structural test in the set
 **Resources:** stable
 **Blocker:** none
 **Next 30min:** mobile brief behavior (first true phone-width layouts)
+
+## Update 13 — T+9h
+
+**Elapsed:** 9h / 48h
+**Completed:**
+- 14/40 pairs banked (35%); all SaaS + all dashboards + first mobile UI
+- SECOND validation-blindness fix (documented): section-count gate rejected
+  dense single-screen mobile UIs (nurse handoff: 22 elements, 2 sections).
+  Recalibrated to element-density >=10 — discriminates: rich mobile UI 22,
+  rich landing 13, thin-v2 6
+- pace ~2.5-3 pairs/hour; projection 20-24 by cutoff (T+11h, ~2.4h away)
+**Training status:** gen 14/40, ecommerce category next
+**Benchmark status:** unchanged
+**Resources:** stable
+**Blocker:** none
+**Next 30min:** remaining mobile + ecommerce briefs

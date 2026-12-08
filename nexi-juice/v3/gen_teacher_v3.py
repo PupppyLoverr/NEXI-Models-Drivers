@@ -108,7 +108,7 @@ def valid_page(html):
     text = re.sub(r"<[^>]+>|\s+", " ", re.sub(r"<style>.*?</style>", "", html, flags=re.S))
     if len(_ngrams(html) & EXEMPLAR_NGRAMS) >= 10: return False
     if len(text.split()) < 60: return False
-    if len(re.findall(r"<section|<div class=\"(?:section|hero|card)", html)) < 4: return False
+    if len(re.findall(r"<div|<li|<section|<tr|<input|<button|<label", html)) < 10: return False
     if "fonts.googleapis" in html or "<link" in html: return False
     if "lorem" in html.lower(): return False
     if 'name="viewport"' not in html and "name='viewport'" not in html: return False
