@@ -18,3 +18,13 @@ requirement axis before scaling generation, not just craft quality.
 hf_hub_download reported DONE on a corrupted symlinked blob. Verified real
 file presence by GGUF magic bytes + size before use. Lesson: trust bytes,
 not metadata, after any manual cache cleanup.
+
+## F4. Silent generator death + pipeline ambiguity (T+3.6h)
+Teacher generator died silently mid-attempt (no crash trace — suspected
+llama.cpp segfault). TWO design flaws exposed: (1) no auto-restart — ~40min
+of idle CPU before detection; (2) the pipeline watchdog could not distinguish
+"generator finished" from "generator crashed" and fired early — correctly
+ABORTED by the >=12-pair minimum gate, which validated that gate's existence.
+Fixes: supervisor loop auto-restarts generator until 40 pairs or cutoff;
+pipeline re-armed. Lesson: every long-running process needs a supervisor,
+and completion-detection must be crash-aware.
