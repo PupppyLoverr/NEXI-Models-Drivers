@@ -209,3 +209,21 @@ the richness+responsiveness axes regardless
 **Resources:** stable, disk 31GB free
 **Blocker:** none
 **Next 30min:** pairs 4-5; first SaaS-category completion rate measurement
+
+## Update 10 — T+6h
+
+**Elapsed:** 6h / 48h
+**Completed:**
+- 5/40 pairs banked; pace stabilized ~20min/pair incl retries
+- F5 finding documented: few-shot imitation overwhelms anti-copy instructions
+  (overlap 251 verbatim copying of bicycle copy INTO an invoicing brief);
+  validation+temperature-escalation is the working mitigation
+- zero generator crashes since supervisor deployed
+**Training status:** teacher gen 5/40, pair 6 in progress; yield projection
+19-21 pairs by T+11h cutoff
+**Benchmark status:** unchanged
+**Resources:** stable
+**Blocker:** none
+**Next 30min:** pairs 6-7; verify mobile/dashboard category behavior
+(upcoming briefs 9-13 test non-landing-page layouts vs the landscape-biased
+exemplar)
