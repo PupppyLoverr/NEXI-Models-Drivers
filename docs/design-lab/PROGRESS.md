@@ -275,3 +275,19 @@ landscape-oriented exemplar is the sharpest structural test in the set
 **Resources:** stable
 **Blocker:** none
 **Next 30min:** remaining mobile + ecommerce briefs
+
+## Update 14 — T+10h
+
+**Elapsed:** 10h / 48h
+**Completed:**
+- 15/40 pairs; farmers-market mobile brief was a copy-magnet (0.7 wholesale
+  overlap 251 rejected, 0.5 also copied) — passed at temp 0.9, validating the
+  retry-order design once more
+- cutoff T+11h in ~70min; projected final yield 18-21 pairs — well above the
+  >=8 pipeline minimum, likely triggering the x2-only v2-augmentation hedge
+  or pure-rich training
+**Training status:** gen 15/40, cutoff 21:29 UTC
+**Benchmark status:** unchanged
+**Resources:** stable
+**Blocker:** none — copy-magnet briefs cost ~45min each but resolve
+**Next 30min:** final mobile + first ecommerce briefs
