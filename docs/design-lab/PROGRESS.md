@@ -98,3 +98,29 @@ seq_len decision
 **Next 30min:** pairs 3-4 validation; watch for retry rate changes across
 categories (mobile/dashboard briefs may challenge the exemplar's landscape
 layout bias)
+
+## Update 5 — T+2h
+
+**Elapsed:** 2h / 48h
+**Completed:**
+- RESPONSIVE-BLINDNESS FIX: teacher pages had zero responsive signals — caught
+  by dry-running eval harness on teacher output before scaling. Exemplar now
+  includes viewport meta + mobile media queries; validation REQUIRES both.
+  Pairs 1-3 discarded and regenerating (FAILURES.md F2)
+- ANTI-COPY VALIDATION PROVEN: first regen attempt correctly REJECTED —
+  Inkling copied the exemplar's logbook passage verbatim (6-gram overlap).
+  The gate designed after v1's poisoning failure works.
+- RETRY-RATE FIX: copying at temp 0.5 with a rich exemplar is frequent;
+  prompt now has explicit no-copy instruction + temp order flipped (0.7 first)
+- TRAINING.md written (full reproducible guide) — deliverable 2 of 8 done early
+- auto-committer running: pairs + progress heartbeat to git every 30min
+  without needing me
+**Training status:** teacher regen pair 1/40, validation stack now:
+richness + responsiveness + anti-copy
+**Benchmark status:** rubric+functional harness validated end-to-end on real
+teacher output (96/100 on craft for a passing page)
+**Resources:** steady state, disk 31GB free
+**Blocker:** time math — worst case 40 pairs x ~23min = 15h gen + 15h train
++ eval = tight. Mitigation armed: kill generator after pair ~30 if needed;
+pipeline proceeds with whatever exists (>=12 pairs minimum gate)
+**Next 30min:** measure retry rate under new prompt; first valid responsive pair
