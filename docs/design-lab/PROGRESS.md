@@ -76,3 +76,25 @@ if per-pair time exceeds ~15min consistently, will trim max_tokens to 3500
 at the cost of some page length, or cut to 30 briefs
 **Next 30min:** first validation results; GPU driver status from worker session;
 seq_len decision
+
+## Update 4 — T+1h
+
+**Elapsed:** 1h / 48h
+**Completed:**
+- Teacher pairs 1-2/40 VALIDATED on first attempts (spec+page pass all
+  richer gates). Pair 1: 234 words copy, 1983 chars CSS, 4 sections —
+  vs v2's typical ~80 words. Richer-data fix is working at the source.
+- Concept diversity check: pair 1 echoed exemplar's "ledger" framing,
+  pair 2 distinct ("invoice as physical artifact") — monitoring continues
+- GPU detour closed: driver install bricked the worker VM's boot, user
+  elected CPU-only autonomous path. Logged as failure lesson.
+- Pipeline watchdog armed: fires mix->train->merge->export->eval chain
+  automatically when teacher generation completes
+**Training status:** teacher gen 2/40, pace ~18min/pair (ETA ~11h for all
+40; cutoff decision at pair 30 if pace degrades)
+**Benchmark status:** unchanged
+**Resources:** 10.2GB RSS generator at 680% CPU, disk 32GB free
+**Blocker:** none
+**Next 30min:** pairs 3-4 validation; watch for retry rate changes across
+categories (mobile/dashboard briefs may challenge the exemplar's landscape
+layout bias)
