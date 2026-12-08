@@ -2,3 +2,5 @@
 {"t_hours": 0.5, "phase": "teacher_gen", "completed": "v3 pipeline built+launched: 40 train briefs, 10 eval briefs, richer validation, eval harness v3, chain orchestrator", "training": "teacher gen pair 1/40", "bench": "deferred to post-training sweep", "resources": "10.5GB RAM generator, 32GB disk, no gpu", "blocker": null}
 {"t_epoch": 1796731226, "pairs_ok": 0
 0, "auto": true}
+{"t_epoch": 1796733026, "pairs_ok": 0
+0, "auto": true}

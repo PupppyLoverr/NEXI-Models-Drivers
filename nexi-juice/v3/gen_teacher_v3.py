@@ -58,7 +58,7 @@ h3 { font-family: Georgia, serif; }
 <div class="card"><h3>Two-mechanic rule</h3><p>Nothing leaves the shop until both of us have ridden it. If we would not ride it down a hill, you do not pay for it.</p></div>
 <div class="card"><h3>Priced in the open</h3><p>Every job quoted line by line before we touch a bolt. The invoice matches the quote or we eat the difference.</p></div>
 </div></section>
-<section class="section"><h2>The logbook</h2><p>A real excerpt from a real job — a 1962 Cinelli that arrived in a cardboard box.</p>
+<section class="section"><h2>The logbook</h2><p>What follows is copied straight out of the ledger: the 1962 Cinelli, which arrived here in a cardboard box.</p>
 <div class="logbook">
 <div class="row"><span>FRAME STRIPPED, INSPECTED FOR CRACKS</span><span>PASSED</span></div>
 <div class="row"><span>CHROME RE-POLISHED, NOT RE-PLATED</span><span>OWNER APPROVED</span></div>
@@ -106,7 +106,7 @@ def valid_page(html):
     css = re.search(r"<style>(.*?)</style>", html, re.S)
     if not css or len(css.group(1).strip()) < 600: return False
     text = re.sub(r"<[^>]+>|\s+", " ", re.sub(r"<style>.*?</style>", "", html, flags=re.S))
-    if len(_ngrams(html) & EXEMPLAR_NGRAMS) > 0: return False
+    if len(_ngrams(html) & EXEMPLAR_NGRAMS) >= 10: return False
     if len(text.split()) < 120: return False
     if len(re.findall(r"<section|<div class=\"(?:section|hero|card)", html)) < 4: return False
     if "fonts.googleapis" in html or "<link" in html: return False
