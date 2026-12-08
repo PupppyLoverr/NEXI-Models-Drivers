@@ -28,3 +28,14 @@ ABORTED by the >=12-pair minimum gate, which validated that gate's existence.
 Fixes: supervisor loop auto-restarts generator until 40 pairs or cutoff;
 pipeline re-armed. Lesson: every long-running process needs a supervisor,
 and completion-detection must be crash-aware.
+
+## F5. Anti-copy instruction ignored under few-shot pressure (T+5.8h, FINDING)
+Even with an explicit, correctly-placed "every phrase must be original"
+instruction, Inkling-IQ2 at temp 0.7 wholesale-copied the exemplar for
+ledger-adjacent briefs (overlap 251/251 ngrams — literally reproducing
+bicycle-restoration copy for an invoicing brief). Few-shot imitation
+overwhelms instruction-following in this regime; possibly compounded by
+IQ2_XXS aggressive quantization. Mitigation that works: the ngram gate +
+temperature escalation — retries eventually produce zero-overlap original
+pages. Cost: time. Lesson for future pipelines: do not rely on instructions
+to prevent copying; rely on validation + domain-locked exemplar copy.
