@@ -147,3 +147,24 @@ semantically adjacent to exemplar's ledger concept = copy-magnet. Rate
 **Resources:** steady; no regen-restart since config lock
 **Blocker:** none new — accepted retry economics as designed cost
 **Next 30min:** pair 2 resolution; pace measurement under calibrated gate
+
+## Update 7 — T+4h
+
+**Elapsed:** 4h / 48h
+**Completed:**
+- F4 diagnosed+fixed: silent generator death (suspected llama.cpp segfault)
+  cost ~40min before detection. Supervisor now auto-restarts gen until done
+  or cutoff; pipeline re-armed; the >=12-pair minimum gate proved itself by
+  aborting the false-trigger correctly
+- benchmark/ deliverable scaffold committed
+- copy analysis: rejected attempts show wholesale lifting (testimonials,
+  footer lines, narrative fragments) — gate discrimination is correct,
+  copying is intrinsic to rich-exemplar few-shot at low temps (the bait effect)
+**Training status:** teacher gen restarting pair 2/40 under supervisor;
+cutoff armed T+8h
+**Benchmark status:** unchanged
+**Resources:** 29GB RAM avail, disk 31GB free
+**Blocker:** generation throughput — realistic yield by cutoff now est
+10-15 pairs (vs hoped 15-20). Mitigation: v2 proved mechanism at 19 pairs;
+pipeline gate adjustable downward if yield lands at 10-12
+**Next 30min:** pair 2 resolution under supervisor; first crash-free interval measurement
