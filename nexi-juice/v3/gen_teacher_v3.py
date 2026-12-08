@@ -16,6 +16,7 @@ SPEC:
 PAGE:
 <html>
 <head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
 body { margin: 0; background: #E8DCC8; color: #1A1410; font-family: Helvetica, Arial, sans-serif; font-size: 17px; line-height: 1.6; }
 h1 { font-family: Georgia, serif; font-size: 58px; letter-spacing: -1px; margin: 0 0 24px; line-height: 1.05; }
@@ -39,6 +40,13 @@ h3 { font-family: Georgia, serif; }
 .quote { font-family: Georgia, serif; font-size: 26px; font-style: italic; max-width: 640px; color: #3D2E22; }
 .attrib { font-family: monospace; font-size: 13px; margin-top: 16px; letter-spacing: 1px; }
 .footer { padding: 48px 10vw; font-family: monospace; font-size: 13px; display: flex; justify-content: space-between; }
+@media (max-width: 640px) {
+  h1 { font-size: 36px; }
+  .hero, .section { padding: 48px 6vw; }
+  .cards { flex-direction: column; }
+  .nav span:last-child { display: none; }
+  .footer { flex-direction: column; gap: 8px; }
+}
 </style>
 </head>
 <body>
@@ -101,6 +109,8 @@ def valid_page(html):
     if len(re.findall(r"<section|<div class=\"(?:section|hero|card)", html)) < 4: return False
     if "fonts.googleapis" in html or "<link" in html: return False
     if "lorem" in html.lower(): return False
+    if 'name="viewport"' not in html and "name='viewport'" not in html: return False
+    if "@media" not in html: return False
     return True
 
 def main():
