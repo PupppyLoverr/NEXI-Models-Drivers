@@ -61,7 +61,7 @@ def main() -> int:
         lr_scheduler_type="cosine",
         warmup_steps=max(10, a.steps // 20),
         logging_steps=10,
-        save_steps=100,
+        save_steps=25,
         report_to=[],
         bf16=False, fp16=False,
         dataloader_num_workers=0,

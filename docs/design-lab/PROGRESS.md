@@ -332,3 +332,16 @@ landscape-oriented exemplar is the sharpest structural test in the set
 **Resources:** CPU 740%, RAM 11GB used — headroom confirmed
 **Blocker:** none — cost of the fix is +4h training time, absorbed by slack
 **Next 30min:** monitor; first checkpoint at step 100 in ~7.5h
+
+## Update 17 — T+13h
+
+**Elapsed:** 13h / 48h
+**Completed:** training hardened — save_steps reduced 100->25 (max loss on
+  crash now ~1.7h not 7.7h), watchdog armed (auto-restart + auto-resume);
+  relaunch cost 4 steps, worth it
+**Training status:** step 11/150, 235s/step stable, RAM 12GB flat, ETA ~9h
+  (done ~T+22h, eval ~T+23.5h)
+**Benchmark status:** unchanged
+**Resources:** CPU steady, no memory creep — checkpointing config validated
+**Blocker:** none
+**Next 30min:** monitoring only; training is the critical path
