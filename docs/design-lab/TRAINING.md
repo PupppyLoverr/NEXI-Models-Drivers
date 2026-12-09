@@ -53,3 +53,14 @@ LLAMA_CPP_DIR=/home/ubuntu/llama.cpp bash common/train/export_gguf.sh \
 ## Automation
 `/home/ubuntu/v3_pipeline.sh` runs stages 2-5 automatically once teacher
 generation completes (waits on process exit, requires >=12 valid pairs).
+
+## v3 run (final, T+11h-T+22h)
+
+Config: 150 steps, seq 2048, rank 16, lr 2e-4 cosine, grad-accum 6,
+gradient checkpointing ON (required — see FAILURES.md F6), CPU fp32.
+Data: 15 rich teacher pairs x6 = 90 examples, zero truncation for 13/15
+(2 examples lose small page tails; max len 2249 vs cap 2048).
+
+Loss curve (trainer_state, per 10 steps):
+0.975 0.775 0.571 0.44 0.35 0.274 0.211 0.161 0.118 0.085 0.067 0.055 0.05 0.045 0.045
+Monotone decrease, no divergence. Wall time 10.4h (~250s/step avg).
