@@ -399,3 +399,14 @@ landscape-oriented exemplar is the sharpest structural test in the set
 **Resources:** stable
 **Blocker:** none
 **Next 30min:** monitor
+
+## Update 23 — T+19h
+
+**Elapsed:** 19h / 48h
+**Completed:** two-thirds of training; step time improved to ~220s (shorter
+  examples in recent batches)
+**Training status:** step 98/150, ETA ~3h (done ~T+22h)
+**Benchmark status:** eval harness ready, fires automatically post-export
+**Resources:** stable
+**Blocker:** none
+**Next 30min:** monitor
