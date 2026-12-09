@@ -367,3 +367,13 @@ landscape-oriented exemplar is the sharpest structural test in the set
 **Resources:** RAM 12GB flat
 **Blocker:** none
 **Next 30min:** monitor
+
+## Update 20 — T+16h
+
+**Elapsed:** 16h / 48h
+**Completed:** one-third of training done, zero incidents since hardening
+**Training status:** step 51/150, ~255s/step, ETA ~7h (done ~T+23h)
+**Benchmark status:** unchanged
+**Resources:** stable
+**Blocker:** none
+**Next 30min:** monitor
