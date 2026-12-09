@@ -377,3 +377,14 @@ landscape-oriented exemplar is the sharpest structural test in the set
 **Resources:** stable
 **Blocker:** none
 **Next 30min:** monitor
+
+## Update 21 — T+17h
+
+**Elapsed:** 17h / 48h
+**Completed:** halfway approaching; loss curve healthy and monotone:
+  0.975 -> 0.775 -> 0.571 -> 0.44 -> 0.35 (steps 10-50), checkpoint-50 secured
+**Training status:** step 70/150, ~260s/step, ETA ~5.7h (done ~T+22.7h)
+**Benchmark status:** unchanged
+**Resources:** stable
+**Blocker:** none
+**Next 30min:** monitor
