@@ -19,7 +19,21 @@ def shot(html_path, png_path, width=1280):
     code = f"""
 import asyncio
 from playwright.async_api import async_playwright
-async def main():
+async def eval_one_temp(brief, cat, mode, gguf, outdir, i, temp):
+    try:
+        html, raw = gen_e2e_page(brief, gguf, temp=temp)
+        (outdir / f"raw_{mode}_{i}.txt").write_text(raw[:20000])
+    except Exception as e:
+        return {"error": str(e)[:200]}
+    hp = outdir / f"page_{mode}_{i}.html"
+    hp.write_text(html)
+    scores = score_page(html)
+    func = functional_checks(html)
+    shot(str(hp), str(outdir / f"shot_{mode}_{i}_desktop.png"), width=1280)
+    shot(str(hp), str(outdir / f"shot_{mode}_{i}_mobile.png"), width=390)
+    return {"score": scores["total"], "checks": scores["checks"], "functional": func}
+
+def main():
     async with async_playwright() as p:
         b = await p.chromium.launch()
         pg = await b.new_page(viewport={{"width": {width}, "height": {height}}})
@@ -47,12 +61,12 @@ def functional_checks(html):
     checks["sections"] = len(re.findall(r"<section|<header|<footer|<nav", html, re.I))
     return checks
 
-def gen_e2e_page(brief, gguf, max_tokens=4096):
+def gen_e2e_page(brief, gguf, max_tokens=4096, temp=0.3):
     """End-to-end spec+page generation (juice v2/v3 models)."""
     from llama_cpp import Llama
     llm = Llama(model_path=gguf, n_ctx=8192, n_threads=7, verbose=False)
     r = llm.create_chat_completion([{"role": "user", "content": V2_PROMPT.format(brief=brief)}],
-                                   temperature=0.3, max_tokens=max_tokens)
+                                   temperature=temp, max_tokens=max_tokens)
     txt = r["choices"][0]["message"]["content"]
     del llm
     txt = re.sub(r"^\s*```(?:html)?\s*", "", txt)
@@ -79,10 +93,26 @@ def eval_one(brief, cat, mode, gguf, outdir, i):
     shot(str(hp), str(outdir / f"shot_{mode}_{i}_mobile.png"), width=390)
     return {"score": scores["total"], "checks": scores["checks"], "functional": func}
 
+def eval_one_temp(brief, cat, mode, gguf, outdir, i, temp):
+    try:
+        html, raw = gen_e2e_page(brief, gguf, temp=temp)
+        (outdir / f"raw_{mode}_{i}.txt").write_text(raw[:20000])
+    except Exception as e:
+        return {"error": str(e)[:200]}
+    hp = outdir / f"page_{mode}_{i}.html"
+    hp.write_text(html)
+    scores = score_page(html)
+    func = functional_checks(html)
+    shot(str(hp), str(outdir / f"shot_{mode}_{i}_desktop.png"), width=1280)
+    shot(str(hp), str(outdir / f"shot_{mode}_{i}_mobile.png"), width=390)
+    return {"score": scores["total"], "checks": scores["checks"], "functional": func}
+
 def main():
     base_gguf, v2_gguf, v3_gguf, outdir = sys.argv[1], sys.argv[2], sys.argv[3], Path(sys.argv[4])
+    temp = float(sys.argv[5]) if len(sys.argv) > 5 else 0.3
     outdir.mkdir(parents=True, exist_ok=True)
-    models = {"base": base_gguf}
+    models = {}
+    if base_gguf != "NONE": models["base"] = base_gguf
     if v2_gguf != "NONE": models["v2"] = v2_gguf
     if v3_gguf != "NONE": models["v3"] = v3_gguf
     results = []
@@ -91,7 +121,7 @@ def main():
         row = {"brief": brief, "category": cat}
         for mode, gguf in models.items():
             print(f"  [{i+1}/{len(EVAL_BRIEFS_V3)}] {mode} generating...", flush=True)
-            row[mode] = eval_one(brief, cat, mode, gguf, outdir, i)
+            row[mode] = eval_one(brief, cat, mode, gguf, outdir, i) if mode == "base" else eval_one_temp(brief, cat, mode, gguf, outdir, i, temp)
         results.append(row)
         line = f"[{i+1}/{len(EVAL_BRIEFS_V3)}] {cat}/{brief[:30]}:"
         for mode in models:

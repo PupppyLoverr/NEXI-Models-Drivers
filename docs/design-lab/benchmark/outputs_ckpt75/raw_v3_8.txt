@@ -1,0 +1,72 @@
+SPEC:
+{
+ "concept": "A magazine page printed on warm paper, the layout is a ledger-style editorial layout with a narrow photo column and a rich typographic lead-in",
+ "typography": {
+ "display": "Georgia serif 60px for the hero headline, 14pt sans-serif for body",
+ "spacing": "8pt grid, tight line height 1.5 on the editorial column"
+ },
+ "palette": [
+ "#E3A94E",
+ "#1A1A1A",
+ "#F5F1E4"
+ ],
+ "spacing": "8-grid system, consistent padding between sections",
+ "copy_hooks": [
+ "The light in the cellar is the same light that made the wine",
+ "Every bottle is a ledger entry"
+ ],
+ "signature_elements": [
+ "ruled ledger lines",
+ "monospace serial numbers"
+ ],
+ "anti_patterns": [
+ "no gradients",
+ "no stock-photo stock"
+ ],
+ "hero_headline": "WINE IS NOT JUST FLUID — IT IS LIGHT, TIME AND THE CELLAR LIGHT"
+}
+
+PAGE:
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { margin: 0; background: #F5F1E4; color: #1A1A1A; font-family: Georgia, serif; font-size: 16px; line-height: 1.5; }
+h1 { font-size: 64px; letter-spacing: -2px; margin: 0 0 24px; line-height: 1.1; }
+h2 { font-size: 36px; letter-spacing: 1px; margin: 0 0 16px; }
+.nav { display: flex; justify-content: space-between; padding: 24px 120px; font-family: monospace; font-size: 14px; letter-spacing: 1px; border-bottom: 2px solid #1A1A1A; }
+.nav a { color: #1A1A1A; text-decoration: none; margin-left: 32px; }
+.hero { padding: 96px 120px; background: #1A1A1A; color: #F5F1E4; }
+.hero h1 { color: #E3A94E; font-size: 56px; }
+.hero .cta { display: inline-block; padding: 16px 32px; border: 2px solid #E3A94E; margin-top: 24px; font-family: monospace; letter-spacing: 2px; }
+.section { padding: 72px 120px; border-bottom: 1px solid #B89E7A; }
+.section h2 { margin: 0 0 16px; letter-spacing: 2px; }
+.section p { max-width: 600px; }
+.gallery { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; margin-top: 32px; }
+@media (max-width: 768px) { .gallery { grid-template-columns: 1fr; } }
+.img { width: 100%; border: 1px solid #B89E7A; }
+.meta { font-family: monospace; font-size: 12px; display: inline-block; padding: 4px 12px; border: 1px solid #1A1A1A; margin-bottom: 12px; }
+.quote { font-style: italic; font-size: 28px; max-width: 640px; margin: 0; }
+.footer { padding: 48px 120px; font-family: monospace; font-size: 12px; display: flex; justify-content: space-between; border-top: 1px solid #B89E7A; }
+@media (max-width: 768px) { padding: 32px 120px; }
+</style>
+</head>
+<body>
+<nav class="nav"><span>LEDGER NO. 14 — MARCH</span><span><a href="#">LIGHTING</span><a href="#">WINE</a><a href="#">EDITORIAL</a></span>
+<section class="hero"><h1>WINE IS NOT JUST FLUID — IT IS LIGHT, TIME AND THE CELLAR LIGHT</h1><p>THE FIRST DIGITAL MAGNITUDE FOR URBAN VINICULTURE</p><a class="cta" href="#">See the cellar</a></section>
+<section class="section"><h2>THE CELLAR LIGHT</h2><p>Every bottle is a ledger entry. The light in the cellar is the same light that made the wine — and it is the light that remembers it.</p>
+<div class="gallery"><div class="img"><img src="https://placehold.co/800x600/1A1A1A/E3A94E?text=CELLAR+LIGHTING" alt="cellar lighting"></div><div class="img"><img src="https://placehold.co/600x800/E3A94E/1A1A1A?text=BOTTLE+LEDGER" alt="bottle serial"></div></div></section>
+<section class="section"><h2>NO GRADIENT, NO STOCK PHOTO</h2><p>THE PAGE IS MADE ON WARM PAPER, THE TYPOGRAPH IS TYPE, THE COLORS ARE HUMAN.</p></section>
+<section class="section"><p class="quote">The wine is not the bottle. It is the light in the cellar, the way it waits, the way it changes when you open it.</p></section>
+<footer class="footer"><span>LEDGER NO. 14 — MARCH</span><span>PHOTO BY THE EDITOR</span><span>RULED HEADINGS</span></footer>
+</body>
+</html>
+</body>
+</html>
+</fieldset>
+</head>
+</body>
+</html>
+</fieldset>
+</html>
+</html>

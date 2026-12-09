@@ -1,0 +1,30 @@
+page_base_0.html NOPAGE
+page_base_1.html ok 0.94 0.23
+page_base_2.html NOPAGE
+page_base_3.html NOPAGE
+page_base_4.html ok 0.78 0.78
+page_base_5.html ok 0.63 0.63
+page_base_6.html ok 0.63 0.58
+page_base_7.html ok 1 0.97
+page_base_8.html ok 0.63 0.63
+page_base_9.html NOPAGE
+page_v2_0.html ok 1 0.2
+page_v2_1.html ok 1 0.22
+page_v2_2.html ok 1 0.91
+page_v2_3.html ok 1 0.84
+page_v2_4.html NOPAGE
+page_v2_5.html NOPAGE
+page_v2_6.html ok 1 0.2
+page_v2_7.html NOPAGE
+page_v2_8.html ok 1 0.21
+page_v2_9.html ok 1 0.15
+page_v3_0.html ok 0.82 0.14
+page_v3_1.html NOPAGE
+page_v3_2.html NOPAGE
+page_v3_3.html COLLAPSED 0.08 0.03
+page_v3_4.html COLLAPSED 0.3 0.04
+page_v3_5.html ok 0.9 0.11
+page_v3_6.html NOPAGE
+page_v3_7.html ok 1 0.17
+page_v3_8.html ok 0.82 0.18
+page_v3_9.html NOPAGE

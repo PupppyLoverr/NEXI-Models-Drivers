@@ -1,0 +1,283 @@
+<html>
+<head>
+<style>
+body {
+    font-family: Georgia, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+    box-sizing: border-box;
+    line-height: 1.6;
+}
+
+.container {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    max-width: 400px;
+    width: 90%;
+    min-height: 600px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 0 0 10px 10px;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.photo-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-card .card-info {
+    padding: 10px;
+    text-align: center;
+}
+
+.photo-card .card-info h3 {
+    margin: 0 0 5px 0;
+    font-size: 18px;
+}
+
+.photo-card .card-info p {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.card-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.card-actions button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.card-actions button:hover {
+    background-color: #45a049;
+}
+
+.card-actions button.secondary {
+    background-color: #2196F3;
+}
+
+.card-actions button.secondary:hover {
+    background-color: #1a73e1;
+}
+
+.card-actions button.danger {
+    background-color: #f44336;
+}
+
+.card-actions button.danger:hover {
+    background-color: #e53935;
+}
+
+.card-actions button:active {
+    transform: scale(0.98);
+}
+
+.card-actions button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.card-actions button:disabled:hover {
+    background-color: #ccc;
+}
+
+.card-actions button:disabled:hover {
+    background-color: #ccc;
+}
+
+.card-actions button:active {
+    transform: scale(0.98);
+}
+
+.card-actions button:active:hover {
+    transform: scale(0.98);
+}
+
+.card-actions button:active:active {
+    transform: scale(0.96);
+}
+
+.card-actions button:active:active:hover {
+    transform: scale(0.96);
+}
+
+.card-actions button:active:active:active {
+    transform: scale(0.94);
+}
+
+.card-actions button:active:active:active:hover {
+    transform: scale(0.94);
+}
+
+.card-actions button:active:active:active:active {
+    transform: scale(0.92);
+}
+
+.card-actions button:active:active:active:active:hover {
+    transform: scale(0.92);
+}
+
+.card-actions button:active:active:active:active:active {
+    transform: scale(0.9);
+}
+
+.card-actions button:active:active:active:active:active:hover {
+    transform: scale(0.9);
+}
+
+.card-actions button:active:active:active:active:active:active {
+    transform: scale(0.8);
+}
+
+.card-actions button:active:active:active:active:active:active:hover {
+    transform: scale(0.8);
+}
+
+.card-actions button:active:active:active:active:active:active:active {
+    transform: scale(0.7);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:hover {
+    transform: scale(0.7);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(0.6);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(0.6);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(0.5);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(0.5);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(0.4);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(0.4);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(0.3);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(0.3);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(0.2);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(0.2);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(0.1);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(0.1);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(0);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(0);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(-0.1);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(-0.1);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(-0.1);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(-0.1);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(-0.1);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(-0.1);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(-0.1);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:hover {
+    transform: scale(-0.1);
+}
+
+.card-actions button:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:active:
+</body></html>

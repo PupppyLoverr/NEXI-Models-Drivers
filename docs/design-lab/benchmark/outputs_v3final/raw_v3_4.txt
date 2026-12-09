@@ -1,0 +1,80 @@
+SPEC:
+{
+ "concept": "A page of dense, trustworthy data rendered as a working paper \u2014 no gradients, no soft shadows, no decorative UI",
+ "palette": [
+  "#0F172C",
+  "#E2E8FB",
+  "#B91D4B",
+  "#2A3A52"
+ ],
+ "typography": {
+  "body": "Inter 590-620",
+  "heading": "Inter 600"
+ },
+ "spacing": "dense",
+ "copy_hooks": [
+  "The figure that breaks the story",
+  "The one fact that changes everything"
+ ],
+ "signature_elements": [
+  "monospace data tables",
+  "no stock-photo hero"
+ ],
+ "anti_patterns": [
+  "no lorem ipsum",
+  "no soft UI",
+  "no lorem ipsum"
+ ]
+}
+
+PAGE:
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { margin: 0; background: #0B1227; color: #E2E8FB; font-family Inter, system-ui; font-size: 62px; }
+h1 { font-family Inter 600; font-size: 72px; letter-spacing: -2px; margin: 20px 0 16px; line-height: 1.1; }
+h2 { font-family Inter 580; font-size: 40px; margin: 24px 0 16px; }
+h3 { font-family Inter 560; font-size: 26px; }
+.nav { display: flex; justify-content: space-between; padding: 24px 90vw; border-bottom: 2px solid #E2E8FB; font-family monospace; font-size: 14px; }
+.cta { display: inline-block; padding: 14px 32px; background: #B91D4B; color: #E2E8FB; font-family Inter 580; border-radius: 4px; margin-top: 20px; box-shadow: 0 4px 14px rgba(233, 29, 75, 0.3); }
+.section { padding: 60px 90vw; }
+.section h2 { font-size: 40px; }
+.about { background: #0B1227; border-left: 4px solid #B91D4B; }
+.about h3 { font-size: 34px; }
+.data { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid #E2E8FB; padding: 32px 0; }
+.data div { display: flex; justify-content: space-between; font-family monospace; font-size: 14px; }
+.quote { font-family Georgia; font-style: italic; font-size: 38px; line-height: 1.8; max-width: 700px; }
+.signature { font-family monospace; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; margin-top: 28px; }
+.footer { padding: 40px 90vw; font-family monospace; font-size: 12px; display: flex; justify-content: space-between; }
+@media (max-width: 640px) { h1 { font-size: 48px; } .section { padding: 40px 6vw; } .nav { padding: 20px 6vw; } .nav span { display: none; } }
+</style>
+</head>
+<body>
+<nav class="nav"><span>INVESTIGATIVE REPORT: FLEA-FASHION SUPPLIES</span><span>EDITION 1</span></nav>
+<section class="section"><h1>THE FIGURE THAT BREAKS THE STORY</h1><p class="signature">Compiled from the original data set</p><p class="quote">We were told the figures were averages. The data set is not.</p><div class="section">
+<div><span>WAREHOUSE LOCATIONS</span><span>14,207</span></div>
+<div><span>WAREHOUSE OPERATIONS</span><span>7,101</span></div>
+<div class="section"><p class="signature">MONITORING THE FIGURES</p><p class="signature">REVIEW OF THE ORIGINAL DATA SET</p></div>
+</section>
+<section class="section about">
+<h2>WHAT THIS REPORT EXAMINES</h2>
+<p class="signature">A COMPLETE RE-READ OF THE ORIGINAL DATA</p>
+<h3>The reality of the figures</h3>
+<p class="signature">WHAT WE ARE TESTING</p>
+<div class="data">
+<div><span>WAREHOUSE LOCATIONS</span><span>14,207</span></div>
+<div><span>WAREHOUSE OPERATIONS</span><span>7,101</span></div>
+<div class="data"><span>SHIPMENT VOLUMES</span><span>3.1 BILLION PKG-YEARS</span></div>
+<div class="data"><span>WAREHOUSE OPERATIONS</span><span>7,101</span></div>
+</div>
+</section>
+<section class="section">
+<h2>THE FIGURE THAT MATTERS</h2>
+<p class="signature">THE ONE FACT THAT CHANGES EVERYTHING</p>
+<p class="quote">We were told the figures were averages. The data set is not. One item, one location, one month. That is the figure that breaks the story.</p>
+<p class="signature">TESTING THE ORIGINAL DATA SET</p>
+</section>
+<section class="footer"><span>COMPILED FROM THE ORIGINAL DATA SET</span><span>REVIEW OF THE FIGURES</span><span>NO Stock Photos</span><span>MONOSPACE TABLES</span></section>
+</body>
+</html>

@@ -1,0 +1,53 @@
+{
+ "mission": "NEXI Design Intelligence Lab 48h",
+ "generated_utc": "2026-12-09T12:00:00Z",
+ "models": {
+  "base": {
+   "id": "nexi-4-v4-Q4_K_M",
+   "role": "control baseline"
+  },
+  "v2": {
+   "id": "nexi-juice-v2-Q4_K_M",
+   "role": "prior iteration control"
+  },
+  "v3_ckpt75": {
+   "id": "nexi-juice-v3ckpt75-Q4_K_M",
+   "role": "candidate (less overfit)",
+   "loss": 0.211
+  },
+  "v3_ckpt150": {
+   "id": "nexi-juice-v3-Q4_K_M",
+   "role": "candidate (fully trained)",
+   "loss": 0.045
+  }
+ },
+ "eval_protocol": {
+  "briefs": "10 held-out, disjoint from training, categories: saas/dashboard/mobile/ecommerce/editorial/portfolio",
+  "generation": "llama.cpp, n_ctx 8192, max_tokens 4096, temp 0.3 (controlled) and 0.7 (operating point test)",
+  "rendering": "playwright chromium, desktop 1280 + mobile 390 screenshots",
+  "scoring": "programmatic rubric (craft compliance) + layout-sanity probe (rendered text width fractions)"
+ },
+ "headline_results_temp03": {
+  "rubric_averages": {
+   "base": 39.0,
+   "v2": 37.9,
+   "v3_ckpt150": 51.6,
+   "v3_ckpt75": 59.7
+  },
+  "visual_validity": {
+   "base": "6/10",
+   "v2": "7/10",
+   "v3_ckpt150": "4/10",
+   "v3_ckpt75": "6/10"
+  }
+ },
+ "key_findings": [
+  "rubric scores do not capture layout collapse \u2014 visual validation required (rubric-vs-visual inversion documented)",
+  "degenerate placeholder-echo outputs are a low-temperature phenomenon: 12/12 complete pages at temp 0.5-0.7 vs 4-6/10 failures at 0.3",
+  "overfitting: ckpt150 (loss 0.045, 60 repetitions/example) generalizes worse than ckpt75 (loss 0.211)",
+  "teacher data verified visually good \u2014 student capability is the bottleneck",
+  "teacher pages render correctly: distillation targets are sound"
+ ],
+ "final_eval_temp07": "PENDING \u2014 running",
+ "external_comparison": "UNRESOLVED \u2014 Gestalt/Juice-1 invite-only, no access; per mission rules not claimed"
+}

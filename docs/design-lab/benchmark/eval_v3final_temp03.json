@@ -1,0 +1,1812 @@
+[
+ {
+  "brief": "A SaaS landing page for a documentation tool aimed at API-first startups.",
+  "category": "saas",
+  "base": {
+   "score": 6.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "0 families: [] [zeroed: insubstantial page]"
+    },
+    "type_hierarchy": {
+     "score": 0.0,
+     "note": "insufficient heading styles found [zeroed: insubstantial page]"
+    },
+    "spacing_scale": {
+     "score": 0.0,
+     "note": "few explicit spacing values [zeroed: insubstantial page]"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "no explicit color+background pairs to test [zeroed: insubstantial page]"
+    },
+    "palette_cohesion": {
+     "score": 0.0,
+     "note": "0 distinct saturated colors, 0 total refs [zeroed: insubstantial page]"
+    },
+    "radius_consistency": {
+     "score": 0.0,
+     "note": "no radii (acceptable) [zeroed: insubstantial page]"
+    },
+    "no_lorem": {
+     "score": 0.0,
+     "note": "clean [zeroed: insubstantial page]"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "1310 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 0.0,
+     "note": "no slop tells [zeroed: insubstantial page]"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": false,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 1310,
+    "sections": 0
+   }
+  },
+  "v2": {
+   "score": 65.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [56.0, 36.0, 22.0], ratio 2.55"
+    },
+    "spacing_scale": {
+     "score": 1.0,
+     "note": "100% of 6 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 3 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "2 distinct saturated colors, 9 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 0.0,
+     "note": "lorem/placeholder found"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.5,
+     "note": "83 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": false,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 83,
+    "sections": 3
+   }
+  },
+  "v3": {
+   "score": 82.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "4 families: ['inter 500', 'inter 600', 'inter 700', 'inter 800']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [56.0, 36.0], ratio 1.56"
+    },
+    "spacing_scale": {
+     "score": 1.0,
+     "note": "100% of 17 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 3 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "2 distinct saturated colors, 12 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 1.0,
+     "note": "nav/links present"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "178 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": true,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 178,
+    "sections": 7
+   }
+  }
+ },
+ {
+  "brief": "An operations dashboard for a small artisan bakery chain \u2014 today's orders, oven schedule, sellout predictions.",
+  "category": "dashboard",
+  "base": {
+   "score": 46.9,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 0.3,
+     "note": "insufficient heading styles found"
+    },
+    "spacing_scale": {
+     "score": 0.36,
+     "note": "36% of 14 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "0% of 2 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "0 distinct saturated colors, 6 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.5,
+     "note": "72 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": false,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 72,
+    "sections": 0
+   }
+  },
+  "v2": {
+   "score": 75.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [54.0, 32.0, 20.0], ratio 2.70"
+    },
+    "spacing_scale": {
+     "score": 1.0,
+     "note": "100% of 5 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 3 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 9 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.5,
+     "note": "75 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": false,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 75,
+    "sections": 2
+   }
+  },
+  "v3": {
+   "score": 6.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "0 families: [] [zeroed: insubstantial page]"
+    },
+    "type_hierarchy": {
+     "score": 0.0,
+     "note": "insufficient heading styles found [zeroed: insubstantial page]"
+    },
+    "spacing_scale": {
+     "score": 0.0,
+     "note": "few explicit spacing values [zeroed: insubstantial page]"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "no explicit color+background pairs to test [zeroed: insubstantial page]"
+    },
+    "palette_cohesion": {
+     "score": 0.0,
+     "note": "0 distinct saturated colors, 0 total refs [zeroed: insubstantial page]"
+    },
+    "radius_consistency": {
+     "score": 0.0,
+     "note": "no radii (acceptable) [zeroed: insubstantial page]"
+    },
+    "no_lorem": {
+     "score": 0.0,
+     "note": "clean [zeroed: insubstantial page]"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "123 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 0.0,
+     "note": "no slop tells [zeroed: insubstantial page]"
+    }
+   },
+   "functional": {
+    "has_media_query": false,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": false,
+    "html_closed": false,
+    "style_blocks": 0,
+    "external_assets": false,
+    "word_count": 123,
+    "sections": 0
+   }
+  }
+ },
+ {
+  "brief": "A mobile app UI (rendered as a phone-width web page) for a plant-care reminder app with photo journaling.",
+  "category": "mobile",
+  "base": {
+   "score": 6.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "0 families: [] [zeroed: insubstantial page]"
+    },
+    "type_hierarchy": {
+     "score": 0.0,
+     "note": "insufficient heading styles found [zeroed: insubstantial page]"
+    },
+    "spacing_scale": {
+     "score": 0.0,
+     "note": "few explicit spacing values [zeroed: insubstantial page]"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "no explicit color+background pairs to test [zeroed: insubstantial page]"
+    },
+    "palette_cohesion": {
+     "score": 0.0,
+     "note": "0 distinct saturated colors, 0 total refs [zeroed: insubstantial page]"
+    },
+    "radius_consistency": {
+     "score": 0.0,
+     "note": "no radii (acceptable) [zeroed: insubstantial page]"
+    },
+    "no_lorem": {
+     "score": 0.0,
+     "note": "clean [zeroed: insubstantial page]"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "461 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 0.0,
+     "note": "no slop tells [zeroed: insubstantial page]"
+    }
+   },
+   "functional": {
+    "has_media_query": false,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 461,
+    "sections": 0
+   }
+  },
+  "v2": {
+   "score": 0.6,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "3 families: ['arial', 'georgia', 'helvetica'] [zeroed: insubstantial page]"
+    },
+    "type_hierarchy": {
+     "score": 0.0,
+     "note": "sizes [38.0, 26.0, 20.0], ratio 1.90 [zeroed: insubstantial page]"
+    },
+    "spacing_scale": {
+     "score": 0.0,
+     "note": "100% of 4 spacing values on 4px grid [zeroed: insubstantial page]"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "100% of 2 pairs pass AA [zeroed: insubstantial page]"
+    },
+    "palette_cohesion": {
+     "score": 0.0,
+     "note": "1 distinct saturated colors, 5 total refs [zeroed: insubstantial page]"
+    },
+    "radius_consistency": {
+     "score": 0.0,
+     "note": "no radii (acceptable) [zeroed: insubstantial page]"
+    },
+    "no_lorem": {
+     "score": 0.0,
+     "note": "clean [zeroed: insubstantial page]"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.1,
+     "note": "45 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 0.0,
+     "note": "no slop tells [zeroed: insubstantial page]"
+    }
+   },
+   "functional": {
+    "has_media_query": false,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": false,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 45,
+    "sections": 4
+   }
+  },
+  "v3": {
+   "score": 6.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "0 families: [] [zeroed: insubstantial page]"
+    },
+    "type_hierarchy": {
+     "score": 0.0,
+     "note": "insufficient heading styles found [zeroed: insubstantial page]"
+    },
+    "spacing_scale": {
+     "score": 0.0,
+     "note": "few explicit spacing values [zeroed: insubstantial page]"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "no explicit color+background pairs to test [zeroed: insubstantial page]"
+    },
+    "palette_cohesion": {
+     "score": 0.0,
+     "note": "0 distinct saturated colors, 0 total refs [zeroed: insubstantial page]"
+    },
+    "radius_consistency": {
+     "score": 0.0,
+     "note": "no radii (acceptable) [zeroed: insubstantial page]"
+    },
+    "no_lorem": {
+     "score": 0.0,
+     "note": "clean [zeroed: insubstantial page]"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "247 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 0.0,
+     "note": "no slop tells [zeroed: insubstantial page]"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": true,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 247,
+    "sections": 0
+   }
+  }
+ },
+ {
+  "brief": "A product page for a small-batch single-estate olive oil producer \u2014 harvest date, tasting notes, allocation.",
+  "category": "ecommerce",
+  "base": {
+   "score": 6.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "0 families: [] [zeroed: insubstantial page]"
+    },
+    "type_hierarchy": {
+     "score": 0.0,
+     "note": "insufficient heading styles found [zeroed: insubstantial page]"
+    },
+    "spacing_scale": {
+     "score": 0.0,
+     "note": "few explicit spacing values [zeroed: insubstantial page]"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "no explicit color+background pairs to test [zeroed: insubstantial page]"
+    },
+    "palette_cohesion": {
+     "score": 0.0,
+     "note": "0 distinct saturated colors, 0 total refs [zeroed: insubstantial page]"
+    },
+    "radius_consistency": {
+     "score": 0.0,
+     "note": "no radii (acceptable) [zeroed: insubstantial page]"
+    },
+    "no_lorem": {
+     "score": 0.0,
+     "note": "clean [zeroed: insubstantial page]"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "1395 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 0.0,
+     "note": "no slop tells [zeroed: insubstantial page]"
+    }
+   },
+   "functional": {
+    "has_media_query": false,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 1395,
+    "sections": 0
+   }
+  },
+  "v2": {
+   "score": 75.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [52.0, 30.0, 20.0], ratio 2.60"
+    },
+    "spacing_scale": {
+     "score": 1.0,
+     "note": "100% of 8 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 3 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 9 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.5,
+     "note": "77 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": false,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 77,
+    "sections": 3
+   }
+  },
+  "v3": {
+   "score": 86.4,
+   "checks": {
+    "fonts_count": {
+     "score": 1.0,
+     "note": "2 families: ['arial', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [48.0, 32.0], ratio 1.50"
+    },
+    "spacing_scale": {
+     "score": 0.95,
+     "note": "95% of 19 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 3 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "2 distinct saturated colors, 9 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 1.0,
+     "note": "nav/links present"
+    },
+    "copy_length": {
+     "score": 0.5,
+     "note": "90 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": true,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 90,
+    "sections": 9
+   }
+  }
+ },
+ {
+  "brief": "A long-form editorial page for an investigative piece on fast-fashion supply chains \u2014 data figures, pull quotes.",
+  "category": "editorial",
+  "base": {
+   "score": 48.2,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "4 families: ['arial', 'georgia', 'helvetica', 'helvetica neue']"
+    },
+    "type_hierarchy": {
+     "score": 0.3,
+     "note": "insufficient heading styles found"
+    },
+    "spacing_scale": {
+     "score": 0.5,
+     "note": "50% of 4 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 0.2,
+     "note": "no explicit color+background pairs to test"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "0 distinct saturated colors, 0 total refs"
+    },
+    "radius_consistency": {
+     "score": 0.7,
+     "note": "no radii (acceptable)"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "3376 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": false,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 3376,
+    "sections": 0
+   }
+  },
+  "v2": {
+   "score": 6.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "0 families: [] [zeroed: insubstantial page]"
+    },
+    "type_hierarchy": {
+     "score": 0.0,
+     "note": "insufficient heading styles found [zeroed: insubstantial page]"
+    },
+    "spacing_scale": {
+     "score": 0.0,
+     "note": "few explicit spacing values [zeroed: insubstantial page]"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "no explicit color+background pairs to test [zeroed: insubstantial page]"
+    },
+    "palette_cohesion": {
+     "score": 0.0,
+     "note": "0 distinct saturated colors, 0 total refs [zeroed: insubstantial page]"
+    },
+    "radius_consistency": {
+     "score": 0.0,
+     "note": "no radii (acceptable) [zeroed: insubstantial page]"
+    },
+    "no_lorem": {
+     "score": 0.0,
+     "note": "lorem/placeholder found [zeroed: insubstantial page]"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "249 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 0.0,
+     "note": "no slop tells [zeroed: insubstantial page]"
+    }
+   },
+   "functional": {
+    "has_media_query": false,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": false,
+    "html_closed": false,
+    "style_blocks": 0,
+    "external_assets": false,
+    "word_count": 249,
+    "sections": 0
+   }
+  },
+  "v3": {
+   "score": 88.9,
+   "checks": {
+    "fonts_count": {
+     "score": 1.0,
+     "note": "0 families: []"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [72.0, 40.0, 26.0], ratio 2.77"
+    },
+    "spacing_scale": {
+     "score": 0.91,
+     "note": "91% of 11 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 2 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 8 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 1.0,
+     "note": "nav/links present"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "135 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": true,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 135,
+    "sections": 5
+   }
+  }
+ },
+ {
+  "brief": "A portfolio for a sound designer working in film \u2014 sparse, confident, credit-forward.",
+  "category": "portfolio",
+  "base": {
+   "score": 74.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "4 families: ['arial', 'georgia', 'helvetica', 'helvetica neue']"
+    },
+    "type_hierarchy": {
+     "score": 0.3,
+     "note": "insufficient heading styles found"
+    },
+    "spacing_scale": {
+     "score": 1.0,
+     "note": "100% of 1 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 0.2,
+     "note": "no explicit color+background pairs to test"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 2 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 1.0,
+     "note": "nav/links present"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "294 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": false,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": false,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 294,
+    "sections": 6
+   }
+  },
+  "v2": {
+   "score": 6.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "0 families: [] [zeroed: insubstantial page]"
+    },
+    "type_hierarchy": {
+     "score": 0.0,
+     "note": "insufficient heading styles found [zeroed: insubstantial page]"
+    },
+    "spacing_scale": {
+     "score": 0.0,
+     "note": "few explicit spacing values [zeroed: insubstantial page]"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "no explicit color+background pairs to test [zeroed: insubstantial page]"
+    },
+    "palette_cohesion": {
+     "score": 0.0,
+     "note": "0 distinct saturated colors, 0 total refs [zeroed: insubstantial page]"
+    },
+    "radius_consistency": {
+     "score": 0.0,
+     "note": "no radii (acceptable) [zeroed: insubstantial page]"
+    },
+    "no_lorem": {
+     "score": 0.0,
+     "note": "lorem/placeholder found [zeroed: insubstantial page]"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "120 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 0.0,
+     "note": "no slop tells [zeroed: insubstantial page]"
+    }
+   },
+   "functional": {
+    "has_media_query": false,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": false,
+    "html_closed": false,
+    "style_blocks": 0,
+    "external_assets": false,
+    "word_count": 120,
+    "sections": 0
+   }
+  },
+  "v3": {
+   "score": 65.3,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 0.3,
+     "note": "insufficient heading styles found"
+    },
+    "spacing_scale": {
+     "score": 0.88,
+     "note": "88% of 16 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 0.5,
+     "note": "50% of 2 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 8 total refs"
+    },
+    "radius_consistency": {
+     "score": 0.7,
+     "note": "no radii (acceptable)"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 1.0,
+     "note": "nav/links present"
+    },
+    "copy_length": {
+     "score": 0.5,
+     "note": "92 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": true,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 92,
+    "sections": 0
+   }
+  }
+ },
+ {
+  "brief": "A landing page for a status-page SaaS aimed at dev-tool companies \u2014 honest, engineering-led tone.",
+  "category": "saas",
+  "base": {
+   "score": 60.8,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [40.0, 28.8], ratio 1.39"
+    },
+    "spacing_scale": {
+     "score": 0.71,
+     "note": "71% of 7 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "0% of 1 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 4 total refs"
+    },
+    "radius_consistency": {
+     "score": 0.7,
+     "note": "no radii (acceptable)"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "1867 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": false,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 1867,
+    "sections": 0
+   }
+  },
+  "v2": {
+   "score": 75.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [54.0, 32.0, 20.0], ratio 2.70"
+    },
+    "spacing_scale": {
+     "score": 1.0,
+     "note": "100% of 5 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 2 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "0 distinct saturated colors, 5 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.5,
+     "note": "65 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": false,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 65,
+    "sections": 0
+   }
+  },
+  "v3": {
+   "score": 6.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "0 families: [] [zeroed: insubstantial page]"
+    },
+    "type_hierarchy": {
+     "score": 0.0,
+     "note": "insufficient heading styles found [zeroed: insubstantial page]"
+    },
+    "spacing_scale": {
+     "score": 0.0,
+     "note": "few explicit spacing values [zeroed: insubstantial page]"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "no explicit color+background pairs to test [zeroed: insubstantial page]"
+    },
+    "palette_cohesion": {
+     "score": 0.0,
+     "note": "0 distinct saturated colors, 0 total refs [zeroed: insubstantial page]"
+    },
+    "radius_consistency": {
+     "score": 0.0,
+     "note": "no radii (acceptable) [zeroed: insubstantial page]"
+    },
+    "no_lorem": {
+     "score": 0.0,
+     "note": "clean [zeroed: insubstantial page]"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "211 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 0.0,
+     "note": "no slop tells [zeroed: insubstantial page]"
+    }
+   },
+   "functional": {
+    "has_media_query": false,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": false,
+    "html_closed": false,
+    "style_blocks": 0,
+    "external_assets": true,
+    "word_count": 211,
+    "sections": 0
+   }
+  }
+ },
+ {
+  "brief": "A storefront for a hand-thrown stoneware studio \u2014 dinnerware sets, seconds sale, studio visits.",
+  "category": "ecommerce",
+  "base": {
+   "score": 72.5,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 0.3,
+     "note": "insufficient heading styles found"
+    },
+    "spacing_scale": {
+     "score": 0.55,
+     "note": "55% of 11 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 0.2,
+     "note": "no explicit color+background pairs to test"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 4 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 1.0,
+     "note": "nav/links present"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "281 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": false,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 281,
+    "sections": 7
+   }
+  },
+  "v2": {
+   "score": 3.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "0 families: [] [zeroed: insubstantial page]"
+    },
+    "type_hierarchy": {
+     "score": 0.0,
+     "note": "insufficient heading styles found [zeroed: insubstantial page]"
+    },
+    "spacing_scale": {
+     "score": 0.0,
+     "note": "few explicit spacing values [zeroed: insubstantial page]"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "no explicit color+background pairs to test [zeroed: insubstantial page]"
+    },
+    "palette_cohesion": {
+     "score": 0.0,
+     "note": "0 distinct saturated colors, 0 total refs [zeroed: insubstantial page]"
+    },
+    "radius_consistency": {
+     "score": 0.0,
+     "note": "no radii (acceptable) [zeroed: insubstantial page]"
+    },
+    "no_lorem": {
+     "score": 0.0,
+     "note": "lorem/placeholder found [zeroed: insubstantial page]"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.5,
+     "note": "73 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 0.0,
+     "note": "no slop tells [zeroed: insubstantial page]"
+    }
+   },
+   "functional": {
+    "has_media_query": false,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": false,
+    "html_closed": false,
+    "style_blocks": 0,
+    "external_assets": false,
+    "word_count": 73,
+    "sections": 0
+   }
+  },
+  "v3": {
+   "score": 88.6,
+   "checks": {
+    "fonts_count": {
+     "score": 1.0,
+     "note": "0 families: []"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [56.0, 32.0], ratio 1.75"
+    },
+    "spacing_scale": {
+     "score": 1.0,
+     "note": "100% of 8 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 0.2,
+     "note": "no explicit color+background pairs to test"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "0 distinct saturated colors, 0 total refs"
+    },
+    "radius_consistency": {
+     "score": 0.7,
+     "note": "no radii (acceptable)"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 1.0,
+     "note": "nav/links present"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "170 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": true,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 170,
+    "sections": 5
+   }
+  }
+ },
+ {
+  "brief": "A digital magazine feature on the revival of urban viniculture \u2014 photo-led, editorial typography.",
+  "category": "editorial",
+  "base": {
+   "score": 64.1,
+   "checks": {
+    "fonts_count": {
+     "score": 1.0,
+     "note": "2 families: ['georgia', 'times new roman']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [32.0, 24.0, 19.2], ratio 1.67"
+    },
+    "spacing_scale": {
+     "score": 0.46,
+     "note": "46% of 13 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 0.2,
+     "note": "no explicit color+background pairs to test"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "0 distinct saturated colors, 0 total refs"
+    },
+    "radius_consistency": {
+     "score": 0.7,
+     "note": "no radii (acceptable)"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "1730 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": false,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": true,
+    "word_count": 1730,
+    "sections": 0
+   }
+  },
+  "v2": {
+   "score": 73.2,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [72.0, 38.0, 22.0], ratio 3.27"
+    },
+    "spacing_scale": {
+     "score": 1.0,
+     "note": "100% of 6 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 1 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "0 distinct saturated colors, 6 total refs"
+    },
+    "radius_consistency": {
+     "score": 0.7,
+     "note": "no radii (acceptable)"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.5,
+     "note": "91 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": false,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 91,
+    "sections": 3
+   }
+  },
+  "v3": {
+   "score": 84.0,
+   "checks": {
+    "fonts_count": {
+     "score": 1.0,
+     "note": "2 families: ['arial', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [72.0, 36.0], ratio 2.00"
+    },
+    "spacing_scale": {
+     "score": 0.9,
+     "note": "90% of 10 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 1 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "2 distinct saturated colors, 6 total refs"
+    },
+    "radius_consistency": {
+     "score": 0.7,
+     "note": "no radii (acceptable)"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 1.0,
+     "note": "nav/links present"
+    },
+    "copy_length": {
+     "score": 0.5,
+     "note": "96 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": true,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 96,
+    "sections": 6
+   }
+  }
+ },
+ {
+  "brief": "A monitoring dashboard for a community solar co-op \u2014 generation, member credits, grid export.",
+  "category": "dashboard",
+  "base": {
+   "score": 6.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "0 families: [] [zeroed: insubstantial page]"
+    },
+    "type_hierarchy": {
+     "score": 0.0,
+     "note": "insufficient heading styles found [zeroed: insubstantial page]"
+    },
+    "spacing_scale": {
+     "score": 0.0,
+     "note": "few explicit spacing values [zeroed: insubstantial page]"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "no explicit color+background pairs to test [zeroed: insubstantial page]"
+    },
+    "palette_cohesion": {
+     "score": 0.0,
+     "note": "0 distinct saturated colors, 0 total refs [zeroed: insubstantial page]"
+    },
+    "radius_consistency": {
+     "score": 0.0,
+     "note": "no radii (acceptable) [zeroed: insubstantial page]"
+    },
+    "no_lorem": {
+     "score": 0.0,
+     "note": "clean [zeroed: insubstantial page]"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "1085 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 0.0,
+     "note": "no slop tells [zeroed: insubstantial page]"
+    }
+   },
+   "functional": {
+    "has_media_query": false,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 1085,
+    "sections": 0
+   }
+  },
+  "v2": {
+   "score": 0.6,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "4 families: ['17px', '22px', '42px', 'georgia'] [zeroed: insubstantial page]"
+    },
+    "type_hierarchy": {
+     "score": 0.0,
+     "note": "insufficient heading styles found [zeroed: insubstantial page]"
+    },
+    "spacing_scale": {
+     "score": 0.0,
+     "note": "100% of 5 spacing values on 4px grid [zeroed: insubstantial page]"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "100% of 2 pairs pass AA [zeroed: insubstantial page]"
+    },
+    "palette_cohesion": {
+     "score": 0.0,
+     "note": "0 distinct saturated colors, 5 total refs [zeroed: insubstantial page]"
+    },
+    "radius_consistency": {
+     "score": 0.0,
+     "note": "1 distinct radii [zeroed: insubstantial page]"
+    },
+    "no_lorem": {
+     "score": 0.0,
+     "note": "clean [zeroed: insubstantial page]"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.1,
+     "note": "50 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 0.0,
+     "note": "no slop tells [zeroed: insubstantial page]"
+    }
+   },
+   "functional": {
+    "has_media_query": false,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 50,
+    "sections": 2
+   }
+  },
+  "v3": {
+   "score": 3.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.0,
+     "note": "0 families: [] [zeroed: insubstantial page]"
+    },
+    "type_hierarchy": {
+     "score": 0.0,
+     "note": "insufficient heading styles found [zeroed: insubstantial page]"
+    },
+    "spacing_scale": {
+     "score": 0.0,
+     "note": "few explicit spacing values [zeroed: insubstantial page]"
+    },
+    "contrast_aa": {
+     "score": 0.0,
+     "note": "no explicit color+background pairs to test [zeroed: insubstantial page]"
+    },
+    "palette_cohesion": {
+     "score": 0.0,
+     "note": "0 distinct saturated colors, 0 total refs [zeroed: insubstantial page]"
+    },
+    "radius_consistency": {
+     "score": 0.0,
+     "note": "no radii (acceptable) [zeroed: insubstantial page]"
+    },
+    "no_lorem": {
+     "score": 0.0,
+     "note": "lorem/placeholder found [zeroed: insubstantial page]"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 0.0,
+     "note": "no navigation"
+    },
+    "copy_length": {
+     "score": 0.5,
+     "note": "117 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 0.0,
+     "note": "no slop tells [zeroed: insubstantial page]"
+    }
+   },
+   "functional": {
+    "has_media_query": false,
+    "has_viewport_meta": false,
+    "has_flex_or_grid": false,
+    "html_closed": false,
+    "style_blocks": 0,
+    "external_assets": false,
+    "word_count": 117,
+    "sections": 0
+   }
+  }
+ }
+]

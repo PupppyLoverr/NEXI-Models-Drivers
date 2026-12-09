@@ -1,0 +1,114 @@
+<html>
+<head>
+<style>
+body {
+    font-family: Georgia, 'Helvetica', 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+.dashboard {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.dashboard h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #4a4a4a;
+}
+.order-card {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.order-card h3 {
+    margin-top: 0;
+    color: #4a4a4a;
+}
+.order-card p {
+    margin: 5px 0;
+    color: #666;
+}
+.oven-schedule {
+    margin-bottom: 20px;
+}
+.oven-schedule h3 {
+    margin-top: 0;
+    color: #4a4a4a;
+}
+.oven-schedule table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.oven-schedule td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+.oven-schedule tr:hover {
+    background-color: #f9f9f9;
+}
+.sellout-prediction {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.sellout-prediction h3 {
+    margin-top: 0;
+    color: #4a4a4a;
+}
+.sellout-prediction p {
+    margin: 5px 0;
+    color: #666;
+}
+@media (max-width: 768px) {
+    .dashboard {
+        padding: 10px;
+    }
+    .order-card, .oven-schedule, .sellout-prediction {
+        margin-bottom: 15px;
+        padding: 10px;
+    }
+}
+</style>
+</head>
+<body>
+<div class="dashboard">
+    <h1>Artisan Bakery Operations Dashboard</h1>
+    
+    <div class="order-card">
+        <h3>Today's Orders</h3>
+        <p>32 orders placed today</p>
+        <p>Breakfast: 12 orders</p>
+        <p>Lunch: 10 orders</p>
+        <p>Dinner: 10 orders</p>
+    </div>
+
+    <div class="oven-schedule">
+        <h3>Oven Schedule</h3>
+        <table>
+            <tr><td>08:00 AM</td><td>08:30 AM</td><td>09:00 AM</td><td>09:30 AM</td></tr>
+            <tr><td>10:00 AM</td><td>10:30 AM</td><td>11:00 AM</td><td>11:30 AM</td></tr>
+            <tr><td>12:00 PM</td><td>12:30 PM</td><td>01:00 PM</td><td>01:30 PM</td></tr>
+            <tr><td>02:00 PM</td><td>02:30 PM</td><td>03:00 PM</td><td>03:30 PM</td></tr>
+            <tr><td>04:00 PM</td><td>04:30 PM</td><td>05:00 PM</td><td>05:30 PM</td></tr>
+        </table>
+    </div>
+
+    <div class="sellout-prediction">
+        <h3>Sellout Predictions</h3>
+        <p>Breakfast: 85% sellout</p>
+        <p>Lunch: 70% sellout</p>
+        <p>Dinner: 60% sellout</p>
+    </div>
+</div>
+</body>
+</html>

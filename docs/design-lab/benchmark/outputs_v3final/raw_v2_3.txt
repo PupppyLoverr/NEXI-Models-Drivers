@@ -1,0 +1,55 @@
+SPEC:
+{
+ "concept": "Editor's workspace \u2013 warm, tactile, confident \u2014 no hype, only the story of one batch",
+ "palette": [
+  "#1C2B1B",
+  "#E8DAC4",
+  "#D4A36B",
+  "#2A3A32"
+ ],
+ "typography": {
+  "display": "Georgia serif at 52px for the product name, 1.03 line height",
+  "body": "Helvetica system stack 16px, 1.6 line height"
+ },
+ "spacing": "8pt grid, 40px section padding, 24px card gaps",
+ "copy_hooks": [
+  "Single estate, single batch, one batch number",
+  "No bottling deadline \u2014 we wait"
+ ],
+ "signature_elements": [
+  "grain-batch-number stamp in the corner",
+  "hand-drawn dotted line"
+ ],
+ "anti_patterns": [
+  "no gradients",
+  "no stock photo hero",
+  "no lorem ipsum"
+ ],
+ "confidence_comment": "This is a product page for a single-batch oil \u2014 the design should reflect that, not hype. The hero should be a batch number and a TML story, not a sunset."
+}
+
+PAGE:
+<html>
+<head>
+<style>
+body { margin: 0; background: #E8DAC4; color: #2A3A32; font-family: Helvetica, Arial, sans-serif; font-size: 17px; line-height: 1.6; }
+h1 { font-family: Georgia, serif; font-size: 52px; letter-spacing: -1px; margin: 0 0 20px; line-height: 1.05; }
+h2 { font-family: Georgia, serif; font-size: 30px; margin: 0 0 14px; }
+.hero { padding: 80px 100px 60px; background: #1C2B1B; color: #E8DAC4; }
+.hero h1 { color: #E8DAC4; }
+.hero p { max-width: 560px; font-size: 19px; }
+.batch-number { border: 1px solid #D4A36B; display: inline-block; margin: 24px 0 16px; padding: 4px 16px; font-family: monospace; font-size: 14px; letter-spacing: 2px; }
+.section { padding: 72px 100px; }
+.cards { display: flex; gap: 24px; margin-top: 36px; }
+.card { flex: 1; background: #2A3A32; color: #E8DAC4; padding: 28px; border-radius: 6px; }
+.card h3 { font-family: Georgia, serif; font-size: 20px; margin: 0 0 10px; }
+.footer { padding: 40px 100px 36px; font-family: monospace; font-size: 13px; border-top: 1px solid #2A3A32; }
+</style>
+</head>
+<body>
+<section class="hero"><h1>One batch. One estate. One year.</h1><p>Our olive oil is bottled without a deadline, without a numbering stamp, and without a numbering stamp. We wait.</p><div class="batch-number">BATCH 2024.09.01</p></section>
+<section class="section"><h2>What the batch looks like</h2><p>120 days of single-batch harvesting, 40 liters in a still, no bottling deadline, no numbering stamp, no hype.</p>
+<p class="cards"><div class="card"><h3>Flavor</h3><p>Warm, deep, and slow. No sharp notes, no fruit, no hype.</p></div><div class="card"><h3>Number</h3><p>A single batch number, one page, one year.</p></div></section>
+<footer class="footer">NO DELAY. NO NUMBER. ONE ESTATE.</footer>
+</body>
+</html>

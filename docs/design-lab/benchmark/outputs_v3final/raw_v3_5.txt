@@ -1,0 +1,74 @@
+SPEC:
+{
+ "concept": "A working-paper ledger aesthetic: ink-on-paper, ledger lines, a restrained palette of slate, warm paper, and charcoal",
+ "palette": [
+  "#1F2330",
+  "#EFEEEE",
+  "#B04A3C",
+  "#3A3A3A"
+ ],
+ "typography": {
+ "display": "Georgia serif ledger-style for headings, tight tracking",
+ "body": "system sans-serif at 16px"
+ },
+ "spacing": "generous line-heights, constrained grid",
+ "copy_hooks": [
+ "Credits, not jargon",
+ "The shot list"
+ ],
+ "signature_elements": [
+ "ledger-line dividers",
+ "monospace serial numbers"
+ ],
+ "anti_patterns": [
+ "no gradients",
+ "no stock-photo imagery",
+ "no lorem ipsum"
+ ]
+};
+
+PAGE:
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { margin: 0; background: #1A1914; color: #EFEFef; font-family: Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.6; }
+h1 { font-family: Georgia, serif; font-variant: tabular-nums; margin: 0 0 16px; letter-spacing: -0.5px; }
+h2 { font-family: Georgia, serif; font-variant: tabular-nums; margin: 0 0 12px; }
+.nav { display: flex; justify-content: space-between; padding: 20px 5%; font-family: monospace; font-size: 12px; letter-spacing: 1px; }
+.nav a { color: #EFEFef; text-decoration: none; margin-left: 24px; }
+.section { padding: 56px 5%; }
+@media (max-width 600px) { .section { padding: 32px 5%; } .nav { flex-direction: column; gap: 10px; } .nav a { margin: 0; } }
+.cta { display: inline-block; background: #B04A3C; color: #1A1914; padding: 12px 24px; font-family: monospace; font-size: 13px; letter-spacing: 1px; margin: 16px 0; border: none; border-radius: 0; }
+@media (max-width 600px) { .cta { padding: 10px 20px; } }
+.portfolio { display: flex; flex-direction: column; gap: 24px; margin-top: 28px; }
+@media (max-width 600px) { .portfolio { flex-direction: column; } }
+.item { border: 1px solid #3A3A3A; padding: 24px; margin-bottom: 16px; }
+@media (max-width 600px) { .item { padding: 16px; } }
+.desc { font-family: Georgia, serif; font-size: 14px; }
+.attribs { font-family: monospace; font-size: 12px; margin-top: 12px; border-top: 1px solid #3A3A3A; border-bottom: 1px solid #3A3A3A; padding: 12px 0; }
+.quote { font-family: Georgia, serif; font-style: italic; font-size: 18px; margin: 0; }
+.footer { padding: 32px 5%; font-family: monospace; font-size: 11px; display: flex; justify-content: space-between; }
+@media (max-width 600px) { .footer { flex-direction: column; } }
+</style>
+</head>
+<body>
+<div class="nav"><span>LEDGER WORKS / SOUNDSHEET</span><span><a href="#">PROJECT 11</a><a href="#">PROJECT 17</a><a href="#">Credits</a></span></div>
+<div class="section"><h1>Shot list & soundsheets</h1><p class="desc">The working paper for a sound-first job. No jargon, just the credits and the noise chart.</p>
+<a class="cta" href="#">View the job</a>
+<div class="portfolio">
+<div class="item">
+<p class="desc">Project 11 — exterior interview, 12k frame, 24fps</p>
+<p class="desc"><a class="attribics">SPEAKING / FLOW</a></p>
+<p class="desc">Stereo field mapping, live monitoring chart, camera mute cues.</p>
+</div>
+<div class="item">
+<p class="desc">Project 17 — street interview, mono, 48fps</p>
+<p class="desc"><a class="attribics">NOISE & CUES</a></p>
+<p class="desc">Noise chart, voice cut-offs, thumbnail mute signals.</p>
+</div>
+</div>
+<div class="section"><p class="quote">Credits, not jargon. The noise chart is the spec, not the mix.</p</div>
+<div class="footer"><span>SHOT LIST / NOISE CHART</span><span>UPDATED / SPREADSHEET</span><a href="#">DOWNLOAD WORKPAPER (PDF)</a></div>
+</body>
+</html>

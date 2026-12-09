@@ -1,0 +1,78 @@
+SPEC:
+{
+ "concept": "A ledger-of-operations dashboard that reads like a workshop record \u2014 warm paper, ink, a single accent of amber",
+ "palette": [
+  "#F4E8C1",
+  "#2A2A2A",
+  "#2E5A3D"
+ ],
+ "typography": {
+  "display": "Georgia serif at 52px, tight tracking, one line",
+  "body": "Helvetica system stack 16px, 1.6 line height"
+ },
+ "spacing": "8pt grid, section padding 80px, card gaps 24px",
+ "copy_hooks": [
+  "Oven schedule, not a reminder",
+  "predict the next batch"
+ ],
+ "signature_elements": [
+  "ledger-line grid under cards",
+  "amber accent on the oven schedule"
+ ],
+ "anti_patterns": [
+  "no gradients",
+  "no stock-photo hero",
+  "no lorem ipsum"
+ ]
+}
+
+PAGE IMPLEMENTING THE SPEC:
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { margin: 0; background: #F4E8C1; font-family: Georgia, serif; font-size: 16px; line-height: 1.6; color: #2A2A2A; }
+h1 { font-family: Helvetica, sans-serif; font-size: 48px; letter-spacing: -1px; margin: 0 0 16px; }
+h2 { font-family: Helvetica, sans-serif; font-size: 32px; margin: 0 0 12px; }
+.nav { display: flex; justify-content: space-between; padding: 20px 5vw; border-bottom: 2px solid #2A2A2A; font-family: monospace; font-size: 14px; letter-spacing: 0.5px; }
+.cta { display: inline-block; padding: 12px 24px; background: #2E5A3D; color: #F4E8C1; text-decoration: none; font-weight: bold; margin-top: 16px; border-radius: 4px; }
+.section { padding: 80px 5vw; }
+@media (max-width: 768px) { h1 { font-size: 32px; } .section { padding: 60px 5vw; } }
+.cards { display: flex; gap: 24px; margin-top: 32px; }
+@media (max-width: 768px) { .cards { flex-direction: column; } }
+.card { background: #2A2A2A; color: #F4E8C1; padding: 28px; border-radius: 4px; flex: 1; }
+.ledger { border: 1px solid #2E5A3D; margin-top: 24px; padding: 20px; font-family: monospace; font-size: 14px; }
+@media (max-width: 768px) { .card { flex: 1; } }
+.hero { background: #2E5A3D; color: #F4E8C1; padding: 80px 5vw; }
+@media (max-width: 768px) { .hero { padding: 60px 5vw; } }
+.h1 { max-width: 600px; }
+@media (max-width: 768px) { .h1 { max-width: 500px; } }
+.team { display: flex; gap: 24px; margin-top: 32px; }
+@media (max-width: 768px) { .team { flex-direction: column; } }
+@media (max-width: 500px) { .team { gap: 12px; } }
+.stat { font-family: monospace; font-size: 18px; }
+@media (max-width: 768px) { .stat { font-size: 16px; } }
+.quote { font-family: Georgia, serif; font-style: italic; font-size: 24px; max-width: 600px; }
+@media (max-width: 768px) { .quote { font-size: 20px; } }
+.footer { padding: 40px 5vw; font-family: monospace; font-size: 13px; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<nav class="nav"><span>OPERATIONS LEDGER — BAKERY CHAIN</span><span>THU 09:00 — 17:00</span></nav>
+<section class="hero"><h1>Today's orders, kept in the same place they were made.</h1><p>Oven schedule, sellout predictions, the next batch — one screen, no phone, no app.</p><a class="cta" href="#">View the ledger</a></section>
+<section class="section"><h2>Today's orders</h2><p>Every order is a record, not a promise. The queue is visible, the wait is visible.</p>
+<div class="cards">
+<div class="card"><h3>Today's orders</h3><p>Every order is a record, not a promise. The queue is visible, the wait is visible.</p></div>
+<div class="card"><h3>Oven schedule</h3><p>Not a reminder — a schedule. Each batch knows its time, not its mood.</p></div>
+<div class="card"><h3>Sellout prediction</h3><p>A simple number, not a forecast. What we have left, and what we will have.</p></div>
+</div></section>
+<section class="section"><h2>Today's team</h2><p>Three hands, one screen. The same numbers every day.</p>
+<div class="team">
+<div class="card"><span>LEO</span><p>Oven &amp; timing</p></div>
+<div class="card"><span>MIRA</span><p>Inventory &amp; predictions</p></div>
+<div class="card"><span>DAVID</span><p>First batch &amp; hands</p></div>
+</div></section>
+<section class="section"><p class="quote">The ledger is the truth between the orders — it is the only place the reality of the day is written down.</p></section>
+<footer class="footer"><span>OPERATIONS LEDGER</span><span>THU 09:00 — 17:00</span><span>OPEN EVERY DAY</span></footer>
+</body>
+</html>

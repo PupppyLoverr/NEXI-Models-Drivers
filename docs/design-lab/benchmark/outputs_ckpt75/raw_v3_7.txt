@@ -1,0 +1,100 @@
+SPEC:
+{
+ "concept": "A warm, paper-forward page with a restrained accent of terracotta, the grid of a studio ledger, and a generous margin of white space that lets the product take center stage",
+ "palette": [
+  "#F9F7EF",
+  "#BF5700",
+  "#2D323A",
+  "#2D323A"
+  ],
+ "typography": {
+  "display": "Georgia serif at 58px, tight tracking, one headline per page",
+  "body": "Helvetica system stack 17px, 1.6 line height"
+  },
+ "spacing": "8pt grid, section padding 96px, card gaps 24px",
+ "copy_hooks": [
+  "Studio-made, hand-thrown each piece",
+  "The seconds list — what was made, what was left"
+  ],
+ "anti_patterns": [
+  "no gradients",
+  "no stock-photo hero",
+  "no lorem ipsum"
+  ]
+}
+
+PAGE:
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Studio for hand-thrown dinnerware — dinner sets, seconds list, studio visits">
+</head>
+<body>
+<nav class="fixed top-0 bg-[#2D323A] text-[#2D323A] py-4 shadow-sm z-10">
+<div class="container mx-auto px-6 flex justify-between items-center">
+<div class="font-serif text-lg">THE FIREWALL STUDIO</div>
+<div class="hidden md:block" class="text-sm">DINNERWARE & SECONDS</div>
+</div>
+</nav>
+<section class="container mx-auto px-6 py-16">
+<div class="max-w-xl">
+<div class="font-serif text-4xl text-[#BF5700] mb-6">Hand-thrown, studio-made</div>
+<p class="text-lg text-[#2D323A] mb-4">Every piece is thrown in the same kiln, with the same heat curve. The variation is the signature — not a machine, but a human hand.</p>
+</div>
+</section>
+<section class="container mx-auto px-6 pb-16">
+<div class="max-w-2xl">
+<div class="font-serif text-3xl text-[#BF5700] mb-4">The seconds list</div>
+<p class="text-lg">The ledger of what was made, what was left, what was re-thrown. Each entry notes the batch, the kiln, and the fate of that piece — a record of the fire, not just the form.</p>
+</div>
+</section>
+<section class="container mx-auto px-6 pb-16">
+<div class="max-w-xl">
+<div class="font-serif text-3xl text-[#BF5700] mb-4">Studio visits</div>
+<p class="text-lg">Open at the door. See the kiln, hear the clink, watch the cooling curve. No script, no reservation — just you, the studio, and the work in front of you.</p>
+</div>
+</section>
+<footer class="container mx-auto px-6 pb-16">
+<div class="max-w-xl">
+<div class="font-serif text-xl">BRIEF</div>
+<div class="text-xl">DINNERSETS & SECONDS & STUDIO</div>
+</div>
+</footer>
+</body>
+</html>
+</head>
+<body>
+<nav class="fixed top-0 bg-[#2D323A] text-[#2D323A] py-4 shadow-sm z-10">
+<div class="container mx-auto px-6 flex justify-between items-center">
+<div class="font-serif text-lg">THE FIREWALL STUDIO</div>
+<div class="hidden md:block" class="text-sm">DINNERWARE & SECONDS</div>
+</div>
+</nav>
+<section class="container mx-auto px-6 py-16">
+<div class="max-w-xl">
+<div class="font-serif text-4xl text-[#BF5700] mb-6">Studio-made, hand-thrown each piece</div>
+<p class="text-lg text-[#2D323A]">Every item is thrown in the same kiln, with the same heat curve. The variation is the signature — not a machine, but a human hand.</p>
+</div>
+</section>
+<section class="container mx-auto px-6 pb-16">
+<div class="max-w-2xl">
+<div class="font-serif text-3xl text-[#BF5700] mb-4">The seconds list</div>
+<p class="text-lg">The ledger of what was made, what was left, what was re-thrown. Each entry notes the batch, the kiln, and the fate of that piece — a record of the fire, not just the form.</p>
+</div>
+</section>
+<section class="container mx-auto px-6 pb-16">
+<div class="max-w-xl">
+<div class="font-serif text-3xl text-[#BF5700] mb-4">Studio visits</div>
+<p class="text-lg">Open at the door. See the kiln, hear the clink, watch the cooling curve. No script, no reservation — just you, the studio, and the work in front of you.</p>
+</div>
+</section>
+<footer class="container mx-auto px-6 pb-16">
+<div class="max-w-xl">
+<div class="font-serif text-xl">BRIEF</div>
+<div class="text-xl">DINNERSETS & SECONDS & STUDIO</div>
+</div>
+</footer>
+</body>
+</html>
+</span>
+</span>

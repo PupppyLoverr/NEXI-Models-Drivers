@@ -1,0 +1,805 @@
+<html>
+<head>
+<style>
+body {
+    font-family: Georgia, 'Helvetica', 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3 {
+    color: #2c3e50;
+    margin-top: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.product-image {
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.product-details {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+.product-detail {
+    flex: 1;
+    min-width: 250px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin: 10px;
+}
+
+.product-detail h3 {
+    margin-top: 0;
+}
+
+.product-detail p {
+    margin-bottom: 10px;
+}
+
+.product-detail ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.product-detail li {
+    margin-bottom: 5px;
+}
+
+.product-allocation {
+    background-color: #e8f4f8;
+    padding: 20px;
+    border-radius: 5px;
+    margin: 20px 0;
+}
+
+.product-allocation h3 {
+    margin-top: 0;
+}
+
+.product-allocation ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.product-allocation li {
+    margin-bottom: 5px;
+}
+
+.product-allocation .allocation-date {
+    font-weight: bold;
+    color: #d35400;
+}
+
+.product-allocation .allocation-quantity {
+    font-weight: bold;
+    color: #27ae60;
+}
+
+.product-allocation .allocation-portion {
+    font-weight: bold;
+    color: #e67e22;
+}
+
+.product-allocation .allocation-description {
+    font-style: italic;
+    color: #555;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation .allocation-description span {
+    color: #777;
+}
+
+.product-allocation .allocation-description strong {
+    color: #333;
+}
+
+.product-allocation
+</body></html>

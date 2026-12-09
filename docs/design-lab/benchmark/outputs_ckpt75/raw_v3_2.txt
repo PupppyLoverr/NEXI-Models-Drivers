@@ -1,0 +1,81 @@
+SPEC:
+{
+ "concept": "A ledger-style app \u2014 a careful, warm record of a day's care, not a generic dashboard",
+ "palette": [
+  "#F4E8C9",
+  "#1A2A3A",
+  "#C94A1A",
+  "#2D3A4A"
+ ],
+ "typography": {
+  "display": "system-ui 19px tight tracking -1.5px",
+  "body": "system-ui 15.5px 680/48px"
+ },
+ "spacing": "8pt grid, section-padding 96px, consistent gaps",
+ "copy_hooks": [
+  "The day's care, written down",
+  "The seed that waited"
+ ],
+ "signature_elements": [
+  "ruled ledger lines",
+  "warm stamp-like accent"
+ ],
+ "anti_patterns": [
+  "no gradients",
+  "no stock-photo hero",
+  "no lorem ipsum"
+ ]
+}
+
+PAGE:
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { margin: 0; background: #1A2A3A; color: #F4E8C9; font-family: system-ui; font-size: 15.5px; line-height: 680/48px; }
+h1 { font-size: 32px; letter-spacing: -0.5px; margin: 0 0 16px; }
+h2 { font-size: 22px; }
+.iphone { border: 12px solid #2D3A4A; border-radius: 24px; margin: 16px auto; max-width: 390px; box-shadow: 0 20px 60px -10px rgba(16, 42, 58, 0.3); }
+.screen { background: #2D3A4A; height: 100vh; width: 100%; margin: -12px auto 0; position: relative; padding: 72px 19vw 80px; box-sizing: border-box; }
+.status { display: inline-block; padding: 6px 14px; border: 2px solid #C94A1A; border-radius: 6px; font-weight: bold; margin-top: 12px; }
+.section { padding: 80px 19vw; border-bottom: 2px solid #C94A1A; margin-bottom: 32px; }
+.section h2 { margin: 0 0 16px; letter-spacing: 0.5px; }
+.ledger { border: 1px solid #C94A1A; border-radius: 6px; padding: 20px; margin-top: 24px; }
+.ledger .row { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px dashed #C94A1A; font-size: 14px; }
+.cta { display: inline-block; background: #C94A1A; color: #F4E8C9; padding: 14px 28px; border-radius: 6px; text-decoration: none; font-weight: bold; margin-top: 28px; }
+.footer { padding: 32px 19vw; font-size: 13px; color: #A6B8CC; }
+@media (max-width: 600px) { .iphone { max-width: 356px; } }
+</style>
+</head>
+<body>
+<div class="iphone">
+<div class="screen">
+<div class="status">Day 42 — Ficus</div>
+<h1>Care, recorded</h1>
+<p>Today the light is softer, the humidity is higher. I checked the tray, wiped the leaves, and logged the reading. The first seed I planted in the season is finally waking up.</p>
+<div class="section">
+<h2>The day's care</h2>
+<p>What we did, what we watched, what we kept the same.</p>
+<div class="ledger">
+<div class="row"><span>Tray wiped</span><span>Done</span></div>
+<div class="row"><span>Reading logged</span><span>Humidity 58%</span></div>
+<div class="row"><span>Leaves cleaned</span><span>No dust</span></div>
+<div class="row"><span>Seed logged</span><span>Season 1</span></div>
+</div>
+</div>
+<div class="section">
+<h2>What we watched</h2>
+<p>What changes, what we keep steady, and why it matters.</p>
+<ul>
+<li>Light gets softer — we increased the tray time</li>
+<li>Humidity rises — we added a tray liner</li>
+<li>Temperature stays 19-21°C — we kept the thermostat</li>
+</ul>
+</div>
+<a class="cta">See the week's log</a>
+</div>
+</div>
+<footer class="footer">Compiled for the phone, not the website — a careful record, not a dashboard.</footer>
+</div>
+</body>
+</html>

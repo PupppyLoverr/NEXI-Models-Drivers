@@ -1,0 +1,27 @@
+SPEC:
+{
+ "concept": "A page that reads like a technical spec sheet \u2014 monospace, grid, and a single accent color used only for a thin accent line",
+ "palette": [
+  "#0F0F12",
+  "#E8F0E5",
+  "#B8342A"
+ ],
+ "typography": {
+  "body": "monospace sans-serif at 15px",
+  "headings": "system stack, 48-56px"
+ },
+ "spacing": "8px grid, 100% sections, 24px card gaps",
+ "copy_hooks": [
+  "For the team that built it",
+  "One tool, no more docs hell"
+ ],
+ "anti_patterns": [
+  "no gradients",
+  "no stock photos",
+  "no lorem ipsum"
+ ]
+};
+
+PAGE:
+```
+```

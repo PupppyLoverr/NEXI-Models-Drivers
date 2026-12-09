@@ -1,0 +1,34 @@
+SPEC:
+{
+ "concept": "A ledger-of-hours dashboard built in a monospace system with a warm paper-green accent, no gradients, no stock-photo hero",
+ "palette": [
+  "#1F2B23",
+  "#D9CFA8",
+  "#A63232",
+  "#FFFFFF"
+  ],
+ "typography": {
+  "display": "monospace sans-serif for the main title, tight tracking",
+  "body": "monospace sans-serif for body text, 16px step"
+  },
+ "spacing": "8pt grid, section padding 96px, card gaps 16px",
+ "copy_hooks": [
+  "Generation is the hours we share",
+  "Your credit is the hours you kept"
+  ],
+ "anti_patterns": [
+  "no gradients",
+  "no stock hero image",
+  "no jargon without a hook"
+  ]
+}
+
+PAGE:
+```json
+{
+ "html": "<html><head><title>Generation Ledger</head><body class='bg-paper'>\n<h1 class='mb-8'>Generation Ledger</h1>\n<div class='grid md:grid-cols-3'>\n<div class='bg-gray-900 text-white p-6 rounded-lg'>\n<h3 class='mb-2'>Generation</h3>\n<p class='text-xl'>14.2 MWh this month</p>\n</div>\n<div class='bg-gray-900 text-white p-6 rounded-lg'>\n<h3 class='mb-2'>Member Credits</h3>\n<p class='text-xl'>8.4 MWh available</p>\n</div>\n<div class='bg-gray-900 text-white p-6 rounded-lg'>\n<h3 class='mb-2'>Grid Export</h3>\n<p class='text-xl'>3.1 MWh</p>\n</div>\n</div>\n</body></html>
+```
+
+---
+
+Mercury Ledger

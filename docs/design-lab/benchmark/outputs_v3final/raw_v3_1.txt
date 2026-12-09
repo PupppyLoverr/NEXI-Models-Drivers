@@ -1,0 +1,41 @@
+SPEC:
+{
+ "concept": "A calm, read-friendly ledger \u2014 ink on paper, no terminal-green, no grid",
+ "palette": [
+  16,
+  24,
+  28
+  ,
+  22
+  ,
+  34
+  ,
+  70
+  ,
+  94
+  ],
+ "typography": {
+  "display": "system-ui-heading, 50px/70pt ledger-stroke",
+  "body": "system-ui-body-text, 16px/22pt"
+  },
+ "spacing": {
+  "section_gap": "80px/108pt",
+  "card_gap": "24px/32pt"
+  },
+ "copy_hooks": [
+  "Today's orders, one by one",
+  "Oven schedule, not a generic schedule"
+  ],
+ "signature_elements": [
+  "ink-line ledger grid",
+  "mono-type oven times"
+  ],
+ "anti_patterns": [
+  "no terminal-green",
+  "no dense grids",
+  "no stock-symbol jingles"
+  ]
+}
+
+PAGE:
+the ledger-header with a ruled-glyph signature, the first card in a mono-oven-grid, section gaps of 80px, a contrast-of-ink-on-paper ledger-card, monotype oven-times in 9pt, section gap 24px, heading 52px, 700 weight, and the signature element of an ink-line grid on the footer

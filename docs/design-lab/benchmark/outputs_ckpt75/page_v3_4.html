@@ -1,0 +1,70 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { margin: 0; background: #0B1A22; color: #E8F0E6; font-family: Georgia, serif; font-size: 18px; line-height: 1.6; }
+h1 { font-family: Georgia, serif; font-size: 48px; letter-spacing: -1px; margin: 0 0 24px; line-height: 1.1; }
+h2 { font-family: Georgia, serif; font-size: 32px; margin: 0 0 16px; }
+h3 { font-family: Georgia, serif; font-size: 20px; }
+.nav { border-bottom: 2px solid #D47D4A; padding: 16px 0; font-family: monospace; font-size: 14px; letter-spacing: 1px; }
+.hero { padding: 60px 5vw; position: relative; }
+.hero::after { content: ""; position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%); width: 120px; height: 40px; background: #D47D4A; border: 2px solid #0B1A22; }
+.cta { display: inline-block; background: #D47D4A; color: #0B1A22; padding: 14px 28px; font-weight: bold; text-decoration: none; margin-top: 24px; border: 2px solid #D47D4A; }
+.section { padding: 60px 5vw; border-bottom: 1px solid #2A3A4A; margin-bottom: 40px; }
+.section h2 { font-size: 36px; }
+.table { width: 100%; border-collapse: collapse; margin-top: 20px; border: 1px solid #2A3A4A; }
+.table td { padding: 16px 16px; border-bottom: 1px solid #2A3A4A; }
+.table tr:last-child td { border-bottom: none; }
+.stamp { font-family: monospace; border: 2px solid #D47D4A; display: inline-block; padding: 4px 12px; margin-bottom: 20px; letter-spacing: 2px; }
+.quote { font-style: italic; font-size: 24px; color: #2A3A4A; margin: 20px 0; max-width: 600px; }
+.signatures { display: flex; gap: 20px; margin-top: 32px; }
+.sig1 { background: #2A3A4A; color: #E8F0E6; padding: 20px 30px; border-radius: 4px; }
+.sig2 { background: #D47D4A; color: #0B1A22; padding: 20px 30px; border-radius: 4px; }
+.footer { padding: 32px 5vw; font-family: monospace; font-size: 13px; display: flex; justify-content: space-between; }
+@media (max-width: 600px) { h1 { font-size: 32px; } .hero, .section { padding: 40px 5vw; } .nav { display: none; } }
+</style>
+</head>
+<body>
+<nav class="nav">INVESTIGATIVE REPORT: THE INVOICE BEFORE THE SHIPMENT</nav>
+<section class="hero">
+<h1>The first 100 units before the invoice arrived</h1>
+<p class="signature">LEDGER OF THE INVOICE</p>
+<div class="stamp">SHIPPED FIRST</div>
+<div class="cta">Read the full report</div>
+</section>
+<section class="section">
+<h2>The ledger</h2>
+<table class="table">
+<tr><th>WAREHOUSE</th><th>UNIT</th><th>INVOICE</th><th>SHIPPED</th><th>STATUS</th></tr>
+<tr><td>Shanghai, Huqiao</td><td>42</td><td>Oct 12</td><td>Oct 11</td><td>DELAYED</td></tr>
+<tr><td>Guangzhou, Shantou</td><td>118</td><td>Oct 13</td><td>Oct 13</td><td>ON TIME</td></tr>
+<tr><td>Shanghai, Huqiao</td><td>27</td><td>Oct 14</td><td>Oct 14</td><td>ON TIME</td></tr>
+</table>
+</section>
+<section class="section">
+<h2>What the data shows</h2>
+<p class="signature">WHAT THE DATA SHOWS</p>
+<p class="quote">The figures don't lie. They tell us what the invoice did before the ship arrived.</p>
+</section>
+<section class="section">
+<h2>One worker, one screen</h2>
+<div class="signatures">
+<div class="sig1">
+<p>Worker at the packing station, 34 years, no job history.</p>
+<p>Always watched the screen, always logged in.</p>
+<p>Never left the line — but always watched the screen.</p>
+</div>
+<div class="sig2">
+<p>Worker at the shipping dock, 28 years, union member.</p>
+<p>Watches the invoice first, then the ship.</p>
+<p>Always logged in, always on the line.</p>
+</div>
+</div>
+</section>
+<footer class="footer">
+<span>LEDGER OF THE INVOICE</span>
+<span>SHANGHAI HUKIAO WAREHOUSE</span>
+<span>OCTOBER 2024</span>
+</footer>
+</body>
+</html>
