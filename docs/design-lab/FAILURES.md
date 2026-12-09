@@ -51,3 +51,14 @@ Cost: 2 of 15 mix examples (2079, 2249 tokens) lose page tails to truncation —
 accepted tradeoff vs gradient checkpointing's ~35% step-time penalty; 78/90
 mixed examples retain complete pages. Lesson restated: the memory ceiling is
 a hard constraint — verify against documented limits before overriding.
+
+## F7 — Round-2 pipeline /tmp mix bug (T+34h)
+
+Round-2 pipeline copied build_mix_v3.py to /tmp to patch duplication via sed;
+the script resolves data paths as Path(__file__).parent — so it read a STALE
+2-row teacher file in /tmp (leftover debug artifact) and wrote a 6-example
+garbage mix, which training then started on. Caught within minutes by reading
+the pipeline output (2 rows vs expected 38); killed before any learning
+happened. Fix: patch the real script in place, never copy path-dependent
+scripts. Lesson: path-dependent scripts are not relocatable; verify data
+counts in pipeline output before trusting a chain.
