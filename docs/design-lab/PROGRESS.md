@@ -612,3 +612,16 @@ overfit) vs ckpt-150 (loss 0.045) full 10-brief controlled eval:
 **Resources:** stable
 **Blocker:** none
 **Next 30min:** editorial sequence
+
+## Update 35 — T+31h
+
+**Elapsed:** 31h / 48h
+**Completed:** round-2 gen 29/40 — editorial coverage complete (5/5);
+  portfolio sequence started. Round-2 pipeline armed end-to-end:
+  mix(x3, pure rich) -> train 100 steps -> merge -> GGUF -> eval at temp 0.7,
+  all automatic on gen completion
+**Training status:** gen 29/40, 11 left, ETA ~T+33.5h
+**Benchmark status:** round-1 packaged
+**Resources:** stable
+**Blocker:** none
+**Next 30min:** portfolio briefs
