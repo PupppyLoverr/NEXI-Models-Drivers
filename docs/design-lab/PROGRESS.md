@@ -599,3 +599,16 @@ overfit) vs ckpt-150 (loss 0.045) full 10-brief controlled eval:
 **Resources:** stable
 **Blocker:** none
 **Next 30min:** editorial briefs next in sequence
+
+## Update 34 — T+30h
+
+**Elapsed:** 30h / 48h — 60% of mission elapsed
+**Completed:** round-2 gen 25/40; ecommerce coverage complete (6/6), editorial
+  started. Round-2 yield rate much better than round 1: only 1 extended
+  retry so far. 15 briefs left, ETA ~T+33.5h, then retrain (~7h at reduced
+  steps) + eval (~1.5h) completes ~T+42h with 6h slack
+**Training status:** gen 25/40
+**Benchmark status:** round-1 packaged
+**Resources:** stable
+**Blocker:** none
+**Next 30min:** editorial sequence
