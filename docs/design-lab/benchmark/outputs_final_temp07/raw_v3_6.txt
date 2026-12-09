@@ -1,0 +1,457 @@
+SPEC:
+{
+ "concept": "A ledger-style page with a monospace serif and a warm amber accent, no gradients",
+ "palette": [
+  "#F4E8C1",
+  "#1A1A1A",
+  "#1A4D2A"
+ ],
+ "typography": {
+  "body": "Georgia serif 16px",
+  "heading": "Helvetica system sans 34px"
+ },
+ "spacing": "8pt grid, heavy section padding",
+ "copy_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "anti_patterns": [
+  "no gradients",
+  "no stock photo hero",
+  "no lorem ipsum"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your CI"
+ ]
+ "copywriting_hooks": [
+  "Every status is a decision, not a glitch",
+  "Our watch is in the same time as your

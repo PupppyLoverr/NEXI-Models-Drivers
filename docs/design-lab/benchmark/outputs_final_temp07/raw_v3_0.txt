@@ -1,0 +1,61 @@
+SPEC:
+{
+ "concept": "A documentation page that reads like a spec sheet, not a marketing site",
+ "palette": [
+  "#0E1B2B",
+  "#E8F1F0",
+  "#6B8BA0",
+  "#2A3A4A"
+ ],
+ "typography": {
+  "display": "Inter 600 at 72px",
+  "body": "Inter 400 at 16px"
+ },
+ "spacing": "8pt grid system, section padding 96px",
+ "copy_hooks": [
+  "The spec of one request",
+  "No more guessing"
+ ],
+ "signature_elements": [
+  "terminal-style terminal glyph in the hero",
+  "monospace ledger grid in the footer"
+ ],
+ "anti_patterns": [
+  "no stock photos",
+  "no slogans",
+  "no gradients"
+ ]
+}
+
+PAGE:
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { margin: 0; background: #0E1B2B; color: #E8F1F0; font-family: Inter, system-ui; font-size: 16px; line-height: 1.6; }
+h1 { font-size: 72px; font-weight: 600; letter-spacing: -2px; margin: 0 0 24px; line-height: 1.1; }
+h2 { font-size: 36px; font-weight: 600; margin: 0 0 16px; }
+.nav { display: flex; justify-content: space-between; padding: 24px 120px; font-family: monospace; font-size: 14px; letter-spacing: 1px; }
+.nav a { color: #E8F1F0; text-decoration: none; }
+.hero { padding: 96px 120px; }
+.hero h1 { font-size: 56px; line-height: 1.2; }
+.terminal-glyph { font-family: monospace; border: 1px solid #6B8BA0; padding: 4px 8px; display: inline-block; margin-bottom: 24px; letter-spacing: 2px; }
+.cta { display: inline-block; background: #6B8BA0; color: #0E1B2B; padding: 16px 32px; border-radius: 4px; font-weight: 600; text-decoration: none; margin-top: 32px; }
+.section { padding: 96px 120px; border-bottom: 2px solid #2A3A4A; }
+.section p { max-width: 640px; }
+@media (max-width: 768px) { h1 { font-size: 40px; } .hero, .section { padding: 64px 80px; } .nav { padding: 20px 80px; } }
+.footer { padding: 48px 120px; font-family: monospace; font-size: 13px; display: flex; justify-content: space-between; border-top: 1px solid #2A3A4A; }
+</style>
+</head>
+<body>
+<nav class="nav"><span>SPEC_DOCS_V1</span><span><a href="#">METHODS</a><a href="#">ERRORS</a><a href="#">TELEMETRY</a></span></nav>
+<section class="hero"><h1>THE SPEC OF ONE REQUEST</h1><p class="terminal-glyph">TRACE: GET /v1/orders / STATUS: 200 / LATENCY: 142MS</p><p>Every request in a documentation site should have a trace it can follow.</p><a class="cta" href="#">See a real request</a></section>
+<section class="section"><h2>METHODS, NOT FEATURES</h2><p>Startups do not feature a "smart" API. They implement a handler, then a spec, then a contract. The docs must mirror the code they ship.</p>
+<section class="divider" style="height: 2px; background: #2A3A4A; margin: 32px 0"></section>
+<section><h2>ERROR HANDLING, NOT STATUS CODES</h2><p>A 4xx response is a signal, not a failure. The docs show what the handler did, not what the upstream service did.</p></section>
+<section class="section"><h2>TELEMETRY, NOT METRICS</h2><p>No dashboard for every request. Just a trace in the logs. That is what a documentation site is for.</p></section>
+<section class="divider" style="height: 2px; background: #2A3A4A; margin: 32px 0"></section>
+<footer><span>TRACE: GET /v1/orders / STATUS: 200 / LATENCY: 142MS</span><span>METHODS, NOT FEATURES</span><span>TERMINAL GULLYP</span></footer>
+</body>
+</html>
+</html>

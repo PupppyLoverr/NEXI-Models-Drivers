@@ -1,0 +1,71 @@
+SPEC:
+{
+ "concept": "A ledger-of-operations \u2014 a warm, paper-forward dashboard that reads like a workshop hand-book, not a SaaS UI",
+ "palette": [
+  "#FFB34D",
+  "#3E2723",
+  "#FF9E4D",
+  "#1A1A1A"
+ ],
+ "typography": {
+  "display": "Georgia serif at 56px for the one-sentence operation goal",
+  "body": "Helvetica system stack 14px, tight tracking"
+ },
+ "spacing": "8pt grid, generous margins, 2.5em section gaps",
+ "copy_hooks": [
+  "Oven slots, not batches",
+  "Predict the day, not the night"
+ ],
+ "anti_patterns": [
+  "no gradient hero",
+  "no stock-hero",
+  "no lorem ipsum"
+ ]
+ "favicon_signature": "ledger-checkmark"
+}
+
+PAGE:
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Operations dashboard for a small artisan bakery chain — oven slots, oven schedule, sellout predictions">
+</head>
+<body>
+<section class="hero" style="padding: 80px 10vw; background: #3E2723">
+<h1 class="display" style="letter-spacing: -2px; margin: 0 0 16px;">Oven slots, not batches</h1>
+<p class="lead" style="font-size: 32px; line-height: 1.5; margin: 0"; margin-top: 24px">Oven schedule, not batches. Sellout predictions, not hope.</p>
+<a class="cta" href="#" style="background: #FFB34D; color: #3E2723; padding: 12px 24px; font-weight: bold; text-decoration: none">Open the ledger</a>
+</section>
+
+<section class="overview" style="padding: 60px 10vw; border-bottom: 4px solid #FFB34D">
+<h2 class="section" style="margin: 0 0 16px">Today's orders</h2>
+<div class="grid">
+<div class="card">
+<div class="tag">Ovens</div>
+<div class="num">6 slots</div>
+<div class="desc">Three dedicated to morning rush</div>
+</div>
+<div class="card">
+<div class="tag">Predictions</div>
+<div class="num">3</div>
+<div class="desc">Sourdough, croissants, pastries</div>
+</div>
+</div>
+</section>
+
+<section class="copy" style="padding: 60px 10vw">
+<h2 class="section">The hand-book</h2>
+<p class="lead" style="margin: 0 0 24px">Every operation note is a hand-book entry — read it before you open the dashboard.</p>
+<a class="doc" href="#" style="border: 2px solid #FFB34D; display: inline-block; padding: 8px 16px; margin-top: 16px">Open the ledger</a>
+</section>
+
+<footer style="padding: 40px 10vw; border-top: 1px solid #3E2723">
+<p class="micro" style="font-size: 13px">Hand-book entries are read before they are opened — the dashboard is read after.</p>
+</footer>
+</body>
+</html>
+</script>
+</head>
+</html>
+</body>
+</html>

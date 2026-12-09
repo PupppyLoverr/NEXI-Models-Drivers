@@ -1,0 +1,63 @@
+SPEC:
+{
+ "concept": "A magazine-style editorial page with a strict grid and one warm accent",
+ "palette": [
+  "#0E1B2B",
+  "#F4F0E1",
+  "#E8A33D",
+  "#2A3A4D"
+ ],
+ "typography": {
+  "display": "Georgia serif at 58px, tight tracking",
+  "body": "Helvetica system stack, 18px"
+ },
+ "spacing": "8pt grid system, section padding 96px",
+ "copy_hooks": [
+  "The ledger that built the closet",
+  "A figure that should not exist"
+ ],
+ "signature_elements": [
+  "steel ruled ledger lines",
+  "monospace stock-verse"
+ ],
+ "anti_patterns": [
+  "no gradients",
+  "no stock-photo hero",
+  "no lorem ipsum"
+ ]
+}
+
+PAGE:
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { margin: 0; background: #0E1B2B; color: #F4F0E1; font-family: Helvetica, Arial, sans-serif; font-size: 18px; line-height: 1.5; }
+h1 { font-family: Georgia, serif; font-size: 64px; letter-spacing: -2px; margin: 0 0 24px; }
+h2 { font-family: Georgia, serif; font-size: 36px; margin: 0 0 16px; }
+.nav { display: flex; border-bottom: 1px solid #2A3A4D; padding: 20px 0; font-family: monospace; font-size: 14px; }
+.nav a { color: #F4F0E1; text-decoration: none; margin: 0 18px; }
+.hero { padding: 88px 10%; background: #0E1B2B; }
+.hero h1 { color: #F4F0E1; }
+.quote { font-family: Georgia, serif; font-size: 28px; font-weight: 600; margin: 0; color: #F4F0E1; }
+.section { padding: 88px 10%; background: #2A3A4D; margin: 48px 0; }
+.section h2 { color: #E8A33D; }
+.table { width: 100%; border-collapse: collapse; margin: 28px 0; border: 1px solid #2A3A4D; }
+.table td { padding: 20px; border-bottom: 1px solid #2A3A4D; }
+.table tr:last-child td { border-bottom: none; }
+.meta { font-family: monospace; font-size: 14px; opacity: 0.7; }
+.stamp { border: 3px solid #E8A33D; padding: 12px 24px; font-family: monospace; font-size: 14px; margin: 28px 0; }
+.footer { padding: 48px 10%; font-family: monospace; font-size: 13px; display: flex; justify-content: space-between; border-top: 1px solid #2A3A4D; padding-top: 40px; }
+@media (max-width: 640px) { h1 { font-size: 40px; } .hero, .section { padding: 60px 5%; } .footer { flex-direction: column; gap: 10px; } }
+</style>
+</head>
+<body>
+<nav class="nav"><a href="#">LEDGER</a><a href="#">FIGURES</a><a href="#">PROOF</a></nav>
+<section class="hero"><h1>The ledger that built the closet</h1><p class="meta">CASE FILE 41 · SUPPLY CHAIN</p><p class="quote">Every figure is a lie that looks like truth. The ledger is the only place where the truth is written in ink.</p></section>
+<section class="section"><h2>The ledger</h2><p>The original book of figures — the one we are examining. It is not a report, but a record of what was measured.</p>
+<table class="table"><tr><td>Item</td><td>Metric</td><td>Result</td></tr><tr><td>Offshore weavers</td><td>Hours per ship</td><td>148</td></tr><tr><td>Export weavers</td><td>Hours per ship</td><td>102</td></tr><tr><td>Import weavers</td><td>Hours per ship</td><td>74</td></tr></table><p class="meta">Data extracted from the original case file. Figures are raw; they are not averages.</p></section>
+<section class="section"><h2>Proof</h2><p>The case file itself — the case we are writing. This is the document that goes into the journal.</p><p class="stamp">CASE FILE 41 · SUPPLY CHAIN</p></section>
+<section class="section"><h2>Footer</h2><p>CASE FILE 41 · SUPPLY CHAIN</p><p>WROTE BY — S. H. REEVES</p></section>
+<footer class="footer"><span>CASE FILE 41</span><span>SUPPLY CHAIN</span><span>WROTE BY — S. H. REEVES</span></footer>
+</body>
+</html>

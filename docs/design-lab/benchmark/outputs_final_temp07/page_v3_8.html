@@ -1,0 +1,34 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { margin: 0; background: #0B1223; color: #E8E4D6; font-family: Georgia, serif; font-size: 16px; line-height: 1.6; }
+h1 { font-size: 64px; letter-spacing: -2px; margin: 0 0 20px; line-height: 1.1; }
+h2 { font-size: 32px; margin: 0 0 16px; letter-spacing: 1px; }
+h3 { font-size: 20px; }
+.nav { display: flex; border-bottom: 2px solid #D46B3A; padding: 20px 0; }
+.nav a { color: #E8E4D6; text-decoration: none; margin: 0 18px; font-size: 14px; }
+.section { padding: 80px 96px; border-bottom: 1px solid #0B1223; }
+.section h2 { margin: 0 0 16px; font-variant-nums: tabular-nums; }
+.meta { font-family: monospace; font-size: 12px; color: #8FA4B4; margin-bottom: 16px; letter-spacing: 0.5px; }
+.quote { font-size: 28px; font-variant-quotes: open; margin: 0; max-width: 640px; }
+.cta { display: inline-block; background: #D46B3A; color: #0B122B; padding: 14px 26px; font-weight: bold; text-decoration: none; margin-top: 28px; border-radius: 2px; }
+.gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 28px; }
+@media (max-width: 600px) { .gallery { grid-template-columns: 1fr; } }
+.typography { border: 2px solid #D46B3A; padding: 28px; margin-top: 28px; box-shadow: 0 4px 12px rgba(212, 107, 58, 0.1); }
+@media (max-width: 600px) { .typography { padding: 18px; } }
+.signatures { display: flex; gap: 12px; margin-top: 28px; }
+@media (max-width: 600px) { .signature { flex-direction: column; } }
+@media (max-width: 600px) { .stamp { background: #D46B3A; color: #0B122B; padding: 8px 16px; font-family: monospace; border-radius: 4px; font-size: 12px; } }
+.footer { padding: 40px 96px; font-family: monospace; font-size: 12px; letter-spacing: 1px; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<nav class="nav"><a href="#">MAGAZINE</a><a href="#">ISSUE 11</a><a href="#">SPECS</a></nav>
+<section class="section"><h1>Urban viniculture, reborn</h1><p class="meta">THE 11TH MONTHLY — PHOTO-LED, EDITORSHIP-FIRST</p><p class="quote">The stillness of the cellar is not quiet — it is waiting.</p></section>
+<section class="section"><h2>The cellar as a studio</h2><p class="meta">LIGHT, METER, RATIO</p><p>Three setups, one narrative: the first still, the second pour, the third batch.</p><div class="gallery"><div class="img" style="background: #2A3A4A"></div><div class="img" style="background: #D46B3A"></div></div></section>
+<section class="section"><h2>Typography for the page</h2><p class="meta">HEADING, BODY, SIGNATURE</p><div class="typography">HEADINGS: Georgia 64px, tracking -2, no serifs, bold<br>BODY: Georgia 16px, 1.6 line height, monospace monospace 12px<br>SIGNATURE: ruled dividers, monospace stamp "BATCH 11"</p></section>
+<section class="section"><h2>Copy hooks</h2><p class="meta">ONE COPY PER ISSUE</p><div class="signature"><span class="stamp">STOP-LOSHING</span><span class="stamp">BATCHING</span><span class="stamp">COLD-WORK</span></div></section>
+<footer class="footer"><span>ISSUE 11</span><span>POTO-LED</span><span>EDITORSHIP-FIRST</span></footer>
+</body>
+</html>

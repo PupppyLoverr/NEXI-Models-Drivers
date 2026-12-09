@@ -1,0 +1,10 @@
+page_v3_0.html ok 0.81 0.35
+page_v3_1.html ok 0.79 0.79
+page_v3_2.html ok 1 0.84
+page_v3_3.html ok 0.84 0.16
+page_v3_4.html ok 0.8 0.17
+page_v3_5.html ok 1 0.36
+page_v3_6.html NOPAGE
+page_v3_7.html ok 0.81 0.19
+page_v3_8.html COLLAPSED 0.85 0.09
+page_v3_9.html ok 0.84 0.27
