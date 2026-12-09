@@ -638,3 +638,16 @@ overfit) vs ckpt-150 (loss 0.045) full 10-brief controlled eval:
 **Resources:** stable
 **Blocker:** none
 **Next 30min:** unconventional briefs
+
+## Update 37 — T+33h
+
+**Elapsed:** 33h / 48h
+**Completed:** round-2 gen 37/40 — unconventional coverage filling (mushroom
+  club, pinball arcade, library memorial). 3 left, ETA ~T+34h; full pipeline
+  armed behind it. Category coverage this round: complete across all mission
+  categories — the round-1 gap is closed
+**Training status:** gen 37/40
+**Benchmark status:** round-1 packaged
+**Resources:** stable
+**Blocker:** none
+**Next 30min:** final unconventional briefs, pipeline fires on completion
