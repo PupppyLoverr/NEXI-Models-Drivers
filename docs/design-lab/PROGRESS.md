@@ -431,3 +431,19 @@ landscape-oriented exemplar is the sharpest structural test in the set
 **Resources:** stable
 **Blocker:** none
 **Next 30min:** monitor; loss curve final readout at checkpoint-150
+
+## Update 26 — T+22h — TRAINING COMPLETE
+
+**Elapsed:** 22h / 48h
+**Completed:**
+- **TRAINING COMPLETE: 150/150 steps, 10.4h. Final loss curve fully monotone:
+  0.975 -> 0.775 -> 0.571 -> 0.44 -> 0.35 -> 0.274 -> 0.211 -> 0.161 -> 0.118
+  -> 0.085 -> 0.067 -> 0.055 -> 0.05 -> 0.045 -> 0.045** — no divergence,
+  no plateau; the model fits the spec+page distribution
+- merge to merged_v3 done; chain bug caught: export_gguf.sh calls bare `python`
+  (system, no torch) — relaunched with venv PATH; documented
+**Training status:** COMPLETE — GGUF export + 3-way eval running
+**Benchmark status:** eval RUNNING (10 held-out briefs x 3 models, desktop+mobile)
+**Resources:** export/eval using CPU
+**Blocker:** none
+**Next 30min:** GGUF export completes, eval generations begin

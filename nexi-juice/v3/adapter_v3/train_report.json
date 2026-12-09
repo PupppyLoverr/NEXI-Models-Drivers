@@ -1,0 +1,10 @@
+{
+  "base": "Qwen/Qwen3.5-2B",
+  "mix": "nexi-juice/v3/mix_v3/mix.jsonl",
+  "steps": 150,
+  "seq_len": 2048,
+  "rank": 16,
+  "lr": 0.0002,
+  "wall_seconds": 37468.8,
+  "train_loss": null
+}
