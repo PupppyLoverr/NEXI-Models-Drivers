@@ -689,3 +689,13 @@ overfit) vs ckpt-150 (loss 0.045) full 10-brief controlled eval:
 **Resources:** stable
 **Blocker:** none
 **Next 30min:** monitor; checkpoint-25 in ~2h
+
+## Update 40 — T+36h
+
+**Elapsed:** 36h / 48h — 75% of mission elapsed
+**Completed:** round-2 training 20%; step time settled ~310s
+**Training status:** step 15/75, ETA ~5.2h (done ~T+41h)
+**Benchmark status:** round-1 packaged
+**Resources:** stable, mem flat
+**Blocker:** none
+**Next 30min:** monitor
