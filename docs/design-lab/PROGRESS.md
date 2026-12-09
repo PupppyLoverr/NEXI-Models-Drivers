@@ -421,3 +421,13 @@ landscape-oriented exemplar is the sharpest structural test in the set
 **Resources:** stable
 **Blocker:** none
 **Next 30min:** monitor; preposition eval analysis tooling
+
+## Update 25 — T+21h
+
+**Elapsed:** 21h / 48h
+**Completed:** 85% of training; final stretch
+**Training status:** step 128/150, ~90min left (done ~T+22.5h)
+**Benchmark status:** chain armed — merge/GGUF/eval automatic
+**Resources:** stable
+**Blocker:** none
+**Next 30min:** monitor; loss curve final readout at checkpoint-150
