@@ -475,3 +475,33 @@ landscape-oriented exemplar is the sharpest structural test in the set
 **Resources:** stable
 **Blocker:** none
 **Next 30min:** ckpt-75 eval, collapse raw-output analysis, screenshot review
+
+## Update 28 — T+24.5h — VISUAL TRUTH INVERTS RUBRIC PICTURE
+
+**Elapsed:** 24.5h / 48h
+**Completed: layout-sanity probe built** (measures rendered text-element width
+fractions in a real browser — widest_text<0.3 or median<0.1 = collapse).
+Retroactive verdicts on all 30 eval pages:
+
+| model | visually ok | NOPAGE (degenerate) | COLLAPSED (layout squeeze) |
+|---|---|---|---|
+| base | 6/10 | 4 | 0 |
+| v2 | 7/10 | 3 | 0 |
+| v3 | 4/10 | 4 | 2 |
+
+- **rubric-vs-visual inversion**: v3's two highest scores (86.4, 88.9) are on
+  COLLAPSED pages — the rubric measures CSS craft-signals, not layout sanity.
+  v3's genuine visually-valid scores: 82, 65.3, 88.6, 84 (avg ~80 — when v3
+  works it's excellent, verified by screenshot review: real editorial
+  palettes, serif display type, working grids)
+- teacher pages render beautifully (verified visually) — distillation data
+  is GOOD; the 2B student is the capability bottleneck
+- collapse root cause: pathological CSS magnitudes (padding 80vw horizontal)
+  — model learned the vw-pattern but not sane scale
+- degenerate root cause: placeholder echo ("the complete page implementing
+  the spec" — echoing prompt phrasing) after a correct spec
+**Training status:** ckpt-75 (less overfit) eval running — tests variance fix
+**Benchmark status:** rubric + visual-verdict dual evidence now standard
+**Resources:** eval running
+**Blocker:** none
+**Next 30min:** ckpt75 results; queued: temp-0.7 escape test on degenerate briefs
