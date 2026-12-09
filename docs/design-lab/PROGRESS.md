@@ -447,3 +447,31 @@ landscape-oriented exemplar is the sharpest structural test in the set
 **Resources:** export/eval using CPU
 **Blocker:** none
 **Next 30min:** GGUF export completes, eval generations begin
+
+## Update 27 — T+24h — FIRST MEASURED RESULTS
+
+**Elapsed:** 24h / 48h
+**Completed: 3-way controlled eval, 10 held-out briefs, desktop+mobile shots:**
+
+| category | base | v2 | v3 |
+|---|---|---|---|
+| dashboard | 26.4 | 37.8 | 4.5 |
+| ecommerce | 39.2 | 39.0 | **87.5** |
+| editorial | 56.1 | 39.6 | **86.5** |
+| mobile | 6.0 | 0.6 | 6.0 |
+| portfolio | **74.0** | 6.0 | 65.3 |
+| saas | 33.4 | **70.0** | 44.0 |
+| **AVERAGE** | 39.0 | 37.9 | **51.6** |
+
+- v3 average +12.6 over both baselines — mission criterion "measurable
+  improvement on held-out briefs" MET on average
+- but HIGH VARIANCE: v3 collapses on 3/10 briefs (both dashboards, one saas)
+  with degenerate early-EOS outputs; wins big elsewhere including categories
+  never in training data (ecommerce/editorial — real generalization)
+- mobile: ALL models fail — harness/category issue under investigation
+**Training status:** complete; investigating checkpoint-75 (less overfit) as
+  variance fix — merge+eval chain next
+**Benchmark status:** first results in; iteration cycle started
+**Resources:** stable
+**Blocker:** none
+**Next 30min:** ckpt-75 eval, collapse raw-output analysis, screenshot review
