@@ -625,3 +625,16 @@ overfit) vs ckpt-150 (loss 0.045) full 10-brief controlled eval:
 **Resources:** stable
 **Blocker:** none
 **Next 30min:** portfolio briefs
+
+## Update 36 — T+32h
+
+**Elapsed:** 32h / 48h
+**Completed:** round-2 gen 33/40 — portfolio coverage complete (5/5);
+  unconventional category remains (~6 briefs, ~2h). Zero FAILs so far in
+  round 2 — the non-SaaS categories copy far less than SaaS/mobile did
+**Training status:** gen 33/40, ETA done ~T+34h; pipeline then fires
+  automatically (train 100 steps ~7h -> T+41h, eval -> T+42.5h)
+**Benchmark status:** round-1 packaged
+**Resources:** stable
+**Blocker:** none
+**Next 30min:** unconventional briefs
