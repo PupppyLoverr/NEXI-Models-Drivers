@@ -345,3 +345,15 @@ landscape-oriented exemplar is the sharpest structural test in the set
 **Resources:** CPU steady, no memory creep — checkpointing config validated
 **Blocker:** none
 **Next 30min:** monitoring only; training is the critical path
+
+## Update 18 — T+14h
+
+**Elapsed:** 14h / 48h
+**Completed:** first real training signal — loss 0.97 -> 0.77 (steps 10->20),
+  grad_norm 0.37-0.57 healthy, checkpoint-25 secured. LoRA params 1.47M/1.88B
+  (0.078%) correct. Model is fitting the spec+page format fast.
+**Training status:** step 25/150, ~250s/step avg, ETA done ~T+23.5h
+**Benchmark status:** unchanged
+**Resources:** RAM 12GB flat, stable
+**Blocker:** none
+**Next 30min:** monitor; checkpoint-50 due in ~1.7h
