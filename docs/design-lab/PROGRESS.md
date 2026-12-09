@@ -587,3 +587,15 @@ overfit) vs ckpt-150 (loss 0.045) full 10-brief controlled eval:
 **Resources:** gen 594% cpu stable
 **Blocker:** none
 **Next 30min:** ecommerce briefs begin — the highest-value missing coverage
+
+## Update 33 — T+29.5h
+
+**Elapsed:** 29.5h / 48h
+**Completed:** round-2 teacher gen 22/40 — ecommerce coverage filling fast
+  (coffee roaster, restoration hardware, fountain pen, yarn shop); zero
+  copy-magnet stalls so far this round — non-SaaS categories copy less
+**Training status:** gen 22/40, ETA all-40 ~T+33h
+**Benchmark status:** round-1 packaged
+**Resources:** stable
+**Blocker:** none
+**Next 30min:** editorial briefs next in sequence
