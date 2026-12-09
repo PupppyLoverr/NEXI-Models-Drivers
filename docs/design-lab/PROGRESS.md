@@ -675,3 +675,17 @@ overfit) vs ckpt-150 (loss 0.045) full 10-brief controlled eval:
 **Resources:** training using CPU
 **Blocker:** none
 **Next 30min:** verify healthy steps + memory profile
+
+## Update 39 — T+35h
+
+**Elapsed:** 35h / 48h
+**Completed:** round-2 training healthy: step 5/75, ~330-400s/step,
+  mem 11-12GB flat. First run measured 385s/step => 10.7h total = zero
+  deadline slack, so restarted at 75 steps (evidence-aligned: ckpt75 was
+  round-1's best generalizer) — ETA trained ~T+42h, eval ~T+43.5h,
+  deadline slack ~4.5h
+**Training status:** round-2 step 5/75
+**Benchmark status:** round-1 packaged
+**Resources:** stable
+**Blocker:** none
+**Next 30min:** monitor; checkpoint-25 in ~2h
