@@ -555,3 +555,23 @@ overfit) vs ckpt-150 (loss 0.045) full 10-brief controlled eval:
 **Resources:** eval running
 **Blocker:** none
 **Next 30min:** final eval completes; visual verdicts; RESULTS.json finalization
+
+## Update 31 — T+28h — ROUND 2 LAUNCHED
+
+**Elapsed:** 28h / 48h
+**Completed:**
+- candidate bench: 20.1 tok/s, 2.09GB peak RSS, 1s load, ~60s full page
+- FINAL_REPORT sections 4-6 complete; RESULTS.json finalized for round 1;
+  MODEL_CARD.md written (unpublished per mission rules)
+- **DECISION: round 2 launched** — round-1 data never covered
+  ecommerce/editorial/portfolio/unconventional (cutoff hit at mobile);
+  eval covers them. Teacher gen resumed at brief 16/40 with cutoff T+36h,
+  projecting ~15-20 more pairs. Retrain plan: fewer steps (~100), less
+  duplication (x3) — the ckpt75 lesson applied prospectively
+- cutoff epoch misfire caught+fixed in minutes (wrong year math —
+  killed the just-started generator; relaunched, no data loss)
+**Training status:** round-2 teacher generation running
+**Benchmark status:** round-1 complete and packaged
+**Resources:** gen running
+**Blocker:** none
+**Next 30min:** first round-2 pairs validate
