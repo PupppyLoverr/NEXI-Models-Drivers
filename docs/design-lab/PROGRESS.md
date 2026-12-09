@@ -505,3 +505,32 @@ Retroactive verdicts on all 30 eval pages:
 **Resources:** eval running
 **Blocker:** none
 **Next 30min:** ckpt75 results; queued: temp-0.7 escape test on degenerate briefs
+
+## Update 29 — T+25.5h — CKPT-75 WINS DECISIVELY
+
+**Elapsed:** 25.5h / 48h
+**Completed: checkpoint-selection experiment** — ckpt-75 (loss 0.21, less
+overfit) vs ckpt-150 (loss 0.045) full 10-brief controlled eval:
+
+| metric | v3-final(150) | v3-ckpt75 |
+|---|---|---|
+| rubric average | 51.6 | **59.7** |
+| visually valid | 4/10 | **6/10** |
+| collapses | 2 | 2 |
+| degenerate NOPAGE | 4 | 2 |
+| best-valid-page avg | ~80 | ~84 |
+
+- ckpt75 mobile 73.0 — first non-collapse mobile ANY model has produced;
+  portfolio 83 beats base's 74; dashboard 90 highest single score ever measured
+- overfitting story validated: 60 repetitions of each unique pair destroyed
+  generalization; half the training generalizes better. Classic epoch-selection
+  finding, measured not assumed
+- REMAINING core problem: reliability — 4/10 outputs still degenerate/collapsed
+- temp-escape experiment running: does temp 0.7/0.5 produce pages where 0.3
+  degenerated? (inference-time fix if yes)
+**Training status:** candidate = ckpt75 unless temp test changes the picture;
+  ckpt100 eval queued to complete the generalization curve
+**Benchmark status:** two full controlled evals + visual verdicts done
+**Resources:** escape test running
+**Blocker:** none
+**Next 30min:** escape results; ckpt100 merge+eval decision
