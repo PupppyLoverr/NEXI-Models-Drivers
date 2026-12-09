@@ -388,3 +388,14 @@ landscape-oriented exemplar is the sharpest structural test in the set
 **Resources:** stable
 **Blocker:** none
 **Next 30min:** monitor
+
+## Update 22 — T+18h
+
+**Elapsed:** 18h / 48h
+**Completed:** checkpoint-75; loss still falling 0.35 -> 0.274 -> 0.211
+  (steps 50-70) — no plateau, no divergence
+**Training status:** step 82/150, ETA ~5h (done ~T+23h)
+**Benchmark status:** unchanged
+**Resources:** stable
+**Blocker:** none
+**Next 30min:** monitor
