@@ -651,3 +651,27 @@ overfit) vs ckpt-150 (loss 0.045) full 10-brief controlled eval:
 **Resources:** stable
 **Blocker:** none
 **Next 30min:** final unconventional briefs, pipeline fires on completion
+
+## Update 38 — T+34h — ROUND-2 TRAINING STARTED
+
+**Elapsed:** 34h / 48h
+**Completed:**
+- teacher generation round 2 COMPLETE-ish: 38 valid pairs (39 rows, 1 fail)
+  with FULL category coverage: SaaS 8, dashboard 5, mobile 4, ecommerce 6,
+  editorial 5, portfolio 6, unconventional 4 — vs round-1's 15 skewed set
+- generator died silently on the final brief (no round-2 supervisor —
+  accepted: coverage complete, marginal brief not worth 20min of training time)
+- NASTY BUG caught+fixed in minutes: round-2 pipeline's mix builder ran from
+  /tmp against a stale 2-row file and started training on 6 garbage examples —
+  killed before step 1; root cause: Path(__file__).parent resolution of a
+  /tmp copy. Fix: edited the real script in place; documented in FAILURES
+- round-2 mix correct: 38 valid x3 = 114 examples, max len 2249, only 2/38
+  mildly truncated — category-complete AND rich
+- TRAINING FIRED: 100 steps (ckpt75 lesson applied), seq 2048, watchdog +
+  posttrain chain armed: merge->GGUF->eval@temp0.7 all automatic
+- ETA: trained ~T+41h, eval ~T+42.5h, mission deadline T+48h — slack ~5h
+**Training status:** round-2 RUNNING step 0/100
+**Benchmark status:** round-1 packaged, round-2 eval armed
+**Resources:** training using CPU
+**Blocker:** none
+**Next 30min:** verify healthy steps + memory profile

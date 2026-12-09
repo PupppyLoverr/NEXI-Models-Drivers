@@ -47,7 +47,7 @@ print("token lens:", lens)
 print(f"min={lens[0]} p50={lens[len(lens)//2]} p90={lens[int(len(lens)*0.9)]} max={lens[-1]}")
 print("over 2048:", sum(1 for l in lens if l > 2048), "over 3072:", sum(1 for l in lens if l > 3072))
 
-allrows = rows * 6 + v2_rows * 2
+allrows = rows * 3 + v2_rows * 0
 random.seed(7); random.shuffle(allrows)
 outdir = base / "mix_v3"; outdir.mkdir(exist_ok=True)
 ov = outdir / "mix.jsonl"
