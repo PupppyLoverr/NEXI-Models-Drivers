@@ -575,3 +575,15 @@ overfit) vs ckpt-150 (loss 0.045) full 10-brief controlled eval:
 **Resources:** gen running
 **Blocker:** none
 **Next 30min:** first round-2 pairs validate
+
+## Update 32 — T+28.5h
+
+**Elapsed:** 28.5h / 48h
+**Completed:** round-2 generation resumed cleanly at pair 16; first new pairs
+  banked including mobile categories (surf-report, barber booking) —
+  pace ~2.5-3 pairs/hour, projecting all 40 briefs attempted by ~T+33h
+**Training status:** round-2 teacher gen 18/40
+**Benchmark status:** round-1 packaged
+**Resources:** gen 594% cpu stable
+**Blocker:** none
+**Next 30min:** ecommerce briefs begin — the highest-value missing coverage
