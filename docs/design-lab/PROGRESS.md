@@ -534,3 +534,24 @@ overfit) vs ckpt-150 (loss 0.045) full 10-brief controlled eval:
 **Resources:** escape test running
 **Blocker:** none
 **Next 30min:** escape results; ckpt100 merge+eval decision
+
+## Update 30 — T+26.5h — TEMPERATURE MECHANISM CONFIRMED
+
+**Elapsed:** 26.5h / 48h
+**Completed:**
+- escape test COMPLETE: 12/12 degenerate-at-0.3 briefs produce complete closed
+  HTML at temp 0.5 AND 0.7 — degeneration is a low-temp echo attractor, not a
+  capability ceiling. Mechanism hypothesis: overfit model's argmax after PAGE:
+  is the memorized generic echo; sampling escapes it
+- interesting secondary signal: temp 0.5 outputs run longer (7.8-9.1k chars)
+  than 0.7 (2.5-5.8k) — 0.5 may be the richer operating point, both to be
+  compared visually
+- definitive eval fired: ckpt75, all 10 briefs, temp 0.7 (base/v2 merge from
+  deterministic first runs — verified byte-identical reproduction)
+- eval harness edit bug caught+fixed (insertion landed inside playwright
+  template string); benchmark/ artifacts being assembled (9MB evidence pack)
+**Training status:** candidate locked: ckpt75
+**Benchmark status:** final temp-0.7 sweep running
+**Resources:** eval running
+**Blocker:** none
+**Next 30min:** final eval completes; visual verdicts; RESULTS.json finalization

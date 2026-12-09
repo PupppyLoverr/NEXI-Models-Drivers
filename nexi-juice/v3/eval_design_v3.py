@@ -19,21 +19,7 @@ def shot(html_path, png_path, width=1280):
     code = f"""
 import asyncio
 from playwright.async_api import async_playwright
-async def eval_one_temp(brief, cat, mode, gguf, outdir, i, temp):
-    try:
-        html, raw = gen_e2e_page(brief, gguf, temp=temp)
-        (outdir / f"raw_{mode}_{i}.txt").write_text(raw[:20000])
-    except Exception as e:
-        return {"error": str(e)[:200]}
-    hp = outdir / f"page_{mode}_{i}.html"
-    hp.write_text(html)
-    scores = score_page(html)
-    func = functional_checks(html)
-    shot(str(hp), str(outdir / f"shot_{mode}_{i}_desktop.png"), width=1280)
-    shot(str(hp), str(outdir / f"shot_{mode}_{i}_mobile.png"), width=390)
-    return {"score": scores["total"], "checks": scores["checks"], "functional": func}
-
-def main():
+async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch()
         pg = await b.new_page(viewport={{"width": {width}, "height": {height}}})
