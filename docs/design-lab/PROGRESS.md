@@ -736,3 +736,18 @@ overfit) vs ckpt-150 (loss 0.045) full 10-brief controlled eval:
 **Resources:** stable
 **Blocker:** none
 **Next 30min:** monitor final steps
+
+## Update 44 — T+41.5h — ROUND-2 TRAINED, EVAL RUNNING
+
+**Elapsed:** 41.5h / 48h
+**Completed:**
+- ROUND-2 TRAINING COMPLETE: 75/75 steps in 6.7h. Loss 0.992 -> 0.459 —
+  substantially higher terminal loss than round-1's 0.045, exactly as intended:
+  38 diverse pairs resist memorization. The eval now measures whether the
+  generalization bet pays off
+- merge + GGUF export automatic; eval at temp 0.7 running now, results ~T+44h
+**Training status:** COMPLETE (both rounds)
+**Benchmark status:** round-2 eval running
+**Resources:** eval using CPU
+**Blocker:** none
+**Next 30min:** first round-2 eval scores
