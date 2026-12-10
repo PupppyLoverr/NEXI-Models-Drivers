@@ -1,0 +1,47 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { margin: 0; background: #1A1A1A; color: #E8F4E8; font-family: Georgia, serif; font-size: 18px; line-height: 1.6; }
+h1 { font-family: Georgia, serif; font-size: 48px; letter-spacing: -1px; margin: 0 0 16px; line-height: 1.05; }
+h2 { font-family: Georgia, serif; font-size: 32px; margin: 0 0 12px; }
+.nav { display: flex; justify-content: space-between; padding: 20px 10vw; border-bottom: 2px solid #D95E17; font-family: monospace; font-size: 14px; letter-spacing: 1px; }
+.hero { padding: 60px 10vw; background: #D95E17; color: #1A1A1A; font-size: 36px; font-family: Georgia, serif; }
+.hero p { font-size: 20px; max-width: 600px; }
+.section { padding: 72px 10vw; border-bottom: 1px solid #2C2C2C; }
+.section p { max-width: 700px; }
+.cards { display: flex; gap: 20px; margin-top: 40px; }
+.card { flex: 1; background: #2C2C2C; color: #E8F4E8; padding: 32px; border-radius: 4px; }
+.card h3 { font-family: Georgia, serif; font-size: 20px; margin: 0 0 10px; color: #D95E17; }
+.logbook { background: #FFF5E6; border: 2px solid #D95E17; padding: 40px; margin-top: 40px; font-family: monospace; }
+.logbook .row { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px dashed #D95E17; }
+.captain-notes { background: #2C2C2C; color: #E8F4E8; padding: 40px; margin-top: 40px; }
+.cta { display: inline-block; background: #D95E17; color: #1A1A1A; padding: 14px 32px; margin-top: 32px; font-family: monospace; text-decoration: none; border-radius: 4px; }
+.footer { padding: 32px 10vw; font-family: monospace; font-size: 13px; display: flex; justify-content: space-between; }
+@media (max-width: 600px) { h1 { font-size: 32px; } .hero { font-size: 28px; } .nav { flex-direction: column; gap: 10px; } .cards { flex-direction: column; } .section { padding: 48px 8vw; } }
+</style>
+</head>
+<body>
+<nav class="nav"><span>EXPEDITION LOG</span><span>PROF. M. HARRISON</span></nav>
+<section class="hero"><h1>The Deep</h1><p>The expedition logbook — every specimen entry signed by the captain. Scroll to see the crew notes, not just the results.</p></section>
+<section class="section"><h2>The logbook</h2><p>Every entry in the expedition logbook is signed by the captain. This is not a brochure — it is a record of what we saw, and what we did.</p>
+<div class="cards">
+<div class="card"><h3>Specimen entries</h3><p>Each entry includes the date, location, and captain's signature. The logbook is the first thing the expedition record will be copied by.</p></div>
+<div class="card"><h3>Crew notes</h3><p>Behind the specimens are the crew notes — the temperature, the pressure, the conditions that made the dive possible.</p></div>
+<div class="card"><h3>Captain's signature</h3><p>The captain's signature is not a formality — it is the seal of the expedition.</p></div>
+</div></section>
+<section class="section"><h2>Logbook excerpt</h2>
+<div class="logbook">
+<div class="row"><span>DATE</span><span>10 OCT 2024</span></div>
+<div class="row"><span>LAT</span><span>34.2 N</span></div>
+<div class="row"><span>TEMP</span><span>3.8 C</span></div>
+<div class="row"><span>SIGNATURE</span><span>CAPTAIN HARRISON</span></div>
+</div></section>
+<section class="section"><h2>Crew notes</h2><p>The crew notes are the quiet part of the expedition — the temperature, the pressure, the conditions that made the dive possible. They are not in the brochure, they are in the logbook.</p>
+<div class="captain-notes">
+<p>Temperature was 3.8 C. The pressure was 2700 psi. The captain's signature was on every dive — and every dive was the same.</p>
+</div></section>
+<section class="section"><a class="cta" href="#">Read the full logbook</a></section>
+<footer class="footer"><span>LOGBOOK ENTRY</span><span>CAPTAIN HARRISON</span></footer>
+</body>
+</html>

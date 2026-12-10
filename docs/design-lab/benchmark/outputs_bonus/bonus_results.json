@@ -1,0 +1,30 @@
+[
+ {
+  "cat": "multipage",
+  "score": 96.0,
+  "functional": {
+   "has_media_query": true,
+   "has_viewport_meta": true,
+   "has_flex_or_grid": true,
+   "html_closed": true,
+   "style_blocks": 1,
+   "external_assets": false,
+   "word_count": 165,
+   "sections": 4
+  }
+ },
+ {
+  "cat": "unconventional",
+  "score": 97.8,
+  "functional": {
+   "has_media_query": true,
+   "has_viewport_meta": true,
+   "has_flex_or_grid": true,
+   "html_closed": true,
+   "style_blocks": 1,
+   "external_assets": false,
+   "word_count": 202,
+   "sections": 7
+  }
+ }
+]

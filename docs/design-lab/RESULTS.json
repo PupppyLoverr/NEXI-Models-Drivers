@@ -160,5 +160,18 @@
   },
   "verdict": "DECISIVE IMPROVEMENT: round-2 beats every baseline and round-1 on quality (87.4 vs 39.0 base), reliability (zero degenerate), and ceiling (99.2 portfolio \u2014 highest score ever in harness, visually verified genuine). Category-complete diverse teacher data + reduced overtraining was the correct bet \u2014 measured, not assumed."
  },
- "final_candidate": "nexi-juice-v3r2-Q4_K_M.gguf"
+ "final_candidate": "nexi-juice-v3r2-Q4_K_M.gguf",
+ "round2_bonus_categories": {
+  "multipage": {
+   "rubric": 96.0,
+   "layout": "ok",
+   "visual": "genuine \u2014 persistent nav, editorial hero, project cards with real details, diary concept executed"
+  },
+  "unconventional": {
+   "rubric": 97.8,
+   "layout": "ok",
+   "visual": "strong concept, but honest flaw: logbook excerpt panel has low-contrast cream-on-cream text \u2014 rubric inflated, visual ~7/10"
+  },
+  "note": "multi-page and unconventional categories were mission-required but absent from the original 10 eval briefs; added as bonus coverage post-hoc"
+ }
 }

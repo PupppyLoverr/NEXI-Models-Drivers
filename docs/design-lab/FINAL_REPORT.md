@@ -171,6 +171,20 @@ probe + screenshot inspection) remains the strongest available evidence.
 A frontier-scale VLM critic (GPT-5.x-vision class) is the correct tool but
 requires paid API access — not authorized in mission budget.
 
+## 5d. Bonus category coverage — multi-page + unconventional (COMPLETE)
+
+The original 10 eval briefs missed two mission-named categories. Post-hoc
+bonus eval on the final model (temp 0.7, same harness):
+- multi-page (architecture studio, anchored sections + persistent nav):
+  rubric 96.0, layout probe OK, visually verified genuine — nav, editorial
+  gold-on-ink hero, project cards with real details, diary concept executed.
+- unconventional (deep-sea expedition narrative): rubric 97.8, layout probe
+  OK — but honest visual flaw: logbook-excerpt panel renders low-contrast
+  cream-on-cream text. Rubric inflates; visual assessment ~7/10. Strong
+  concept, imperfect execution.
+
+Evidence: benchmark/outputs_bonus/.
+
 ## 6. External comparison: UNRESOLVED (per mission rules)
 
 Gestalt and Juice-1 are invite-only/unreleased; no comparable outputs were
