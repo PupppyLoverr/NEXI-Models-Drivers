@@ -1,0 +1,7 @@
+{
+ "v3_portfolio_99.2": "hierarchy: 8, palette: 3, composition: 3, originality: 8, adherence: 8, judgment: 8",
+ "v3_dashboard": "hierarchy: 9, palette: N, composition: N, originality: N, adherence: 9, judgment: 9",
+ "v3_saas_COLLAPSED-calibration": "Hierarchy: 8, palette: 3, composition: 4, originality: 9, adherence: 9, judgment: 9",
+ "v3_mobile": "hierarchy: 9, palette: 2, composition: 3, originality: 9, adherence: 9, judgment: 9",
+ "base_saas": "ERROR [Errno 2] No such file or directory: '/home/ubuntu/juice_eval_r2/shot_base_0_desktop.png'"
+}

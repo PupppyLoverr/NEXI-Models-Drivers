@@ -154,6 +154,23 @@ inflated rubric scores (briefs 1, 9) — honestly flagged, same caveat as before
 + reduced overtraining produced a model with both a higher ceiling AND a
 higher floor — zero degenerate outputs across the entire held-out set.
 
+## 5c. Independent evaluator — attempted, honestly rejected
+
+Mission asked for an independent evaluator where practical. Attempted:
+moondream2 (1.9B VLM) as a visual design critic on rendered screenshots.
+Result: UNRELIABLE — it rated the visually-verified-excellent portfolio
+palette 3/10 and composition 3/10, gave the layout-collapsed saas page
+adherence 9/10, and failed to produce numeric ratings at all for the
+dashboard. Scores contradict careful human visual inspection in both
+directions. Evidence: benchmark/vlm_critiques.json.
+
+Honest conclusion: small VLMs runnable on CPU cannot yet serve as design
+critics — independent automated visual evaluation is NOT practical at this
+scale. The human-verified dual-evidence standard (rubric + rendered layout
+probe + screenshot inspection) remains the strongest available evidence.
+A frontier-scale VLM critic (GPT-5.x-vision class) is the correct tool but
+requires paid API access — not authorized in mission budget.
+
 ## 6. External comparison: UNRESOLVED (per mission rules)
 
 Gestalt and Juice-1 are invite-only/unreleased; no comparable outputs were

@@ -759,3 +759,10 @@ evidence committed; round-2 bench 20.0 tok/s 2.09GB RSS load 1.3s; mobile
 responsive verified imperfect (card grid overflow — documented) | Training: done
 | Benchmark: avg 87.4 vs base 39.0 | Blocker: none | Next: VLM independent
 evaluator validation; final report; publish decision pending user.
+
+### Update T+45h — VLM evaluator tested, honestly rejected
+Elapsed: 45h/48h | Completed: independent-evaluator attempt — moondream2 VLM
+critic proven UNRELIABLE (contradicts verified visual inspection both
+directions — evidence benchmark/vlm_critiques.json); documented in FINAL_REPORT
+5c; TRAINING.md corrected to round-2 recipe | Training: done | Benchmark: final
+avg 87.4 | Blocker: none | Next: final mission report. Publish decision pending.
