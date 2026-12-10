@@ -699,3 +699,16 @@ overfit) vs ckpt-150 (loss 0.045) full 10-brief controlled eval:
 **Resources:** stable, mem flat
 **Blocker:** none
 **Next 30min:** monitor
+
+## Update 41 — T+37h
+
+**Elapsed:** 37h / 48h
+**Completed:** round-2 loss signal: 0.992 -> 0.8 (steps 10-20) — slightly
+  higher than round-1's 0.775 at same step, as expected: 38 diverse pairs
+  resist memorization harder than 15 skewed ones. This is the desired
+  generalization regime, not a problem
+**Training status:** step 27/75, ETA ~3.8h
+**Benchmark status:** round-1 packaged
+**Resources:** stable
+**Blocker:** none
+**Next 30min:** monitor
