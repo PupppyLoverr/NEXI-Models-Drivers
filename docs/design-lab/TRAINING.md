@@ -19,23 +19,29 @@
    ```
    .venv/bin/python nexi-juice/v3/build_mix_v3.py
    ```
-   (prints token-length stats; writes mix_v3/mix.jsonl, rows x6 oversampled)
+   (prints token-length stats; writes mix_v3/mix.jsonl)
+   - ROUND 1: rows x6 (overtrained — see FAILURES); ROUND 2 (final): rows x3,
+     38 valid pairs x3 = 114 examples, token len p50 1852
 
 ## Training
 ```
 .venv/bin/python -m common.train.train_lora \
   --base Qwen/Qwen3.5-2B --mix nexi-juice/v3/mix_v3/mix.jsonl \
-  --out nexi-juice/v3/adapter_v3 --steps 200 --seq-len 3072 --rank 16 --lr 2e-4
+  --out nexi-juice/v3/adapter_r2 --steps 75 --seq-len 2048 --rank 16 --lr 2e-4
 ```
-- checkpoints every 100 steps, auto-resumes from latest on restart
-- expected wall: ~13-18h on 8 CPU cores at seq 3072
+- ROUND 2 (final recipe): 75 steps, seq 2048, gradient_checkpointing=True
+  REQUIRED (real activation memory kills without it — see FAILURES F6),
+  save_steps 25, auto-resume from checkpoint-*
+- actual wall measured: 6.7h for 75 steps, loss 0.992 -> 0.459
+- LESSON baked in: fewer steps generalize better with small data
+  (round-1 ckpt75/loss0.211 beat ckpt150/loss0.045 on held-out eval)
 
 ## Merge + export
 ```
 .venv/bin/python -m common.train.merge_lora --base Qwen/Qwen3.5-2B \
-  --adapter nexi-juice/v3/adapter_v3 --out nexi-juice/v3/merged_v3
+  --adapter nexi-juice/v3/adapter_r2 --out nexi-juice/v3/merged_r2
 LLAMA_CPP_DIR=/home/ubuntu/llama.cpp bash common/train/export_gguf.sh \
-  nexi-juice/v3/merged_v3 /home/ubuntu/models/nexi-juice-v3
+  nexi-juice/v3/merged_r2 /home/ubuntu/models/nexi-juice-v3r2
 ```
 
 ## Evaluation
