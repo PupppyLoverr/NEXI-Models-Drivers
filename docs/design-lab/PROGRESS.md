@@ -712,3 +712,16 @@ overfit) vs ckpt-150 (loss 0.045) full 10-brief controlled eval:
 **Resources:** stable
 **Blocker:** none
 **Next 30min:** monitor
+
+## Update 42 — T+39h
+
+**Elapsed:** 39h / 48h
+**Completed:** round-2 training past 60%, zero incidents; endgame timeline
+  verified: trained ~T+42h, eval results ~T+44h, final packaging ~T+44.5h,
+  deadline slack ~3.5h. Contingency noted: if round-2 underperforms round-1,
+  the round-1 candidate (already fully validated) stands as the deliverable
+**Training status:** step 47/75
+**Benchmark status:** round-1 packaged
+**Resources:** stable
+**Blocker:** none
+**Next 30min:** monitor
