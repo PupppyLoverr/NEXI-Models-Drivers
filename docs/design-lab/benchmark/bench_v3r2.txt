@@ -1,0 +1,1 @@
+load_s=1.3 gen_s=82.2 completion_tokens=1646 tok_per_s=20.0 peak_rss_gb=2.09
