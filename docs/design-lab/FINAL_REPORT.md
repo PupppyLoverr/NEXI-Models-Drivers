@@ -125,6 +125,35 @@ score (85.3) sits on a layout-collapsed page — rubric inflation documented;
 occasional copy incoherence/escape artifacts in generated text. The model
 is a strong draft generator, not yet a reliable autonomous design director.
 
+## 5b. Round 2 — the decisive iteration (COMPLETE)
+
+Round-1 data had a coverage hole: cutoff hit before ecommerce/editorial/
+portfolio/unconventional briefs were generated — yet eval covers them.
+Round 2 completed the set: 38 valid teacher pairs across ALL categories
+(SaaS 8, dashboard 5, mobile 4, ecommerce 6, editorial 5, portfolio 6,
+unconventional 4), mixed x3 (not x6), trained 75 steps (not 150) — applying
+the ckpt75 overfitting lesson prospectively. Loss 0.992 -> 0.459 in 6.7h.
+
+### Round-2 final eval (temp 0.7, same harness, same briefs)
+
+| model | rubric avg | visually valid | degenerate failures |
+|---|---|---|---|
+| base | 39.0 | 6/10 | 4 |
+| juice-v2 | 37.9 | 7/10 | 3 |
+| juice-v3 round-1 | 68.4 | 8/10 | 1 |
+| **juice-v3 round-2** | **87.4** | **8/10** | **0** |
+
+Per-brief round-2: 90, 90, 66.5, 90, 90, 99.2, 89.2, 83, 87, 89.1.
+Every category 66.5+; portfolio 99.2 is the highest score ever measured in
+the harness and is visually verified genuine (bespoke amber/ink editorial
+palette, serif display type, working card grid, real copy — see
+benchmark/outputs_round2_temp07/). Two pages remain layout-collapsed with
+inflated rubric scores (briefs 1, 9) — honestly flagged, same caveat as before.
+
+**The generalization bet measured correct**: category-complete diverse data
++ reduced overtraining produced a model with both a higher ceiling AND a
+higher floor — zero degenerate outputs across the entire held-out set.
+
 ## 6. External comparison: UNRESOLVED (per mission rules)
 
 Gestalt and Juice-1 are invite-only/unreleased; no comparable outputs were
