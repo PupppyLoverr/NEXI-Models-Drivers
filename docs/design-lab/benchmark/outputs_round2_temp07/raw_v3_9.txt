@@ -1,0 +1,55 @@
+SPEC:
+{
+ "concept": "A co-op dashboard that feels like a ledger, not a stock ticker — warm paper tones, one accent colour that traces through the whole page",
+ "palette": [
+  "#1A1A1A",
+  "#E8CBA8",
+  "#F4E8C6",
+  "#2A2A2A",
+  "#2A4A2A"
+ ],
+ "typography": {
+  "display": "Georgia serif with generous tracking, 1.8–2.2hz line height",
+  "body": "system sans-serif, tight 1.5 line height"
+ },
+ "spacing": "8pt grid, section padding 128px, component cards 96px",
+ "copy_hooks": [
+  "Every credit is a real power — not a digital token"
+ ]
+}
+
+PAGE:
+<html>
+<head>
+<style>
+body { margin: 0; background: #F4E8C6; color: #1A1A1A; font-family: Georgia, serif; font-size: 16px; line-height: 1.7; }
+h1 { font-size: 44px; letter-spacing: -0.5px; margin: 0 0 16px; line-height: 1.1; }
+h2 { font-size: 24px; margin: 0 0 12px; }
+.nav { display: flex; justify-content: space-between; padding: 24px 10vw; border-bottom: 2px solid #1A1A1A; font-family: sans-serif; font-size: 13px; letter-spacing: 1px; }
+.nav a { color: #1A1A1A; text-decoration: none; margin-left: 24px; }
+.hero { padding: 80px 10vw; background: #1A1A1A; color: #E8CBA8; }
+.hero h1 { color: #F4E8C6; }
+.hero p { max-width: 540px; font-size: 19px; }
+.ledger { background: #1A1A1A; border-bottom: 2px solid #E8CBA8; padding: 48px 10vw; margin: 32px 0; font-family: sans-serif; font-size: 14px; }
+.ledger .row { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px dashed #E8CBA8; margin-bottom: 8px; font-family: monospace; }
+.cta { display: inline-block; background: #2A4A2A; color: #E8CBA8; padding: 16px 32px; font-weight: 700; text-decoration: none; margin-top: 24px; border-radius: 4px; }
+.card { background: #1A1A1A; border: 1px solid #E8CBA8; padding: 32px; margin: 0 10vw 24px; font-family: sans-serif; }
+.card h3 { font-size: 20px; margin: 0 0 10px; color: #E8CBA8; }
+.card .meta { font-size: 13px; color: #2A2A2A; }
+.card .value { font-size: 28px; font-family: monospace; margin: 10px 0 0; color: #E8CBA8; }
+.quote { font-family: Georgia, serif; font-style: italic; max-width: 600px; color: #1A1A1A; }
+.footer { padding: 48px 10vw; border-top: 2px solid #E8CBA8; font-family: sans-serif; font-size: 13px; display: flex; justify-content: space-between; }
+@media (max-width: 640px) { h1 { font-size: 32px; } .hero { padding: 48px 6vw; } .nav { flex-direction: column; gap: 8px; } .nav a { margin-left: 0; } }
+</style>
+</head>
+<body>
+<header class="nav"><span>CO-OP LEDGER</span><span><a href="#">GENERATION</a><a href="#">MEMBER CREDITS</a><a href="#">GRID EXPORT</a></span></header>
+<section class="hero"><h1>The power that keeps the lights on.</h1><p>Every member's credit is a real power — not a digital token. See generation, credits and export in one place.</p></section>
+<section class="ledger"><h2>YOUR LEDGER — THIS MONTH</h2><div class="row"><span>GENERATION: 12.4 kWh</span><span>MEMBER CREDITS: 4.2 kWh</span></div><div class="row"><span>GRID EXPORT: 3.8 kWh</span><span>CREDITS CREDITED: 3.8 kWh</span></div><div class="row"><span>EXPORT CREDITS: 3.8 kWh</span><span>MEMBER CREDITS: 4.2 kWh</span></div></section>
+<section class="card"><h3>GENERATION</h3><div class="meta">12.4 kWh — your home's share</div><div class="value">12.4 kWh — your home's share</div></section>
+<section class="card"><h3>EXPORT CREDITS</h3><div class="meta">3.8 kWh to the grid</div><div class="value">3.8 kWh to the grid</div></section>
+<section class="card"><h3>MEMBER CREDITS</h3><div class="meta">4.2 kWh — your co-op share</div><div class="value">4.2 kWh — your co-op share</div></section>
+<section class="quote"><p>"The ledger is not a promise — it is a record. And the record is the power that keeps the lights on."</p></section>
+<footer class="footer"><span>GENERATION: 12.4 kWh</span><span>EXPORT CREDITS: 3.8 kWh</span><span>MEMBER CREDITS: 4.2 kWh</span></footer>
+</body>
+</html>

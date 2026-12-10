@@ -1,0 +1,71 @@
+SPEC:
+{
+ "concept": "A dashboard-style landing page for a dev-tool SaaS, with a monochrome palette and one accent color",
+ "palette": [
+  "#0F0F0F",
+  "#1A1A1A",
+  "#E8E8E8",
+  "#C8A672"
+  ],
+ "typography": {
+  "display": "system sans-serif",
+  "body": "system monospace"
+  },
+ "spacing": "larger section gaps, generous padding",
+ "copy_hooks": [
+  "Every tool, every user, every decision",
+  "No hype, no fluff"
+  ],
+ "signature_elements": [
+  "thin accent line",
+  "monospace status bar"
+  ],
+ "anti_patterns": [
+  "no gradient",
+  "no stock-photo hero",
+  "no hero image"
+  ]
+}
+
+PAGE:
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { margin: 0; background: #0F0F0F; color: #E8E8E8; font-family: system-ui, sans-serif; font-size: 18px; line-height: 1.6; }
+h1 { font-size: 56px; letter-spacing: -1px; line-height: 1.08; margin: 0 0 24px; }
+h2 { font-size: 36px; }
+.nav { display: flex; justify-content: space-between; padding: 20px 10vw; border-bottom: 2px solid #C8A672; font-family: monospace; font-size: 14px; letter-spacing: 1px; }
+.nav a { color: #E8E8E8; text-decoration: none; margin-left: 32px; }
+.hero { padding: 96px 10vw; border-bottom: 2px solid #C8A672; }
+.hero h1 { font-size: 64px; color: #E8E8E8; max-width: 900px; }
+.hero .accent { color: #C8A672; font-weight: bold; }
+.hero p { max-width: 600px; font-size: 20px; }
+.cta { display: inline-block; background: #C8A672; color: #0F0F0F; padding: 14px 28px; font-weight: bold; text-decoration: none; margin-top: 32px; border-radius: 4px; }
+.section { padding: 96px 10vw; border-bottom: 1px solid #1A1A1A; }
+.section p { max-width: 700px; }
+.cards { display: flex; gap: 24px; margin-top: 48px; }
+.card { flex: 1; background: #1A1A1A; border: 1px solid #C8A672; padding: 32px; }
+.card h3 { font-size: 24px; margin: 0 0 12px; color: #E8E8E8; }
+.card p { font-size: 16px; }
+.status-bar { background: #0F0F0F; border: 1px solid #C8A672; color: #E8E8E8; padding: 12px 24px; font-family: monospace; font-size: 14px; }
+.quote { font-size: 32px; font-style: italic; max-width: 700px; color: #E8E8E8; }
+.attrib { font-family: monospace; font-size: 14px; margin-top: 16px; letter-spacing: 1px; }
+.footer { padding: 48px 10vw; font-family: monospace; font-size: 14px; display: flex; justify-content: space-between; border-top: 1px solid #1A1A1A; }
+@media (max-width: 600px) { h1 { font-size: 36px; } .hero { padding: 48px 6vw; } .cards { flex-direction: column; } .nav { flex-direction: column; gap: 12px; } .nav a { margin: 0 12px; } .footer { flex-direction: column; gap: 8px; } }
+</style>
+</head>
+<body>
+<nav class="nav"><span>STATUS.WORK — STATUS-LOGGED TOOLS</span><span><a href="#">LOGOUT</a><a href="#">HELP</a></span></nav>
+<section class="hero"><h1>Every tool, every user, every decision — logged and visible.</h1><p class="accent">A status-page SaaS for dev-tool companies. No marketing fluff, just the truth.</p><a class="cta" href="#">Start your dashboard</a></section>
+<section class="section"><h2>What it is</h2><p>A status-page SaaS for dev-tool companies. It gives you the truth — uptime, user count, latency — before you launch. It lives in the dashboard, not in marketing copy.</p>
+<div class="cards">
+<div class="card"><h3>Real data</h3><p>Your uptime, user count, and latency — logged and visible in the dashboard, not in marketing copy.</p></div>
+<div class="card"><h3>Transparent</h3><p>No hype, no fluff. Just the truth: when it is down, and why it is down.</p></div>
+<div class="card"><h3>At the right place</h3><p>It lives in your dashboard, not on a marketing page. It is part of the product, not the brochure.</p></div>
+</div></section>
+<section class="section"><h2>Status, not marketing</h2><p>Every tool has a status-page. We give you one — the same one we give you to every tool, every user, every decision.</p><div class="status-bar">STATUS-WORK — UPTIME 99.9% — LAST 7 DAYS</div></section>
+<section class="section"><p class="quote">The dashboard is the truth. Everything else is marketing.</p><p class="attrib">— J. LEE, TOOL-LOGGING COMPANY</p></section>
+<footer class="footer"><span>STATUS-WORK — NO FILLER</span><span>UPTIME — 99.9% — LAST 7 DAYS</span><span>EVERY TOOL — ONE STATUS-PAGE</span></footer>
+</body>
+</html>

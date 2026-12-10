@@ -1,0 +1,83 @@
+SPEC:
+{
+ "concept": "A studio shop front: warm, paper-textured, a single accent colour, generous whitespace",
+ "palette": [
+  "#F9F5EC",
+  "#2A241A",
+  "#C64A2A",
+  "#8B5A3B"
+ ],
+ "typography": {
+  "display": "Georgia serif 56px+",
+  "body": "Helvetica 15px tight tracking"
+ },
+ "spacing": "8pt grid, section padding 96px",
+ "copy_hooks": [
+  "Hand-thrown, not machine",
+  "Seconds on the house"
+ ],
+ "signature_elements": [
+  "paper-sticker accent",
+  "mono-numbers"
+ ],
+ "anti_patterns": [
+  "no gradients",
+  "no stock-photo hero"
+ ]
+}
+
+PAGE:
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { margin: 0; background: #F9F5EC; color: #2A241A; font-family: Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.5; }
+h1 { font-family: Georgia, serif; font-size: 56px; letter-spacing: -1px; margin: 0 0 16px; line-height: 1.08; }
+h2 { font-family: Georgia, serif; font-size: 32px; margin: 0 0 12px; }
+.nav { display: flex; justify-content: space-between; padding: 20px 10vw; border-bottom: 1px solid #2A241A; font-family: monospace; font-size: 13px; letter-spacing: 1px; }
+.nav a { color: #2A241A; text-decoration: none; margin-left: 24px; }
+.hero { padding: 96px 10vw; background: #2A241A; color: #F9F5EC; }
+.hero h1 { color: #C64A2A; font-size: 64px; }
+.hero p { max-width: 520px; font-size: 19px; }
+.stamp { font-family: monospace; border: 1px solid #C64A2A; display: inline-block; padding: 4px 12px; margin-bottom: 16px; letter-spacing: 2px; }
+.cta { display: inline-block; background: #C64A2A; color: #F9F5EC; padding: 16px 32px; font-weight: 600; text-decoration: none; margin-top: 24px; border-radius: 4px; }
+.section { padding: 96px 10vw; border-bottom: 1px solid #D8C8A8; }
+.section p { max-width: 720px; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin: 48px 0; }
+.gallery .card { background: #2A241A; color: #F9F5EC; padding: 32px; border-radius: 4px; }
+.gallery .card h3 { font-family: Georgia, serif; font-size: 20px; margin: 0 0 8px; color: #C64A2A; }
+.gallery .card p { font-size: 14px; color: #8B5A3B; }
+.quote { font-family: Georgia, serif; font-size: 28px; font-style: italic; max-width: 680px; color: #2A241A; }
+.attrib { font-family: monospace; font-size: 13px; margin-top: 12px; letter-spacing: 1px; }
+.footer { padding: 48px 10vw; font-family: monospace; font-size: 13px; display: flex; justify-content: space-between; border-top: 1px solid #2A241A; }
+@media (max-width: 640px) {
+  h1 { font-size: 36px; }
+  .hero { padding: 48px 6vw; }
+  .gallery { grid-template-columns: 1fr; }
+  .nav span:last-child { display: none; }
+  .footer { flex-direction: column; gap: 8px; }
+}
+</style>
+</head>
+<body>
+<nav class="nav"><span>STONEWARE &amp; SECONDS</span><span><a href="#">DINNERWARE</a><a href="#">STUDIOS</a><a href="#">SECONDS</a></span></nav>
+<section class="hero"><h1>Hand-thrown, not machine.</h1><p class="stamp">SECONDS ON THE HOUSE</p><p>A studio that makes dinnerware the way a potter makes it — every piece, hand-painted, hand-thrown, and inspected before it leaves the kiln.</p><a class="cta" href="#">See a studio</a></section>
+<section class="section"><h2>What we do</h2><p>Studio-dinnerware sets, seconds on the house, and one-stop-shop for studio visits. We do not sell the same thing twice — we sell the same thing once, with the right finish, the right shape, and the right price.</p>
+<div class="gallery">
+<div class="card">
+<h3>Hand-thrown dinnerware</h3>
+<p>Each set is thrown by the same potter, not mass-produced. The same shape, the same finish — every time.</p>
+</div>
+<div class="card">
+<h3>Seconds on the house</h3>
+<p>When a set is not quite right, we take it back. Seconds on the house are the rule, not the exception.</p>
+</div>
+<div class="card">
+<h3>Studio visits</h3>
+<p>You can see the potter in action, the kiln, the glaze — all in one place, with no travel required.</p>
+</div>
+</div>
+<section class="section"><p class="quote">The pottery we see at the studio is not the same as the pottery we see in the shop. One is thrown; one is not.</p><p class="attrib">— M. LEE, STAFF MEMBER</p></section>
+<footer class="footer"><span>STUDIO DINNERWARE — HAND-THROWN</span><span>SECONDS ON THE HOUSE</span><span>STUDIO VISITS</span></footer>
+</body>
+</html>

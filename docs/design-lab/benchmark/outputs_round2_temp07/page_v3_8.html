@@ -1,0 +1,34 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { margin: 0; background: #1A1A1A; color: #F4E8D8; font-family: Georgia, serif; font-size: 18px; line-height: 1.6; }
+h1 { font-size: 72px; letter-spacing: -1.5px; margin: 0 0 24px; line-height: 1.1; }
+h2 { font-size: 38px; margin: 0 0 24px; }
+.nav { display: flex; justify-content: space-between; padding: 24px 120px 32px; border-bottom: 1px solid #2C3E2A; font-family: monospace; font-size: 14px; letter-spacing: 1px; }
+.nav a { color: #F4E8D8; text-decoration: none; margin-left: 32px; }
+.section { padding: 96px 120px; background: #F4E8D8; margin: 80px 120px; border-bottom: 1px solid #2C3E2A; }
+.section p { max-width: 640px; font-size: 24px; }
+.holdings { font-size: 48px; font-weight: 700; line-height: 1.2; margin: 0 0 32px; color: #8B5A2B; }
+.quote { font-size: 26px; font-style: italic; max-width: 640px; color: #8B5A2B; }
+.attrib { font-family: monospace; font-size: 14px; letter-spacing: 1px; margin-top: 16px; }
+.card { background: #2C3E2A; border: 1px solid #8B5A2B; border-radius: 8px; margin: 40px 120px; padding: 32px; }
+.card h3 { font-size: 26px; margin: 0 0 12px; color: #F4E8D8; }
+.card p { font-size: 18px; }
+.footer { padding: 40px 120px 60px; font-family: monospace; font-size: 14px; letter-spacing: 1px; border-top: 1px solid #2C3E2A; }
+@media (max-width: 768px) {
+  h1 { font-size: 38px; }
+  .section { padding: 48px 48px; }
+  .holdings { font-size: 32px; }
+  .nav { flex-direction: column; gap: 16px; }
+  .nav a { margin: 0 16px; }
+}
+</style>
+</head>
+<body>
+<nav class="nav"><span>URBAN VINO</span><span><a href="#">FEATURE</a><a href="#">ARCHIVE</a><a href="#">GALLERY</a></span></nav>
+<section class="section"><h1>Re-awakening the city vineyard</h1><h2 class="holdings">The last decade of the 20th century brought the vineyard back to the city</h2><p class="quote">A quiet revolution. A quiet revolution that has nothing to do with the wine, but everything to do with the city.</p><p class="attrib">— KAREN HENDERSON, 2023</p></section>
+<section class="section"><h2>The 2023 harvest</h2><p class="holdings">A single bottle, one night, and the whole city changed.</p><div class="card"><h3>2023 HARVEST</h3><p>The harvest took place on a single night. The city did not change the direction of the wine, but the direction of the people watching it. The direction of the people watching the harvest changed.</p></div></section>
+<footer class="footer"><span>FEATURES ON THIS PAGE</span><span>THE HARVEST</span><span>THE CITY</span></footer>
+</body>
+</html>

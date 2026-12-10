@@ -1,0 +1,40 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body { margin: 0; background: #E8D8B6; color: #1A2E1A; font-family: system-ui; font-size: 17px; line-height: 1.6; }
+.header { padding: 20px 10vw; border-bottom: 3px solid #8B5A3B; font-family: monospace; font-size: 28px; letter-spacing: -0.5px; }
+.nav { display: flex; justify-content: space-between; padding: 20px 10vw; font-family: monospace; font-size: 14px; border-bottom: 1px solid #2F4F2F; }
+.section { padding: 50px 10vw; border-bottom: 1px solid #2F4F2F; }
+.hero { background: #8B5A3B; color: #E8D8B6; padding: 50px 10vw; font-size: 44px; font-family: monospace; text-align: center; }
+.quote { font-family: 'Georgia', serif; font-size: 22px; font-style: italic; max-width: 600px; margin: 0 auto; }
+.stamp { font-family: monospace; font-size: 13px; border: 2px solid #8B5A3B; display: inline-block; padding: 4px 12px; margin-bottom: 10px; letter-spacing: 2px; }
+.cards { display: flex; gap: 16px; margin-top: 30px; }
+.card { flex: 1; background: #2F4F2F; color: #E8D8B6; padding: 24px; border-radius: 8px; }
+.card h3 { margin: 0 0 10px 0; font-size: 20px; }
+.card p { margin: 0; color: #8B5A3B; }
+.cta { display: inline-block; margin-top: 30px; background: #8B5A3B; color: #E8D8B6; padding: 14px 28px; text-decoration: none; border-radius: 6px; font-weight: bold; }
+.footer { padding: 30px 10vw; font-family: monospace; font-size: 13px; border-top: 1px solid #2F4F2F; color: #8B5A3B; }
+@media print { body { background: #1A2E1A; color: #E8D8B6; border: none; } .nav { display: none; } .hero { background: #8B5A3B; color: #E8D8B6; } .card { background: #1A2E1A; color: #E8D8B6; border: 1px solid #8B5A3B; } }
+</style>
+</head>
+<body>
+<section class="header">PHOTO JOURNAL — THE PLANT CARE REMINDER</section>
+<nav class="nav"><span>JOURNAL • REMINDERS • REWARDS</span><span>LOGGED</span></nav>
+<section class="hero">YOUR PLANT'S STORY, NOT YOUR SCHEDULE</section>
+<section class="quote">Every journal entry is logged. Every reminder is sent before the next hour.</section>
+<section class="cards">
+<div class="card"><h3>Logged</h3><p>Every entry is recorded, not just the reminder.</p></div>
+<div class="card"><h3>Before Hour</h3><p>Reminders go out at least an hour early.</p></div>
+<div class="card"><h3>One-Hour Rule</h3><p>No reminder until you write one.</p></div>
+</section>
+<section class="signature">
+<h2>YOUR FIRST ENTRY</h2>
+<p class="stamp">LOGGED: 2025-05-14 09:00 AM</p>
+<p>"BRIAR: TODAY'S LEAF IS WET. I WILL CHECK OUTDOOR BEFORE NOON."</p>
+<p class="signature">LOGGED: 2025-05-14 09:05 AM</p>
+<p>REMINDER: 08:00 AM — OUTDOOR CHECK</p>
+</section>
+<section class="footer">PHOTO JOURNAL — THE PLANT CARE REMINDER</section>
+</body>
+</html>

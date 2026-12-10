@@ -1,0 +1,34 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { margin: 0; background: #F4EFE9; color: #1F2E18; font-family: Georgia, serif; font-size: 17px; line-height: 1.5; }
+h1 { font-size: 58px; letter-spacing: -1px; line-height: 1.1; color: #1F2E18; margin: 0 0 16px; }
+h2 { font-size: 32px; margin: 0 0 12px; color: #1F2E18; }
+.nav { display: flex; justify-content: space-between; padding: 20px 10vw; border-bottom: 2px solid #1F2E18; font-family: sans-serif; font-size: 14px; }
+.nav a { color: #1F2E18; text-decoration: none; margin-left: 24px; }
+.hero { padding: 96px 10vw; background: #1F2E18; color: #F4EFE9; }
+.hero h1 { color: #D27A45; }
+.hero p { max-width: 540px; font-size: 22px; }
+.cta { display: inline-block; background: #D27A45; color: #1F2E18; padding: 12px 28px; margin-top: 28px; font-weight: bold; text-decoration: none; border-radius: 4px; }
+.section { padding: 96px 10vw; border-bottom: 1px solid #D9C8A6; }
+.section p { max-width: 640px; }
+.cards { display: flex; gap: 24px; margin-top: 32px; }
+.card { flex: 1; background: #FFF; border: 1px solid #D9C8A6; padding: 28px; border-radius: 4px; }
+.card h3 { margin: 0 0 8px; color: #D27A45; }
+.card p { font-size: 15px; color: #5A5A4A; }
+.quote { font-size: 26px; font-style: italic; color: #1F2E18; max-width: 620px; border-left: 4px solid #D27A45; padding-left: 24px; margin: 0 0 32px; }
+.attrib { font-family: sans-serif; font-size: 14px; color: #5A5A4A; }
+.footer { padding: 40px 10vw; font-family: sans-serif; font-size: 13px; display: flex; justify-content: space-between; color: #5A5A4A; border-top: 1px solid #D9C8A6; }
+@media (max-width: 600px) { h1 { font-size: 36px; } .hero { padding: 48px 6vw; } .cards { flex-direction: column; } .nav { flex-direction: column; gap: 8px; } .nav a { margin-left: 0; } .footer { flex-direction: column; gap: 4px; } }
+</style>
+</head>
+<body>
+<nav class="nav"><span>OLIVE HARTLEY — BATCH 2024</span><span><a href="#">Harvest Date</a><a href="#">Tasting Notes</a><a href="#">Allocation</a></span></nav>
+<section class="hero"><h1>Harvested at the farm, not in a factory</h1><p>Single-estate olive oil, batch-numbered and never mixed with other oils. The only olive oil you have the right to taste.</p><a class="cta" href="#">View batch</a></section>
+<section class="section"><h2>What makes it different</h2><div class="cards"><div class="card"><h3>Batch-numbered</h3><p>Every batch is numbered and dated, so you know exactly which one you are tasting.</p></div><div class="card"><h3>Single estate</h3><p>One estate, one harvest, one producer. No mixing with other oils.</p></div><div class="card"><h3>Farm-harvested</h3><p>Olives picked at the farm, not in a truck. The oil carries the taste of that harvest.</p></div></div></section>
+<section class="section"><h2>Tasting notes</h2><p>After 24 hours, the oil is ready for tasting. The following notes are from the same batch — the same olive, the same harvest.</p><div class="cards"><div class="card"><h3>Notes</h3><p>Warm, mineral, with a hint of green olive and a dry finish.</p></div><div class="card"><h3>Batch 2024</h3><p>Harvested in July. Tasted at the farm today.</p></div><div class="card"><h3>Allocation</h3><p>500ml per person. No sharing, no refilling.</p></div></div></section>
+<section class="section"><h2>Allocated</h2><p>Every batch is allocated in advance. The allocation is not given after the bottle is opened.</p><p><strong>500ml per person</strong> — no sharing, no refilling. The oil you have is the oil you will taste.</p></section>
+<footer class="footer"><span>BATCH NUMBERED</span><span>HARVESTED AT THE FARM</span><span>500ML PER PERSON</span></footer>
+</body>
+</html>

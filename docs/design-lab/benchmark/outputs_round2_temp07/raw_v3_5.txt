@@ -1,0 +1,86 @@
+SPEC:
+{
+ "concept": "A sound design portfolio page with a single dominant color, generous whitespace, and a credit-forward layout that makes the credits as important as the work.",
+ "palette": [
+  "#0F1A20",
+  "#F0F4F0",
+  "#E8B85B",
+  "#2A4A6B"
+ ],
+ "typography": {
+  "body": "Georgia 17-19pt sans-serif",
+  "display": "Georgia 40-56pt"
+ },
+ "spacing": "8pt grid, 4x rule, generous section padding",
+ "copy_hooks": [
+  "Every credit shown",
+  "No filler words",
+  "The work, not the ego"
+ ],
+ "signature_elements": [
+  "A single accent color, never a gradient",
+  "A rule line at section dividers",
+  "Credit-forward copy"
+ ],
+ "anti_patterns": [
+  "stock-photo hero",
+  "gradient overlays",
+  "walls of copy"
+ ],
+ "copy_hooks": [
+  "Every credit shown",
+  "No filler words",
+  "The work, not the ego"
+ ],
+ "signature_elements": [
+  "A single accent color, never a gradient",
+  "A rule line at section dividers",
+  "Credit-forward copy"
+ ],
+ "anti_patterns": [
+  "stock-photo hero",
+  "gradient overlays",
+  "walls of copy"
+ ]
+}
+
+PAGE:
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { margin: 0; background: #F0F4F0; color: #0F1A20; font-family: Georgia, serif; font-size: 17px; line-height: 1.6; }
+h1 { font-size: 56px; letter-spacing: -1px; line-height: 1.0; margin: 0 0 16px; }
+h2 { font-size: 32px; letter-spacing: -0.5px; margin: 0 0 12px; }
+.nav { display: flex; justify-content: space-between; padding: 20px 10vw; border-bottom: 2px solid #0F1A20; font-family: monospace; font-size: 13px; }
+.nav a { color: #0F1A20; text-decoration: none; margin-left: 28px; }
+.hero { padding: 96px 10vw; background: #0F1A20; color: #F0F4F0; }
+.hero h1 { color: #E8B85B; }
+.hero p { max-width: 520px; font-size: 19px; }
+.cta { display: inline-block; background: #E8B85B; color: #0F1A20; padding: 14px 28px; margin-top: 28px; text-decoration: none; border-radius: 2px; font-weight: 700; margin-left: 28px; }
+.section { padding: 80px 10vw; border-bottom: 1px solid #E0E6D8; margin-bottom: 48px; }
+.section h2 { font-size: 36px; }
+.portfolio { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 32px; }
+.portfolio a { background: #0F1A20; color: #F0F4F0; padding: 20px 28px; border-radius: 2px; text-decoration: none; display: block; font-family: monospace; font-size: 14px; }
+.portfolio a:hover { background: #E8B85B; color: #0F1A20; }
+.credit { font-family: monospace; font-size: 13px; color: #E8B85B; margin-top: 12px; display: block; }
+.quote { font-size: 24px; font-style: italic; max-width: 680px; }
+.attrib { font-family: monospace; font-size: 13px; margin-top: 12px; color: #2A4A6B; }
+.footer { padding: 40px 10vw; font-family: monospace; font-size: 13px; display: flex; justify-content: space-between; border-top: 1px solid #0F1A20; }
+@media (max-width: 640px) { h1 { font-size: 36px; } .hero { padding: 48px 6vw; } .portfolio { flex-direction: column; } .nav span:last-child { display: none; } }
+</style>
+</head>
+<body>
+<nav class="nav"><span>FILM SOUND DESIGN</span><span><a href="#">WORK</a><a href="#">BIO</a><a href="#">CONTACT</a></span></nav>
+<section class="hero"><h1>Sound that matters.</h1><p>I build the audio layer that makes the world feel real — for films, games, and installations. Every credit shown, every decision justified.</p><a class="cta" href="#">See the work</a></section>
+<section class="section"><h2>The work</h2><p>Selected projects, with the credits that made them possible:</p>
+<div class="portfolio">
+<a href="#">The Void — Score</a>
+<a href="#">Project Chimera — SFX</a>
+<a href="#">The Archive — Foley</a>
+</div><p class="credit">Credits: All shown. None hidden.</p></section>
+<section class="section"><h2>What I do</h2><p>Foley, scores, and FX for film, games, and installations — with a focus on the layer that makes the world feel real.</p></section>
+<section class="section"><h2>Who I am</h2><p>Working on the edge of sound design — where the work matters more than the ego. A quiet, confident partner on the edge of the room.</p></section>
+<footer class="footer"><span>FILM SOUND DESIGN</span><span>WORK — BIO — CONTACT</span></footer>
+</body>
+</html>
