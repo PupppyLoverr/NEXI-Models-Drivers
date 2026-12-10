@@ -725,3 +725,14 @@ overfit) vs ckpt-150 (loss 0.045) full 10-brief controlled eval:
 **Resources:** stable
 **Blocker:** none
 **Next 30min:** monitor
+
+## Update 43 — T+40h
+
+**Elapsed:** 40h / 48h
+**Completed:** round-2 training 75%+; loss continuing down (details at next
+  checkpoint readout)
+**Training status:** step ~57/75, ETA ~1.5h
+**Benchmark status:** round-1 packaged; round-2 eval armed automatic
+**Resources:** stable
+**Blocker:** none
+**Next 30min:** monitor final steps
