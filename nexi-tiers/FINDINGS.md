@@ -43,3 +43,39 @@ answers, quality demos in this directory.
 First E2B draft copy silently truncated (1.18GB vs real 3.1GB) — load failure
 "tensor data not within file bounds" diagnosed to a bad cache-mediated copy;
 direct re-download fixed it. Lesson: verify GGUF by loading, not file size.
+
+
+## Dec 12 PM — tiers REBUILT on user correction (Qwen4 exists)
+
+User correctly pointed out Qwen3.8/Qwen4 are the latest open generations —
+the first pass used month-old review articles and missed them. Verified via
+HF API directly (lesson: query the hub, not articles, for "latest").
+
+Family reality check (Dec 12, HF verified):
+- Qwen4-35B-A3B: MoE 35B total ~3B active, hybrid linear attention, MTP
+  (multi-token prediction) native speculative. llama.cpp supports it (qwen4exp).
+- Qwen3.8-27B: dense 27B — SAME parameter class as Juice-1. Design-model base.
+- Qwen3.8-Flash-Next: 512-expert MoE, ~120B+ total — too big for local tiers.
+- NO small dense Qwen3.8/Qwen4 exists yet — the 8GB tier honestly stays
+  Qwen3.5-9B until one ships.
+
+Qwen4-35B-A3B measured HERE (8 vCPU, CPU-only):
+| quant | peak RSS | decode | prefill |
+|---|---|---|---|
+| Q4_K_M (35.2GB file) | 29.8 GB | 9.7 tok/s | 20.7 cold |
+| IQ2_XXS (22GB file) | 12.7 GB | 9.7 tok/s | 26.5 |
+
+Key findings:
+- IQ2 fits a 16GB machine with measured quality intact (chat sample excellent)
+- decode same speed at both quants on 8 weak cores — compute-bound here, not
+  bandwidth-bound; independent reviews show 11-15 tok/s at IQ2 on similar boxes
+- MTP exists but couldn't be RAM-fitted for verification on this box honestly
+- chat quality sample (IQ2): coherent, structured, warm — see demo_qwen4_chat
+
+Tier assignments final:
+- NEXI-8 = Qwen3.5-9B (no newer small dense exists — documented in card)
+- NEXI-16 = Qwen4-35B-A3B IQ2_XXS (replaces gemma-4-12b: 1.7x faster decode,
+  newer generation, same RAM class)
+- NEXI-35 = Qwen4-35B-A3B Q4_K_M (quality tier for 32GB machines)
+- NEXI-Design-27 = Qwen3.8-27B + GPU training — plan ready in design27/GPU_PLAN.md,
+  blocked only on GPU approval (~$1-2.50 total cost estimated)

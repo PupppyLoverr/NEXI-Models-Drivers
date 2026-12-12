@@ -1,0 +1,37 @@
+
+
+Loading model... |-\|/-\|/-\|/-\|/-\|/-\| 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b50-a48159c
+model      : Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf
+ftype      : IQ2_XXS - 2.0625 bpw
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> Hey! I'm thinking of starting a small coffee roasting side business. What should I figure out first?
+That sounds like a really fun venture! Coffee roasting sits at an interesting intersection — you need to think like a food business, a brand, a retailer, and a craftsperson all at once. Here's what I'd figure out first, roughly in order:
+
+**1. Start with your "why" — and get specific.**
+Is this about sharing a particular origin you love? Building a brand around roast profiles that are genuinely better than what's on shelves? Testing a passion before going all-in? Your answer shapes almost every downstream decision: equipment, market, pricing, how much
+
+[ Prompt: 26.5 t/s | Generation: 9.7 t/s ]
+
+> 
+
+Exiting...
