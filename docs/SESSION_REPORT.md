@@ -78,3 +78,6 @@ upper text tiers NEXI-8/16 (awaiting go-ahead).
 flight-booking recordings + screenshots, image generation/editing samples,
 juice design screenshots in `nexi-juice/eval_v2_results/`, video keyframe
 interpolations. Every claim above traces to a raw output file in the repo.
+
+
+## Dec 12 addition: nexi-8 + nexi-16 chat tiers published — see nexi-tiers/FINDINGS.md
