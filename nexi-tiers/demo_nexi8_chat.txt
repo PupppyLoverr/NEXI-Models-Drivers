@@ -1,0 +1,38 @@
+
+
+Loading model... |-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\ 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b50-a48159c
+model      : /home/ubuntu/models/Qwen3.5-9B-Q4_K_M.gguf
+ftype      : Q4_K - Medium
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> Hey! I'm thinking of starting a small coffee roasting side business. What should I figure out first?
+That's an exciting venture! The coffee roasting business is rewarding but competitive, so starting small and validating your ideas is key. Here's a structured approach to figure out the essentials **first**, prioritized by impact:
+
+### 1. **Clarify Your "Why" and Target Audience**
+   - **Why coffee?** Are you passionate about specialty coffee, sustainability, local sourcing, or unique flavors? This drives your brand story.
+   - **Who are you serving?** Define your ideal customer (e.g., local cafes, direct-to-consumer online buyers, offices, or coffee
+
+[ Prompt: 33.4 t/s | Generation: 7.3 t/s ]
+
+> 
+
+Exiting...
