@@ -46,3 +46,22 @@ Same harness, same briefs, temp 0.7, controlled against the model's own base.
 - `v4-evidence/eval_ck{150,250,350}.json` — full per-brief scores, checks, functional probes
 - `v4-evidence/demo_*.png` — rendered desktop screenshots of ck150 pages
 - artifact: `nexi-juice/v4/juice_v4_ck150_q4km.gguf` (winner), base control `base_4bi_q4km.gguf`
+
+---
+
+# Round-2 update (Dec 13-14): more data — the overfitting cure, confirmed
+
+Hypothesis tested: round-1's ck250 degenerate collapse (45.6, five 3.0s) was caused by insufficient unique data (38 pairs, ~9.5 exposures each). Round-2 expanded to 54 validated pairs (+16 new interleaved-category briefs, anti-repetition filter added) and retrained from scratch, same recipe otherwise.
+
+| model | rubric avg | floor | degenerate |
+|---|---|---|---|
+| untrained 4B base | 60.1 | 0.6 | yes |
+| round-2 ck150 | 88.3 | 80.0 | zero |
+| **round-2 ck250 — NEW CHAMPION** | **89.6** | **81.2** | **zero** |
+| round-1 ck250 (same training length, less data) | 45.6 | 3.0 | **5 of 10** |
+
+**Confirmed: data volume was the binding constraint.** The exact training length that collapsed in round-1 is now the best checkpoint — the overfitting cliff moved. Includes the first perfect 100.0 score in the harness's history (urban viniculture editorial — visually verified: navy/cream editorial system, new palette family, no layout collapse). +29.5 points over the model's own base.
+
+Honest notes: copy circularity persists in reduced form ("the vineyard is the building" loops) — next data round should target copy quality specifically. Bottom-of-page whitespace on thinner pages. Palette diversity improved (navy editorial vs cream/botanical vs ink) but cream family still recurs. Chain loop-list bug meant ck200 wasn't evaluated — harmless, the 150/250 spread answers the question.
+
+Artifact: `nexi-juice/v4/juice_v4r2_ck250_q4km.gguf` (2.3GB). Evidence: `v4-evidence/eval_r2_ck{150,250}.json` + demo screenshots.

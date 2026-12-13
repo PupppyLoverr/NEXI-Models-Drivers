@@ -1,0 +1,33 @@
+"""v4 round-2 expansion briefs: reordered for category-interleaved cutoff safety.
+Done briefs pinned first (generator skips them), rest interleaved across categories.
+"""
+BRIEFS_V4 = [
+    "A SaaS landing page for a noise-monitoring tool for open-plan offices — privacy-first, no recordings.",
+    "A landing page for a grant-writing assistant aimed at small nonprofits.",
+    "A SaaS page for a waitlist-management tool for restaurants that hate no-shows.",
+    "A landing page for a carbon-accounting API aimed at logistics companies.",
+    "A SaaS marketing page for a rehearsal-space booking tool for independent musicians.",
+    "A dashboard for a community garden coordinator — plot assignments, water schedule, harvest log.",
+    "An operations dashboard for a small airline — turnaround times, delays, crew status.",
+    "A water-quality monitoring dashboard for a riverkeeper organization.",
+    "A projection-mapping show control dashboard for a planetarium — timeline and cue states.",
+    "A mobile app UI (phone-width web page) for a tide-pooling guide — species checklist and tide clock.",
+    "A product page for a small-batch miso and koji producer — fermentation times, rice varietals.",
+    "A long-form editorial on the physics of cathedrals — stone compression, with diagrams.",
+    "A portfolio for a puppet-theater designer — tactile, theatrical, hand-crafted.",
+    "A site for a lighthouse preservation society — maritime signal flags, archival depth.",
+    "A mobile-first interface for a tool-lending library — browse, reserve, scan-pickup.",
+    "A storefront for a handwoven textiles cooperative in the Andes — natural dye stories.",
+    "A magazine feature page about night trains in Europe — timetables as design elements.",
+    "A portfolio for a restoration architect specializing in adobe structures.",
+    "A homepage for a typewriter repair shop that also hosts poetry nights.",
+    "A mobile screen for a nighttime astronomy app — red-dark-mode star log.",
+    "A category page for a vintage synthesizer dealer — oscilloscope-era technical aesthetic.",
+    "An editorial spread on deep-sea bioluminescence — dark, luminous, scientific.",
+    "A portfolio for a field-recordist — waveform-first, listening-led layout.",
+    "A landing page for an underground mine-tour experience — industrial heritage, safety-first feel.",
+    "A mobile UI for a fermentation tracker — batch timelines and temperature alerts.",
+    "A product detail page for a beeswax candle maker — apiary-to-candle transparency.",
+    "A typographic essay page on the history of the ampersand — specimen-driven.",
+    "A checkout flow for a seed-saving library — membership-based heirloom varieties.",
+]
