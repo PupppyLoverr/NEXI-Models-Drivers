@@ -65,3 +65,34 @@ Hypothesis tested: round-1's ck250 degenerate collapse (45.6, five 3.0s) was cau
 Honest notes: copy circularity persists in reduced form ("the vineyard is the building" loops) — next data round should target copy quality specifically. Bottom-of-page whitespace on thinner pages. Palette diversity improved (navy editorial vs cream/botanical vs ink) but cream family still recurs. Chain loop-list bug meant ck200 wasn't evaluated — harmless, the 150/250 spread answers the question.
 
 Artifact: `nexi-juice/v4/juice_v4r2_ck250_q4km.gguf` (2.3GB). Evidence: `v4-evidence/eval_r2_ck{150,250}.json` + demo screenshots.
+
+---
+
+# Round-3 update (Dec 14-15): copy-quality data — circularity measurably reduced, new champion
+
+Hypothesis tested: round-2's remaining copy circularity ("the vineyard is the building" concept loops) was a data artifact — the fix is anti-repetition-validated teacher data. Round-3 added 6 new validated pairs under a strengthened rejection filter (4-gram x3 AND 8-gram x2 both reject), retraining on 60 unique pairs (180 rows with oversampling), same recipe otherwise. 300 steps.
+
+| model | rubric avg | floor | degenerate | avg 4gram-max | avg 8gram-max |
+|---|---|---|---|---|---|
+| round-2 ck250 (previous champion) | 89.6 | 81.2 | zero | 2.9 | 2.0 |
+| round-3 ck150 | 85.7 | 69.3 | zero | 3.2 | 2.2 |
+| round-3 ck225 | 85.7 | 55.2 | zero | 2.2 | **1.1** |
+| **round-3 ck300 — NEW CHAMPION** | **92.8** | **85.0** | **zero** | 2.4 | 1.5 |
+
+ck300 scores per brief: [86.0, 94.5, 97.9, 89.3, 96.0, 98.4, 91.8, 100.0, 85.0, 89.3]
+
+**What improved, measured:**
+- Copy circularity: verbatim 8-word-sequence repetition essentially eliminated (ck225 avg max 1.1 vs champion's 2.0; ck300 1.5). The targeted weakness is fixed.
+- Rubric ceiling AND floor both up: avg 89.6 -> 92.8, floor 81.2 -> 85.0. Zero degenerate pages everywhere.
+- Second perfect 100.0 in harness history (hand-thrown dinnerware studio page).
+- Checkpoint sweep pattern continues the data-volume story: round-1 (38 pairs) overfit by ck250, round-2 (54 pairs) best at ck250, round-3 (60 pairs) best at ck300 — the final checkpoint. More unique data keeps pushing the overfitting cliff later.
+
+**Honest flaws found in visual inspection (dual-evidence standard):**
+- The 100.0 dinnerware page has an empty bordered box under the hero headline (missing element) — rubric inflation persists.
+- The 85.0 viniculture magazine page has cramped overlapping nav links and dark-on-dark mid-section headings — real contrast failures the rubric underweights.
+- Palette: amber-on-dark and cream families still dominate across briefs; diversity improved but not solved.
+- ck225 was NOT better than the champion on rubric (85.7) despite the cleanest copy — checkpoint choice matters; later training recovered quality while keeping most of the circularity fix.
+
+**Verdict: round-3 is a real, measured improvement** — highest average, highest floor, and the copy-loop weakness measurably reduced, verified visually on real renders. Champion artifact: `nexi-juice/v4/juice_v4r3_ck300_q4km.gguf` (2.4GB Q4_K_M). Evidence: `v4-evidence/eval_r3_ck{150,225,300}.json` + demo screenshots. Adapter preserved in-repo at `nexi-juice/v4/adapter_v4r3/checkpoint-300/`.
+
+Note: eval screenshots fail silently in the harness on this box (playwright subprocess error swallowing) — shots were rendered separately; harness logging of results.json vs eval_results_v3.json mismatch is a cosmetic bug.

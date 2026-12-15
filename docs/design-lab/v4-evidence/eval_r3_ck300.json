@@ -1,0 +1,632 @@
+[
+ {
+  "brief": "A SaaS landing page for a documentation tool aimed at API-first startups.",
+  "category": "saas",
+  "v3": {
+   "score": 86.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [56.0, 34.0, 22.0], ratio 2.55"
+    },
+    "spacing_scale": {
+     "score": 1.0,
+     "note": "100% of 12 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 4 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 16 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 1.0,
+     "note": "nav/links present"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "166 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": true,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 166,
+    "sections": 6
+   }
+  }
+ },
+ {
+  "brief": "An operations dashboard for a small artisan bakery chain \u2014 today's orders, oven schedule, sellout predictions.",
+  "category": "dashboard",
+  "v3": {
+   "score": 94.5,
+   "checks": {
+    "fonts_count": {
+     "score": 1.0,
+     "note": "1 families: ['georgia']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [52.0, 34.0, 20.0], ratio 2.60"
+    },
+    "spacing_scale": {
+     "score": 0.88,
+     "note": "88% of 16 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 0.67,
+     "note": "67% of 3 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 16 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 1.0,
+     "note": "nav/links present"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "187 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": true,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 187,
+    "sections": 6
+   }
+  }
+ },
+ {
+  "brief": "A mobile app UI (rendered as a phone-width web page) for a plant-care reminder app with photo journaling.",
+  "category": "mobile",
+  "v3": {
+   "score": 97.9,
+   "checks": {
+    "fonts_count": {
+     "score": 1.0,
+     "note": "1 families: ['georgia']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [44.0, 24.0, 16.0], ratio 2.75"
+    },
+    "spacing_scale": {
+     "score": 0.82,
+     "note": "82% of 17 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 3 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 13 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 1.0,
+     "note": "nav/links present"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "183 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": true,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 183,
+    "sections": 6
+   }
+  }
+ },
+ {
+  "brief": "A product page for a small-batch single-estate olive oil producer \u2014 harvest date, tasting notes, allocation.",
+  "category": "ecommerce",
+  "v3": {
+   "score": 89.3,
+   "checks": {
+    "fonts_count": {
+     "score": 1.0,
+     "note": "2 families: ['georgia', 'ui-sans']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [56.0, 34.0, 22.0], ratio 2.55"
+    },
+    "spacing_scale": {
+     "score": 0.94,
+     "note": "94% of 18 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 4 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "3 distinct saturated colors, 16 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 1.0,
+     "note": "nav/links present"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "231 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": true,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 231,
+    "sections": 6
+   }
+  }
+ },
+ {
+  "brief": "A long-form editorial page for an investigative piece on fast-fashion supply chains \u2014 data figures, pull quotes.",
+  "category": "editorial",
+  "v3": {
+   "score": 96.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [58.0, 34.0, 22.0], ratio 2.64"
+    },
+    "spacing_scale": {
+     "score": 1.0,
+     "note": "100% of 15 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 3 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 15 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 1.0,
+     "note": "nav/links present"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "243 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": true,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 243,
+    "sections": 6
+   }
+  }
+ },
+ {
+  "brief": "A portfolio for a sound designer working in film \u2014 sparse, confident, credit-forward.",
+  "category": "portfolio",
+  "v3": {
+   "score": 98.4,
+   "checks": {
+    "fonts_count": {
+     "score": 1.0,
+     "note": "1 families: ['georgia']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [56.0, 34.0, 20.0], ratio 2.80"
+    },
+    "spacing_scale": {
+     "score": 0.87,
+     "note": "87% of 15 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 2 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 12 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 1.0,
+     "note": "nav/links present"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "232 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": true,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 232,
+    "sections": 5
+   }
+  }
+ },
+ {
+  "brief": "A landing page for a status-page SaaS aimed at dev-tool companies \u2014 honest, engineering-led tone.",
+  "category": "saas",
+  "v3": {
+   "score": 91.8,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [54.0, 32.0], ratio 1.69"
+    },
+    "spacing_scale": {
+     "score": 0.65,
+     "note": "65% of 17 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 6 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 16 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 1.0,
+     "note": "nav/links present"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "156 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": true,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 156,
+    "sections": 7
+   }
+  }
+ },
+ {
+  "brief": "A storefront for a hand-thrown stoneware studio \u2014 dinnerware sets, seconds sale, studio visits.",
+  "category": "ecommerce",
+  "v3": {
+   "score": 100.0,
+   "checks": {
+    "fonts_count": {
+     "score": 1.0,
+     "note": "1 families: ['georgia']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [56.0, 34.0, 22.0], ratio 2.55"
+    },
+    "spacing_scale": {
+     "score": 1.0,
+     "note": "100% of 18 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 2 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 15 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 1.0,
+     "note": "CTA copy found"
+    },
+    "nav_present": {
+     "score": 1.0,
+     "note": "nav/links present"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "237 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": true,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 237,
+    "sections": 6
+   }
+  }
+ },
+ {
+  "brief": "A digital magazine feature on the revival of urban viniculture \u2014 photo-led, editorial typography.",
+  "category": "editorial",
+  "v3": {
+   "score": 85.0,
+   "checks": {
+    "fonts_count": {
+     "score": 0.5,
+     "note": "3 families: ['arial', 'georgia', 'helvetica']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [56.0, 34.0, 22.0], ratio 2.55"
+    },
+    "spacing_scale": {
+     "score": 0.92,
+     "note": "92% of 12 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 2 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "1 distinct saturated colors, 12 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "1 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 1.0,
+     "note": "nav/links present"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "208 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": true,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 208,
+    "sections": 6
+   }
+  }
+ },
+ {
+  "brief": "A monitoring dashboard for a community solar co-op \u2014 generation, member credits, grid export.",
+  "category": "dashboard",
+  "v3": {
+   "score": 89.3,
+   "checks": {
+    "fonts_count": {
+     "score": 1.0,
+     "note": "1 families: ['georgia']"
+    },
+    "type_hierarchy": {
+     "score": 1.0,
+     "note": "sizes [48.0, 24.0, 17.0], ratio 2.82"
+    },
+    "spacing_scale": {
+     "score": 0.94,
+     "note": "94% of 17 spacing values on 4px grid"
+    },
+    "contrast_aa": {
+     "score": 1.0,
+     "note": "100% of 2 pairs pass AA"
+    },
+    "palette_cohesion": {
+     "score": 1.0,
+     "note": "2 distinct saturated colors, 17 total refs"
+    },
+    "radius_consistency": {
+     "score": 1.0,
+     "note": "2 distinct radii"
+    },
+    "no_lorem": {
+     "score": 1.0,
+     "note": "clean"
+    },
+    "cta_present": {
+     "score": 0.0,
+     "note": "no CTA copy"
+    },
+    "nav_present": {
+     "score": 1.0,
+     "note": "nav/links present"
+    },
+    "copy_length": {
+     "score": 1.0,
+     "note": "147 words of copy"
+    },
+    "no_slop_cliches": {
+     "score": 1.0,
+     "note": "no slop tells"
+    }
+   },
+   "functional": {
+    "has_media_query": true,
+    "has_viewport_meta": true,
+    "has_flex_or_grid": true,
+    "html_closed": true,
+    "style_blocks": 1,
+    "external_assets": false,
+    "word_count": 147,
+    "sections": 6
+   }
+  }
+ }
+]
