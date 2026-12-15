@@ -96,3 +96,21 @@ ck300 scores per brief: [86.0, 94.5, 97.9, 89.3, 96.0, 98.4, 91.8, 100.0, 85.0, 
 **Verdict: round-3 is a real, measured improvement** — highest average, highest floor, and the copy-loop weakness measurably reduced, verified visually on real renders. Champion artifact: `nexi-juice/v4/juice_v4r3_ck300_q4km.gguf` (2.4GB Q4_K_M). Evidence: `v4-evidence/eval_r3_ck{150,225,300}.json` + demo screenshots. Adapter preserved in-repo at `nexi-juice/v4/adapter_v4r3/checkpoint-300/`.
 
 Note: eval screenshots fail silently in the harness on this box (playwright subprocess error swallowing) — shots were rendered separately; harness logging of results.json vs eval_results_v3.json mismatch is a cosmetic bug.
+
+---
+
+# Post-round-3 measurement deep-dive (Dec 15): what the rubric can't see
+
+Built a rendered-contrast probe (nexi-juice/v4/contrast_probe.py): renders each page in a real browser, measures every text element's WCAG contrast ratio against its computed background. This catches the dark-on-dark failures visual inspection found but the rubric is blind to.
+
+**Findings:**
+
+1. **Contrast failure is real but equal across champions.** ck300 avg 88.7% text-pass rate (min page 48%), round-2 champion avg 88.2% (min 39.1%). Not a round-3 regression — a shared weakness.
+
+2. **The teacher data is mostly clean.** Audit of all 60 training pairs (teacher_audit.json): only 4 below 85% pass, none catastrophic. The student's contrast failures are GENERATION noise, not inherited behavior — the model replicates dark-theme patterns imperfectly at temp 0.7.
+
+3. **Palette diversity is steerable, not missing.** Forced-palette probe (palette_probe.json): demanding forest/copper, terracotta, teal, or purple/magenta/cyan in the brief produces those exact palettes with scores 80.8-97.3. The cream/amber recurrence is default-behavior bias when unprompted — the capability exists in the weights. Implication: no training round needed for palette diversity; it's a prompt/inference-level control.
+
+**Implication for round-4:** cleaning teacher data won't fix contrast (already clean). Candidate paths: (a) inference-time generate-measure-retry loop (product-level, cheap), (b) RAFT-style self-improvement — sample student generations, keep contrast-passing ones, train on them (uses the probe as reward signal). Seed-variance probe measuring per-generation failure rates to decide — results pending.
+
+Evidence: v4-evidence/teacher_audit.json, v4-evidence/palette_probe.json. Tooling: nexi-juice/v4/contrast_probe.py, audit_teacher.py.

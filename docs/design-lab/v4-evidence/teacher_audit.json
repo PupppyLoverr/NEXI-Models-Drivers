@@ -1,0 +1,557 @@
+[
+ {
+  "n_text": 39,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 4.58,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 0,
+  "brief": "A SaaS landing page for a time-tracking tool built"
+ },
+ {
+  "n_text": 38,
+  "n_fail": 4,
+  "pct_pass": 89.5,
+  "worst_ratio": 2.87,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 1,
+  "brief": "A landing page for an invoicing SaaS aimed at wedd"
+ },
+ {
+  "n_text": 37,
+  "n_fail": 3,
+  "pct_pass": 91.9,
+  "worst_ratio": 3,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 2,
+  "brief": "A SaaS page for a churn-analysis tool for subscrip"
+ },
+ {
+  "n_text": 35,
+  "n_fail": 8,
+  "pct_pass": 77.1,
+  "worst_ratio": 2.65,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 3,
+  "brief": "A landing page for a hiring SaaS that replaces res"
+ },
+ {
+  "n_text": 23,
+  "n_fail": 3,
+  "pct_pass": 87.0,
+  "worst_ratio": 2.16,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 4,
+  "brief": "A SaaS marketing page for a lightweight CRM built "
+ },
+ {
+  "n_text": 26,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 3.98,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 5,
+  "brief": "A landing page for a feedback-widget SaaS that emb"
+ },
+ {
+  "n_text": 38,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 5.24,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 6,
+  "brief": "A SaaS page for automated accessibility auditing a"
+ },
+ {
+  "n_text": 36,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 5.89,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 7,
+  "brief": "A landing page for a usage-based-billing API aimed"
+ },
+ {
+  "n_text": 38,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 6.88,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 8,
+  "brief": "The main dashboard for a home-energy monitoring ap"
+ },
+ {
+  "n_text": 49,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 4.86,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 9,
+  "brief": "An analytics dashboard for a podcast hosting platf"
+ },
+ {
+  "n_text": 30,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 5.27,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 10,
+  "brief": "A fleet dashboard for a bike-share operator showin"
+ },
+ {
+  "n_text": 44,
+  "n_fail": 4,
+  "pct_pass": 90.9,
+  "worst_ratio": 2.97,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 11,
+  "brief": "A finance dashboard for a freelancer showing outst"
+ },
+ {
+  "n_text": 37,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 5.25,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 12,
+  "brief": "A server-monitoring dashboard for a small dev team"
+ },
+ {
+  "n_text": 26,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 6.06,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 13,
+  "brief": "A mobile app UI (rendered as a phone-width web pag"
+ },
+ {
+  "n_text": 37,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 3.98,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 14,
+  "brief": "A mobile-first page for a farmers-market pre-order"
+ },
+ {
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 15,
+  "error": "no-html"
+ },
+ {
+  "n_text": 39,
+  "n_fail": 3,
+  "pct_pass": 92.3,
+  "worst_ratio": 1.86,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 16,
+  "brief": "A mobile UI for a surf-report app \u2014 dawn condition"
+ },
+ {
+  "n_text": 22,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 9.37,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 17,
+  "brief": "A mobile-first booking flow for a barber shop \u2014 pi"
+ },
+ {
+  "n_text": 39,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 3.98,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 18,
+  "brief": "A product page for a small-batch coffee roaster's "
+ },
+ {
+  "n_text": 39,
+  "n_fail": 1,
+  "pct_pass": 97.4,
+  "worst_ratio": 3.49,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 19,
+  "brief": "An e-commerce homepage for a restoration-hardware-"
+ },
+ {
+  "n_text": 38,
+  "n_fail": 4,
+  "pct_pass": 89.5,
+  "worst_ratio": 2.37,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 20,
+  "brief": "A product detail page for a handmade fountain-pen "
+ },
+ {
+  "n_text": 38,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 5.63,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 21,
+  "brief": "A category page for a natural-dye yarn shop \u2014 colo"
+ },
+ {
+  "n_text": 36,
+  "n_fail": 2,
+  "pct_pass": 94.4,
+  "worst_ratio": 3.24,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 22,
+  "brief": "A checkout page for a custom bicycle frame builder"
+ },
+ {
+  "n_text": 35,
+  "n_fail": 1,
+  "pct_pass": 97.1,
+  "worst_ratio": 2.7,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 23,
+  "brief": "A storefront for a letterpress studio selling wedd"
+ },
+ {
+  "n_text": 39,
+  "n_fail": 8,
+  "pct_pass": 79.5,
+  "worst_ratio": 1.75,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 24,
+  "brief": "A long-form editorial article page for a magazine "
+ },
+ {
+  "n_text": 39,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 3.98,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 25,
+  "brief": "A digital magazine homepage covering independent a"
+ },
+ {
+  "n_text": 36,
+  "n_fail": 12,
+  "pct_pass": 66.7,
+  "worst_ratio": 3.28,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 26,
+  "brief": "An editorial recipe page for a fermentation-focuse"
+ },
+ {
+  "n_text": 30,
+  "n_fail": 4,
+  "pct_pass": 86.7,
+  "worst_ratio": 2.83,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 27,
+  "brief": "A photo-essay page documenting a disappearing rive"
+ },
+ {
+  "n_text": 27,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 4.35,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 28,
+  "brief": "A newsletter archive page for a design-criticism n"
+ },
+ {
+  "n_text": 41,
+  "n_fail": 5,
+  "pct_pass": 87.8,
+  "worst_ratio": 3.6,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 29,
+  "brief": "A portfolio for a ceramic artist \u2014 process-forward"
+ },
+ {
+  "n_text": 34,
+  "n_fail": 5,
+  "pct_pass": 85.3,
+  "worst_ratio": 1.08,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 30,
+  "brief": "A portfolio for a front-end creative developer who"
+ },
+ {
+  "n_text": 36,
+  "n_fail": 2,
+  "pct_pass": 94.4,
+  "worst_ratio": 2.88,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 31,
+  "brief": "A portfolio for a landscape photographer shooting "
+ },
+ {
+  "n_text": 34,
+  "n_fail": 1,
+  "pct_pass": 97.1,
+  "worst_ratio": 2.83,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 32,
+  "brief": "A portfolio for an industrial designer focused on "
+ },
+ {
+  "n_text": 32,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 5.34,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 33,
+  "brief": "A portfolio for a type designer \u2014 specimen-first l"
+ },
+ {
+  "n_text": 38,
+  "n_fail": 4,
+  "pct_pass": 89.5,
+  "worst_ratio": 2.17,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 34,
+  "brief": "A homepage for a regional mushroom foraging club \u2014"
+ },
+ {
+  "n_text": 38,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 6.41,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 35,
+  "brief": "A site for a pinball-machine restoration arcade ba"
+ },
+ {
+  "n_text": 39,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 4.45,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 36,
+  "brief": "A memorial page for a beloved community library br"
+ },
+ {
+  "n_text": 34,
+  "n_fail": 2,
+  "pct_pass": 94.1,
+  "worst_ratio": 2.14,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 37,
+  "brief": "A landing page for a citizen-science project count"
+ },
+ {
+  "n_text": 36,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 7.01,
+  "file": "teacher_pairs_v3.jsonl",
+  "idx": 38,
+  "brief": "A homepage for a midnight-to-dawn community radio "
+ },
+ {
+  "n_text": 30,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 6.54,
+  "file": "teacher_pairs_v4.jsonl",
+  "idx": 0,
+  "brief": "A SaaS landing page for a noise-monitoring tool fo"
+ },
+ {
+  "n_text": 38,
+  "n_fail": 4,
+  "pct_pass": 89.5,
+  "worst_ratio": 2.31,
+  "file": "teacher_pairs_v4.jsonl",
+  "idx": 1,
+  "brief": "A landing page for a grant-writing assistant aimed"
+ },
+ {
+  "n_text": 38,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 8.21,
+  "file": "teacher_pairs_v4.jsonl",
+  "idx": 2,
+  "brief": "A SaaS page for a waitlist-management tool for res"
+ },
+ {
+  "n_text": 27,
+  "n_fail": 2,
+  "pct_pass": 92.6,
+  "worst_ratio": 2.28,
+  "file": "teacher_pairs_v4.jsonl",
+  "idx": 3,
+  "brief": "A landing page for a carbon-accounting API aimed a"
+ },
+ {
+  "n_text": 39,
+  "n_fail": 4,
+  "pct_pass": 89.7,
+  "worst_ratio": 2.51,
+  "file": "teacher_pairs_v4.jsonl",
+  "idx": 4,
+  "brief": "A SaaS marketing page for a rehearsal-space bookin"
+ },
+ {
+  "n_text": 37,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 3.66,
+  "file": "teacher_pairs_v4.jsonl",
+  "idx": 5,
+  "brief": "A dashboard for a community garden coordinator \u2014 p"
+ },
+ {
+  "n_text": 37,
+  "n_fail": 3,
+  "pct_pass": 91.9,
+  "worst_ratio": 4.49,
+  "file": "teacher_pairs_v4.jsonl",
+  "idx": 6,
+  "brief": "An operations dashboard for a small airline \u2014 turn"
+ },
+ {
+  "n_text": 40,
+  "n_fail": 7,
+  "pct_pass": 82.5,
+  "worst_ratio": 2.7,
+  "file": "teacher_pairs_v4.jsonl",
+  "idx": 7,
+  "brief": "A water-quality monitoring dashboard for a riverke"
+ },
+ {
+  "n_text": 39,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 5.66,
+  "file": "teacher_pairs_v4.jsonl",
+  "idx": 8,
+  "brief": "A projection-mapping show control dashboard for a "
+ },
+ {
+  "n_text": 39,
+  "n_fail": 4,
+  "pct_pass": 89.7,
+  "worst_ratio": 2.96,
+  "file": "teacher_pairs_v4.jsonl",
+  "idx": 9,
+  "brief": "A mobile app UI (phone-width web page) for a tide-"
+ },
+ {
+  "n_text": 37,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 5.12,
+  "file": "teacher_pairs_v4.jsonl",
+  "idx": 10,
+  "brief": "A product page for a small-batch miso and koji pro"
+ },
+ {
+  "n_text": 39,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 3.98,
+  "file": "teacher_pairs_v4.jsonl",
+  "idx": 11,
+  "brief": "A long-form editorial on the physics of cathedrals"
+ },
+ {
+  "n_text": 39,
+  "n_fail": 1,
+  "pct_pass": 97.4,
+  "worst_ratio": 3.98,
+  "file": "teacher_pairs_v4.jsonl",
+  "idx": 12,
+  "brief": "A portfolio for a puppet-theater designer \u2014 tactil"
+ },
+ {
+  "file": "teacher_pairs_v4.jsonl",
+  "idx": 13,
+  "error": "no-html"
+ },
+ {
+  "n_text": 29,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 6.65,
+  "file": "teacher_pairs_v4.jsonl",
+  "idx": 14,
+  "brief": "A mobile-first interface for a tool-lending librar"
+ },
+ {
+  "n_text": 39,
+  "n_fail": 5,
+  "pct_pass": 87.2,
+  "worst_ratio": 2.63,
+  "file": "teacher_pairs_v4.jsonl",
+  "idx": 15,
+  "brief": "A storefront for a handwoven textiles cooperative "
+ },
+ {
+  "n_text": 37,
+  "n_fail": 5,
+  "pct_pass": 86.5,
+  "worst_ratio": 1.97,
+  "file": "teacher_pairs_v4.jsonl",
+  "idx": 16,
+  "brief": "A magazine feature page about night trains in Euro"
+ },
+ {
+  "n_text": 38,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 6.09,
+  "file": "teacher_pairs_v4r3.jsonl",
+  "idx": 0,
+  "brief": "A site for a lighthouse preservation society \u2014 mar"
+ },
+ {
+  "n_text": 41,
+  "n_fail": 2,
+  "pct_pass": 95.1,
+  "worst_ratio": 3.12,
+  "file": "teacher_pairs_v4r3.jsonl",
+  "idx": 1,
+  "brief": "A SaaS landing page for a print-shop quoting tool "
+ },
+ {
+  "n_text": 39,
+  "n_fail": 1,
+  "pct_pass": 97.4,
+  "worst_ratio": 2.65,
+  "file": "teacher_pairs_v4r3.jsonl",
+  "idx": 2,
+  "brief": "A landing page for a museum collections-management"
+ },
+ {
+  "file": "teacher_pairs_v4r3.jsonl",
+  "idx": 3,
+  "error": "no-html"
+ },
+ {
+  "n_text": 38,
+  "n_fail": 0,
+  "pct_pass": 100.0,
+  "worst_ratio": 4.82,
+  "file": "teacher_pairs_v4r3.jsonl",
+  "idx": 4,
+  "brief": "A SaaS page for a contractor estimating tool \u2014 bid"
+ },
+ {
+  "n_text": 36,
+  "n_fail": 4,
+  "pct_pass": 88.9,
+  "worst_ratio": 2.54,
+  "file": "teacher_pairs_v4r3.jsonl",
+  "idx": 5,
+  "brief": "A landing page for a choir-management app \u2014 attend"
+ },
+ {
+  "n_text": 25,
+  "n_fail": 3,
+  "pct_pass": 88.0,
+  "worst_ratio": 2.12,
+  "file": "teacher_pairs_v4r3.jsonl",
+  "idx": 6,
+  "brief": "A homepage for a typewriter repair shop that also "
+ }
+]
