@@ -1,0 +1,57 @@
+{
+ "pages": [
+  {
+   "page": "page_v3_0.html",
+   "pct_pass": 90.6,
+   "worst_ratio": 1.1
+  },
+  {
+   "page": "page_v3_1.html",
+   "pct_pass": 100.0,
+   "worst_ratio": 4.5
+  },
+  {
+   "page": "page_v3_2.html",
+   "pct_pass": 100.0,
+   "worst_ratio": 5.19
+  },
+  {
+   "page": "page_v3_3.html",
+   "pct_pass": 93.5,
+   "worst_ratio": 1
+  },
+  {
+   "page": "page_v3_4.html",
+   "pct_pass": 100.0,
+   "worst_ratio": 12.58
+  },
+  {
+   "page": "page_v3_5.html",
+   "pct_pass": 87.5,
+   "worst_ratio": 1
+  },
+  {
+   "page": "page_v3_6.html",
+   "pct_pass": 78.4,
+   "worst_ratio": 1
+  },
+  {
+   "page": "page_v3_7.html",
+   "pct_pass": 94.4,
+   "worst_ratio": 3.64
+  },
+  {
+   "page": "page_v3_8.html",
+   "pct_pass": 94.3,
+   "worst_ratio": 1
+  },
+  {
+   "page": "page_v3_9.html",
+   "pct_pass": 85.7,
+   "worst_ratio": 3.17
+  }
+ ],
+ "avg_pass": 92.4,
+ "min_pass": 78.4,
+ "n_below_85": 1
+}

@@ -114,3 +114,26 @@ Built a rendered-contrast probe (nexi-juice/v4/contrast_probe.py): renders each 
 **Implication for round-4:** cleaning teacher data won't fix contrast (already clean). Candidate paths: (a) inference-time generate-measure-retry loop (product-level, cheap), (b) RAFT-style self-improvement — sample student generations, keep contrast-passing ones, train on them (uses the probe as reward signal). Seed-variance probe measuring per-generation failure rates to decide — results pending.
 
 Evidence: v4-evidence/teacher_audit.json, v4-evidence/palette_probe.json. Tooling: nexi-juice/v4/contrast_probe.py, audit_teacher.py.
+
+---
+
+# Round-4 (Dec 15): RAFT self-improvement — contrast fixed, variance transformed, champion unchanged
+
+Design: close the measured dark-theme training gap (12 dark vs 47 light examples) via rejection-sampling fine-tuning (RAFT) — the round-3 champion student generated dark-theme pages at 4x teacher speed, the rendered-contrast probe kept only verified-passing ones (>=90% WCAG text pass, zero empty boxes, copy circularity gates). Yield 8 of 15 briefs; rejections were the exact failure modes being targeted (dark editorials at 43-56% contrast). Mix: 68 unique pairs, 204 rows, 300 steps, same recipe.
+
+| checkpoint | rubric avg | floor | contrast avg | contrast min | circularity 8gram |
+|---|---|---|---|---|---|
+| r3-ck300 — STILL CHAMPION | **92.8** | **85.0** | 88.7% | 48% | 1.5 |
+| r4-ck150 | 86.6 | 73.7 | 92.7% | 68.2% | 2.6 |
+| r4-ck225 | 85.8 | 72.6 | — | — | — |
+| r4-ck300 | 85.5 | 82.9 | **92.4%** | **78.4%** | 1.6 |
+
+**What round-4 achieved, measured:** the targeted fix works — contrast catastrophe eliminated. The viniculture brief that rendered 48%-unreadable under round-3 now produces a coherent, fully readable dark editorial. Three perfect-contrast pages. Worst page 78.4% vs champion's 48%. Palette diversity improved as a side effect (forest greens, new families). Circularity parity.
+
+**What it cost:** rubric ceiling — zero 95+ scores in r4-ck300 vs four in the champion. Per the benchmark gate ("improve without degrading"), **round-4 does not replace the champion**. Artifacts preserved for analysis.
+
+**The deep finding — variance transformation:** r3-ck300 is high-variance (scores span 85-100, peaks plus collapse); r4-ck300 is low-variance (ALL ten briefs 82.9-88.4, everything readable). The dilution hypothesis (student RAFT pages simpler than teacher pages) was tested and REJECTED: RAFT pages match teacher richness (185 vs 196 words, 5.8 vs 5.5 sections, 1937 vs 2192 css chars). The consistency shift is behavioral, not a richness artifact. Whether this trade is desirable depends on use case — for a product, worst-case quality is arguably what matters; for benchmark ceiling, round-3 keeps the crown.
+
+**Measurement caveat now being tested:** single-sample-per-brief deterministic evals mean draw luck is unquantified. Multi-seed variance calibration of the eval itself is the next measurement experiment — it determines how much of the 92.8-vs-85.5 gap is real.
+
+Evidence: `v4-evidence/eval_r4ck{150,225,300}` contrast JSONs in eval dirs. RAFT methodology: nexi-juice/v4/gen_raft_v4r4.py.
