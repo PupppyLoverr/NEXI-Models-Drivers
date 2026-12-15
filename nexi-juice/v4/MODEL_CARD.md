@@ -1,0 +1,41 @@
+# NEXI Juice v4 — Design Director (4B dense)
+
+End-to-end web-design generation: a single HTML+CSS page with real copy, layout system, and design identity, from a plain-language brief. Fine-tune of Qwen3-4B-Instruct-2507 (dense — CPU-trainable, unlike the hybrid Qwen3.5 line).
+
+## Current champion: round-3 checkpoint-300
+
+| metric | value |
+|---|---|
+| rubric avg (10 held-out briefs, temp 0.7) | **92.8** |
+| rubric floor | **85.0** |
+| degenerate pages | zero |
+| copy circularity (avg max 8-gram repetition) | 1.5 (vs 2.0 round-2 champion) |
+| rendered WCAG contrast text-pass avg | 88.7% |
+| inference (llama.cpp Q4_K_M, 8-core CPU) | ~12 tok/s decode |
+| file size / RAM | 2.4 GB / ~3.5 GB |
+
+## Use
+
+Required operating point: **temperature 0.7**. Prompt format:
+
+```
+Produce a design direction spec as JSON, then build the complete page implementing it.
+
+BRIEF: <your brief>
+```
+
+For quality-critical use, prefer the quality-gated wrapper `juice_generate.py` (generate → render-measure → retry): it eliminates the rare contrast tail-failure pages.
+
+Palette control: palettes are steerable in the brief ("demanded palette: deep forest green + ivory + copper") — the model follows them at high fidelity (verified 80-97 rubric on forced palettes).
+
+## Honest limitations (measured, all in docs/design-lab/V4_REPORT.md)
+
+- Dark-theme pages can fail contrast in section body copy (hero contrast is learned; section-level is inconsistent) — root-caused to a 47-light/12-dark training-data imbalance; round-4 RAFT fix in progress
+- Occasional empty structural elements (bordered boxes with no content)
+- Amber/cream default palette bias when unspecified — steerable but present
+- Rubric scoring inflates vs. visual truth in both directions; rendered contrast + visual inspection is the evidence standard
+- No claim of parity with proprietary design tools (Gestalt/Juice-1) — unverifiable, not claimed
+
+## Reproduce
+
+Adapter weights in-repo (`adapter_v4r3/checkpoint-300/`). Merge against public Qwen3-4B-Instruct-2507 with `common/train/merge_lora.py`, convert with llama.cpp `convert_hf_to_gguf.py` + `llama-quantize Q4_K_M`. Full pipeline in docs/design-lab/V4_REPORT.md.
