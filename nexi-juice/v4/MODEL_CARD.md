@@ -2,15 +2,15 @@
 
 End-to-end web-design generation: a single HTML+CSS page with real copy, layout system, and design identity, from a plain-language brief. Fine-tune of Qwen3-4B-Instruct-2507 (dense — CPU-trainable, unlike the hybrid Qwen3.5 line).
 
-## Current champion: round-3 checkpoint-300
+## Current champion: round-4 checkpoint-300 (RAFT contrast-hardened)
 
 | metric | value |
 |---|---|
-| rubric avg (10 held-out briefs, temp 0.7) | **92.8** |
-| rubric floor | **85.0** |
+| rubric mean (multi-seed: 20 samples, 10 briefs x 2 seeds, temp 0.7) | **89.1** |
+| rubric floor | 82.9 |
 | degenerate pages | zero |
-| copy circularity (avg max 8-gram repetition) | 1.5 (vs 2.0 round-2 champion) |
-| rendered WCAG contrast text-pass avg | 88.7% |
+| copy circularity (avg max 8-gram repetition) | 1.6 |
+| rendered WCAG contrast text-pass avg | **92.4%** (worst page 78.4% — no unreadable pages) |
 | inference (llama.cpp Q4_K_M, 8-core CPU) | ~12 tok/s decode |
 | file size / RAM | 2.4 GB / ~3.5 GB |
 
@@ -38,4 +38,4 @@ Palette control: palettes are steerable in the brief ("demanded palette: deep fo
 
 ## Reproduce
 
-Adapter weights in-repo (`adapter_v4r3/checkpoint-300/`). Merge against public Qwen3-4B-Instruct-2507 with `common/train/merge_lora.py`, convert with llama.cpp `convert_hf_to_gguf.py` + `llama-quantize Q4_K_M`. Full pipeline in docs/design-lab/V4_REPORT.md.
+Adapter weights in-repo (`adapter_v4r4/checkpoint-300/`). Merge against public Qwen3-4B-Instruct-2507 with `common/train/merge_lora.py`, convert with llama.cpp `convert_hf_to_gguf.py` + `llama-quantize Q4_K_M`. Full pipeline in docs/design-lab/V4_REPORT.md.

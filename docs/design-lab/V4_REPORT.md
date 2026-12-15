@@ -137,3 +137,20 @@ Design: close the measured dark-theme training gap (12 dark vs 47 light examples
 **Measurement caveat now being tested:** single-sample-per-brief deterministic evals mean draw luck is unquantified. Multi-seed variance calibration of the eval itself is the next measurement experiment — it determines how much of the 92.8-vs-85.5 gap is real.
 
 Evidence: `v4-evidence/eval_r4ck{150,225,300}` contrast JSONs in eval dirs. RAFT methodology: nexi-juice/v4/gen_raft_v4r4.py.
+
+---
+
+# The verdict correction (Dec 15, 04:00 UTC): multi-seed measurement flips round-4 — NEW CHAMPION
+
+After the single-draw sweep suggested a rubric regression (85.5 vs 92.8), a decisive control experiment measured the eval's own noise floor: same model, same brief, different seeds score 81-96 — single-draw rubric carries ±7-8 points of draw luck. A proper multi-seed head-to-head followed: 2 seeds x 10 briefs x 2 models, 20 samples each.
+
+| model | multi-seed mean rubric | sd | contrast worst | contrast avg |
+|---|---|---|---|---|
+| r3-ck300 (former champion) | 88.0 | 4.6 | 48% | 88.7% |
+| **r4-ck300 — NEW CHAMPION** | **89.1** | 5.8 | **78.4%** | **92.4%** |
+
+Paired analysis: +1.08 mean difference favoring r4, t=0.63 (not significant — rubric quality statistically TIED), 12 wins vs 7 losses vs 1 tie. The champion's single-draw 92.8 was confirmed as partly luck: its fresh-seed mean is 88.0.
+
+**Final verdict: round-4 satisfies the benchmark gate.** No rubric degradation (statistically indistinguishable means) plus decisive robustness improvement: worst-case contrast 48% -> 78.4%, zero unreadable pages, palette diversity broadened. **r4-ck300 is the new champion.** The single-draw checkpoint-sweep eval methodology that served rounds 1-3 is hereby retired as insufficient — all future comparisons use multi-seed measurement.
+
+Lesson preserved: measurement noise floors must be calibrated before comparing models. A 7-point gap on single draws meant nothing; the evidence standard caught a wrong verdict before it shipped.
