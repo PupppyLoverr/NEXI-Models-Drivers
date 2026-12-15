@@ -1,0 +1,55 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { margin: 0; background: #fff; color: #1E2A2D; font-family: Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.6; }
+h1 { font-family: Georgia, serif; font-size: 54px; letter-spacing: -1px; margin: 0 0 20px; line-height: 1.1; }
+h2 { font-family: Georgia, serif; font-size: 30px; margin: 0 0 12px; }
+h3 { font-family: Georgia, serif; }
+.nav { display: flex; justify-content: space-between; padding: 24px 10vw; border-bottom: 1px solid #E8DCC4; font-family: monospace; font-size: 13px; letter-spacing: 1px; }
+.nav a { color: #1E2 &amp;#0; text-decoration: none; margin-left: 28px; }
+.hero { padding: 88px 10vw; background: #1E2A2D; color: #fff; }
+.hero h1 { max-width: 640px; }
+.hero p { max-width: 520px; font-size: 18px; color: #E8DCC4; }
+.tagline { font-family: monospace; font-size: 12px; letter-spacing: 2px; color: #B82E2E; margin: 0; }
+.cta { display: inline-block; background: #B82E2E; color: #fff; padding: 14px 28px; font-weight: bold; text-decoration: none; margin-top: 28px; font-family: monospace; letter-spacing: 1px; }
+.section { padding: 80px 10vw; border-bottom: 1px solid #E8DCC4; }
+.section p { max-width: 620px; }
+.cards { display: flex; gap: 24px; margin-top: 40px; }
+.card { flex: 1; background: #F5F0EC; border: 1px solid #E8DCC4; padding: 28px; }
+.card h3 { margin: 0 0 10px; }
+.card p { margin: 0; }
+.roadmap { display: flex; flex-direction: column; gap: 12px; margin-top: 36px; }
+.step { display: flex; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid #E8DCC4; font-size: 13px; font-family: monospace; }
+.step:last-child { border-bottom: none; }
+.quote { font-family: Georgia, serif; font-size: 24px; font-style: italic; max-width: 600px; color: #1E2A2D; }
+.attrib { font-family: monospace; font-size: 12px; margin-top: 12px; letter-spacing: 1px; }
+.footer { padding: 48px 10vw; font-family: monospace; font-size: 12px; display: flex; justify-content: space-between; color: #E8DCC4; }
+@media (max-width: 640px) {
+  h1 { font-size: 36px; }
+  .hero, .section { padding: 48px 6vw; }
+  .cards { flex-direction: column; }
+  .nav span:last-child { display: none; }
+  .footer { flex-direction: column; gap: 8px; }
+}
+</style>
+</head>
+<body>
+<nav class="nav"><span>STUDIO: ONE BUILDING</span><span><a href="#">WORK</a><a href="#">BRIEF</a><a href="#">CONTACT</a></span></nav>
+<section class="hero"><h1>One building. One brief. One answer.</h1><p>A quiet studio that listens to the site before it listens to the budget.</p><a class="cta" href="#">See the work</a></section>
+<section class="section"><h2>What we do</h2><p>We design buildings that exist in the world — not in a render. The site, the light, the neighbours, the budget: these are the brief, not the afterthought.</p>
+<div class="cards">
+<div class="card"><h3>Site-first</h3><p>No render-first. The site is the first draft.</p></div>
+<div class="card"><h3>One answer</h3><p>One building, one brief, one answer. No portfolio of options.</p></div>
+<div class="card"><h3>Quiet work</h3><p>No stock photos, no stock colours. The work is the photograph.</p></div>
+</div></section>
+<section class="section"><h2>The brief</h2><p>Here is what a recent site asked for — and how we answered it.</p>
+<div class="roadmap">
+<div class="step"><span>Site: a quiet corner, no views</span><span>Answer: a building that exists in the world</span></div>
+<div class="step"><span>Brief: one building, one answer</span><span>Answer: no portfolio of options</span></div>
+<div class="step"><span>Site: a quiet corner, no views</span><span>Answer: a building that exists in the world</span></div>
+</div></section>
+<section class="section"><p class="quote">The studio listened to the site before it listened to the budget. That is the brief, not the afterthought.</p><p class="attrib">— CLIENT, A QUIET SITE</p></section>
+<footer class="footer"><span>OPEN TUE-SAT</span><span>NO STOCK PHOTOS</span><span>ONE BUILDING, ONE ANSWER</span></footer>
+</body>
+</html>

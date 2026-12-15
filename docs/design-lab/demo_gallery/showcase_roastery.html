@@ -1,0 +1,45 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { margin: 0; background: #F5F1E 100%; color: #2D1B14; font-family: Helvetica, Arial, sans-serif; font-size: 17px; }
+h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 56px; letter-spacing: -1px; margin: 0 0 24px; line-height: 1.1; }
+h2 { font-family: Georgia, serif; font-size: 34px; margin: 0 0 16px; }
+h3 { font-family: Georgia, serif; }
+.nav { display: flex; justify-content: space-between; padding: 24px 10vw; border-bottom: 2px solid #2D1B14; }
+.nav a { color: #2D1B14; text-decoration: none; margin-left: 32px; }
+.hero { padding: 96px 10vw; background: #2D1B14; color: #F5F1E6; }
+.hero h1 { color: #C45A2B; max-width: 640px; }
+.hero p { max-width: 560px; font-size: 19px; line-height: 1.6; }
+.cta { display: inline-block; background: #C45A2B; color: #F5F1E6; padding: 14px 28px; margin-top: 28px; text-decoration: none; font-weight: bold; }
+.folio { padding: 48px 10vw; border-bottom: 2px solid #2D1B14; }
+.folio .row { display: flex; gap: 24px; margin-bottom: 24px; }
+.folio .col { flex: 1; }
+.folio .col h3 { color: #C45A2B; }
+.folio .col p { max-width: 500px; }
+.serial { font-family: monospace; font-size: 22px; border: 1px solid #C45A2B; display: inline-block; padding: 4px 12px; margin-bottom: 16px; letter-spacing: 2px; }
+.cards { padding: 64px 10vw; }
+.cards .card { background: #fff; border: 1px solid #F5F1E6; padding: 32px; margin-bottom: 24px; }
+.cards .card h3 { color: #C45A2B; }
+.cards .card p { max-width: 560px; }
+.quote { padding: 64px 10vw; background: #C45A2B; color: #fff; font-family: Georgia, serif; }
+.quote p { font-size: 26px; max-width: 640px; }
+.footer { padding: 48px 10vw; border-top: 2px solid #2D1B14; display: flex; justify-content: space-between; font-size: 14px; }
+@media (max-width: 640px) {
+  h1 { font-size: 38px; }
+  .hero, .cards, .quote { padding: 48px 6vw; }
+  .nav span:last-child { display: none; }
+  .row { flex-direction: column; }
+  .footer { flex-direction: column; gap: 8px; }
+}
+</style>
+</head>
+<body>
+<nav class="nav"><span><strong>ELEVATED</strong> ROAST</span><span><a href="#">ABOUT</a><a href="#">SOURCE</a><a href="#">BLOG</a></span></nav>
+<section class="hero"><h1>Hand-roasted, single-origin — not the supermarket blend.</h1><p>Every bag sourced from one farm in the highlands, roasted to order and shipped within 48 hours. No blends, no mystery beans.</p><a class="cta" href="#">Order your bag</a></section>
+<section class="folio"><div class="row"><div class="col"><h3>Sourced</h3><p>One farm, one harvest, one roast. We do not mix origins.</p></div><div class="col"><h3>Roasted</h3><p>At 800 degrees, for 18 minutes. The temperature and time are our recipe, not a marketing claim.</p></div><div class="col"><h3>Shipped</h3><p>Within 48 hours of roast. Every bag with a harvest date and a farm name.</p></div></div></section>
+<section class="cards"><div class="card"><h3>Harvest date</h3><p>Every bag carries its harvest date and its farm. You know where it came from before you pour it.</p></div><div class="card"><h3>Small batches</h3><p>Nothing is run in bulk. We roast in batches of 100 to 200 bags, so every bag gets the same attention.</p></div><div class="card"><h3>First pour, free</h3><p>Every bag comes with a free tasting pour. No subscription, no pressure — just coffee you can taste.</p></div></section>
+<section class="quote"><p>"The first pour tasted like the farm I read about. The second pour tasted like the region I never visited. I am now a regional coffee person."</p><p style="font-size: 15px;">— R. HALL, FIRST POUR, FREE</p></section>
+<footer class="footer"><span>ELEVATED ROAST</span><span>48-HOUR SHIP, SMALL BATCH</span><span>FREE TASTING POUR</span></footer>
+</body>
+</html>
