@@ -30,7 +30,7 @@ Palette control: palettes are steerable in the brief ("demanded palette: deep fo
 
 ## Honest limitations (measured, all in docs/design-lab/V4_REPORT.md)
 
-- Dark-theme pages can fail contrast in section body copy (hero contrast is learned; section-level is inconsistent) — root-caused to a 47-light/12-dark training-data imbalance; round-4 RAFT fix in progress
+- Dark-theme contrast: massively improved by round-4 RAFT (worst eval page 78% pass vs 48% before) but extreme-dark explicit briefs can still produce dark-on-dark section headings (best-of-3 retry hit 40% on the hardest case). Root cause investigated: NOT a data gap — RAFT training examples were already extreme-dark (luminance 14-24, matching failure cases). This is a 4B-capacity consistency limit at temp 0.7. Mitigation: use the quality-gated wrapper which detects and retries/rejects these at generation time
 - Occasional empty structural elements (bordered boxes with no content)
 - Amber/cream default palette bias when unspecified — steerable but present
 - Rubric scoring inflates vs. visual truth in both directions; rendered contrast + visual inspection is the evidence standard
