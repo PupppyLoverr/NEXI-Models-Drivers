@@ -13,7 +13,7 @@ import sys, re, asyncio, argparse
 from pathlib import Path
 
 V2_PROMPT = "Produce a design direction spec as JSON, then build the complete page implementing it.\n\nBRIEF: {brief}"
-DEFAULT_GGUF = "/home/ubuntu/models/juice_v4r3_ck300_q4km.gguf"
+DEFAULT_GGUF = "/home/ubuntu/models/juice_v4r4_ck300_q4km.gguf"
 
 import sys as _sys
 _sys.path.insert(0, str(Path(__file__).parent))
