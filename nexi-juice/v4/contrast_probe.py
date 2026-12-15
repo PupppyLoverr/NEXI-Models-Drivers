@@ -69,4 +69,5 @@ async def main():
         out[hp.split('/')[-1]] = await measure(hp)
     print(json.dumps(out, indent=1))
 
-asyncio.run(main())
+if __name__ == "__main__":
+    asyncio.run(main())
