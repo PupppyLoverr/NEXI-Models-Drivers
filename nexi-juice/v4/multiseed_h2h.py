@@ -30,7 +30,7 @@ def main():
             n, p = a.split("=", 1)
             models[n] = p
     outdir = [a for a in sys.argv[1:] if "=" not in a][0]
-    seeds = [int(s) for s in sys.argv[4:]] or [11001, 22002]
+    seeds = [int(a) for a in [a for a in sys.argv[1:] if "=" not in a][1:]] or [11001, 22002]
     OUT = Path(outdir); OUT.mkdir(exist_ok=True)
     done_file = OUT / "results.jsonl"
     done = set()
