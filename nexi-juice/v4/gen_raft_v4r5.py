@@ -70,7 +70,7 @@ async def main():
     gguf = sys.argv[1]
     out_path = __file__.rsplit("/", 1)[0] + "/teacher_pairs_v4r5_raft.jsonl"
     from llama_cpp import Llama
-    llm = Llama(model_path=gguf, n_ctx=8192, n_threads=7, verbose=False, seed=-1)
+    llm = Llama(model_path=gguf, n_ctx=8192, n_threads=int(os.environ.get("RAFT_THREADS", "7")), verbose=False, seed=-1)
     rows = []
     done = set()
     if os.path.exists(out_path):
