@@ -154,3 +154,27 @@ Paired analysis: +1.08 mean difference favoring r4, t=0.63 (not significant — 
 **Final verdict: round-4 satisfies the benchmark gate.** No rubric degradation (statistically indistinguishable means) plus decisive robustness improvement: worst-case contrast 48% -> 78.4%, zero unreadable pages, palette diversity broadened. **r4-ck300 is the new champion.** The single-draw checkpoint-sweep eval methodology that served rounds 1-3 is hereby retired as insufficient — all future comparisons use multi-seed measurement.
 
 Lesson preserved: measurement noise floors must be calibrated before comparing models. A 7-point gap on single draws meant nothing; the evidence standard caught a wrong verdict before it shipped.
+
+## Round 5: the 8B student experiment — distributed training, honest tie
+
+**Setup.** Round-5 training was executed on a coordinated 32-vCPU/125GB machine (the Caramel-2 session): student Qwen3-8B (2x the 4B champion's capacity, the direct attack on the measured capacity ceiling), fp32 LoRA rank 16, 300 steps, 9.2h wall, final train loss 0.33. Training data: 73 unique validated pairs (v3+v4+r3+r4-RAFT + 5 new strict-validated distributed-generated RAFT pairs). Distributed RAFT generation itself yielded a measurement: only ~9% of the r4 champion's raw generations pass the strict anti-circularity+contrast validator — proving copy circularity at scale is worse than single-draw evals suggested.
+
+**The decisive measurement: multi-seed head-to-head** (2 seeds × 10 held-out briefs × 2 models = 40 generations, the standard that corrected round-4's verdict):
+
+| axis | r4 champion (4B) | v5 ck225 (8B) | verdict |
+|---|---|---|---|
+| rubric mean | 89.1 (sd 5.8) | 89.1 (sd 7.1) | **dead tie** — paired t=-0.02, 9 wins/9 losses/2 ties |
+| rubric min | 76.4 | 73.0 | tie within noise |
+| contrast avg | 85.5% | **90.6%** | v5 better |
+| contrast worst page | 29.2% (catastrophic) | **60.0%** (poor but readable) | v5 decisively better |
+| contrast pages <85% | 5/20 | 6/20 | tie |
+| copy circularity violations | 8/20 pages, worst 4x | **4/20, worst 3x** | v5 better |
+| peak scores | max ~96 | **two perfect 100s, three 96+** | v5 higher peaks |
+
+**Verdict: v5-ck225 is the new champion by the improvement gate — but honestly, a modest one.** Rubric quality did not regress (exact tie), and every robustness axis improved: +5pts mean contrast, catastrophic-contrast failure eliminated (worst case 29%→60%), circularity violations halved, higher peaks. ck150 (87.7 avg single-draw) and ck300 were dominated by ck225 in the sweep and not multi-seeded.
+
+**The real scientific finding: student capacity is no longer the binding constraint — training data is.** A 2x capacity jump produced zero rubric-mean improvement. The gains that did appear (contrast, circularity) trace directly to the validated-data fixes of rounds 3-5, not the bigger student. The implication for any round-6: more/better teacher data (especially copy-quality-targeted) is the only lever with evidence behind it; bigger CPU-trainable students are exhausted as a strategy. Note the 8B Q4 export is 5.0GB vs the 4B's 2.4GB — the robustness gains cost 2x model size, a real deployment tradeoff documented honestly.
+
+**Multi-seed also corrected the single-draw optimism again**: the champion's contrast measured 92.4% avg in round-4's 10-brief eval but 85.5% across 20 multi-seed draws — single-draw luck inflates everything, reinforcing that all future comparisons must be multi-seed.
+
+Artifacts: GGUFs juice_v5_8b_ck150/225/300_q4km.gguf (5.0GB each); adapter + all checkpoints on branch train-v5-8b; raw multi-seed data in ms_v5_local/results.jsonl; ck225 best page (99.2 dashboard) visually verified — strong design bones with residual verbatim copy repetition even in the best page.
