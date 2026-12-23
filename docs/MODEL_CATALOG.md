@@ -90,3 +90,26 @@ agentic coding at release.
 NEXI-8 (WePocketModel-4B), NEXI-16 (Qwen3-VL-8B multimodal),
 NEXI-20 (Inkling role), NEXI-28 (Nemotron-3.5-Bolt-74B-A9B at NVIDIA's 24 GB
 2-bit build) — all picked in `docs/MASTER_PLAN.md`, none built.
+
+
+## Published Hugging Face repos (final state, Dec 23 2025)
+
+Design line (all CPU-local, GGUF Q4_K_M, Apache-2.0):
+- [nexiloopofficial/nexi-juice-v5-8b-GGUF](https://huggingface.co/nexiloopofficial/nexi-juice-v5-8b-GGUF) — flagship design model, Qwen3-8B, ck225 champion + ck150/ck300 sweep checkpoints
+- [nexiloopofficial/nexi-juice-v4-GGUF](https://huggingface.co/nexiloopofficial/nexi-juice-v4-GGUF) — 4B small-machine champion (v4r4-ck300), equal rubric quality at half size
+- [nexiloopofficial/nexi-juice-v3r2-GGUF](https://huggingface.co/nexiloopofficial/nexi-juice-v3r2-GGUF) — 2B extreme-low-end option
+- [nexiloopofficial/nexi-juice-v2-GGUF](https://huggingface.co/nexiloopofficial/nexi-juice-v2-GGUF) / [v1](https://huggingface.co/nexiloopofficial/nexi-juice-v1-GGUF) — early generations, historical
+
+Generalist/agentic text:
+- [nexi-4-v4-GGUF](https://huggingface.co/nexiloopofficial/nexi-4-v4-GGUF) (latest 4B; v2/v3 also public) — tool-calling small model
+- [nexi-8-GGUF](https://huggingface.co/nexiloopofficial/nexi-8-GGUF), [nexi-16-GGUF](https://huggingface.co/nexiloopofficial/nexi-16-GGUF), [nexi-35-GGUF](https://huggingface.co/nexiloopofficial/nexi-35-GGUF), [nexi-20-instruct-GGUF](https://huggingface.co/nexiloopofficial/nexi-20-instruct-GGUF) — upper tiers
+- [nexi-s1](https://huggingface.co/nexiloopofficial/nexi-s1) — typed decision scorer
+- [nexi-cua](https://huggingface.co/nexiloopofficial/nexi-cua) — computer-use agent driver + benchmarks
+- [nexi-inkling-2-mini-GGUF](https://huggingface.co/nexiloopofficial/nexi-inkling-2-mini-GGUF) — Inkling-2-Mini quant mirror + improvement kit reference
+
+Voice/media:
+- [NEXI-Caramel-2](https://huggingface.co/nexiloopofficial/NEXI-Caramel-2) — voice model, low-memory CPU mode
+- [NEXI-Caramel-Agent](https://huggingface.co/nexiloopofficial/NEXI-Caramel-Agent) — voice agent harness
+- [nexi-voice](https://huggingface.co/nexiloopofficial/nexi-voice), [nexi-image](https://huggingface.co/nexiloopofficial/nexi-image), [nexi-video](https://huggingface.co/nexiloopofficial/nexi-video) — media drivers + honest measurements
+
+Datasets: [nexi-inkling-traces](https://huggingface.co/datasets/nexiloopofficial/nexi-inkling-traces), [inkling-2-mini-improvement-kit](https://huggingface.co/datasets/nexiloopofficial/inkling-2-mini-improvement-kit)
