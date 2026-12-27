@@ -7,6 +7,27 @@ Goal: the best open local model in every modality we ship. Each model is named
 NEXI, trained or adapted on the latest open data and techniques, and published
 with measured — not claimed — benchmarks.
 
+
+## Flagship result — the Juice design line
+
+**[nexi-juice-v5-8b](https://huggingface.co/nexiloopofficial/nexi-juice-v5-8b-GGUF): a Qwen3-8B fine-tune that generates complete, self-contained designed web pages from one-line briefs — entirely on CPU.** Trained across five iterations of validated-data refinement; crowned by multi-seed statistical evaluation replicated on two independent machines.
+
+**[Live gallery → real unedited outputs in your browser](https://huggingface.co/spaces/nexiloopofficial/nexi-design-gallery)**
+
+| axis | v4r4 champion (4B, 2.5GB) | v5 ck225 (8B, 5GB) |
+|---|---|---|
+| design rubric mean (multi-seed) | 89.1 | 89.1 — exact tie |
+| rendered WCAG contrast | 85.5% | **90.6%** |
+| worst-page contrast | 29% | **60%** |
+| copy-loop violations | 8/20 pages | **4/20** |
+| vs untrained base | — | **89 vs 60 rubric, floor 73-80 vs 0.6, zero degenerate collapses** |
+
+Honest limitations documented and measured: copy circularity residual (the #1 weakness), rubric inflation ~5-8pts, and the key scientific finding — student capacity no longer binds quality, training data does. Full evidence: [docs/design-lab/V4_REPORT.md](docs/design-lab/V4_REPORT.md).
+
+## Published models
+
+All Apache-2.0 at [huggingface.co/nexiloopofficial](https://huggingface.co/nexiloopofficial) — design (juice v5/v4/v3r2), generalist text (nexi-4/8/16/20/35), voice (NEXI-Caramel-2 + agent), computer-use (nexi-cua, nexi-s1), media drivers (image/video/voice). Full index: [docs/MODEL_CATALOG.md](docs/MODEL_CATALOG.md).
+
 ## The ecosystem
 
 | Model | Job | RAM target |
