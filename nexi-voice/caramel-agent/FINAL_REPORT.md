@@ -17,6 +17,25 @@ inputs, the updated quality brain measured 2.605 s median first audio and
 2,305.2 MiB peak RSS (female), and 2.598 s and 2,314.3 MiB (male), on two
 Linux cores. The Windows figures below describe the earlier published revision.
 
+### GPU continuation checkpoint selection
+
+Both published best-016 ONNX voices remain unchanged. The continuation
+checkpoints were evaluated with the same 35 prompts, inference settings,
+and matching-teacher speaker cosine as the two-thread TTS comparison.
+
+| Voice / checkpoint | Combined WER | Matching-teacher cosine | Decision |
+|---|---:|---:|---|
+| Female best-016 (baseline) | 0.66% (2/301) | 0.9683 | Keep |
+| Female epoch 17 | 1.33% (4/301) | 0.9734 | Reject |
+| Female epoch 24 | 2.99% (9/301) | 0.9737 | Reject |
+| Male best-016 (baseline) | 1.00% (3/301) | 0.9586 | Keep |
+| Male epoch 18 | 4.65% (14/301) | 0.9588 | Reject |
+
+All three candidates worsened WER. Better validation loss or speaker
+similarity alone was not enough to replace either voice. The female
+continuation was stopped at the release deadline and the queued second male
+run was canceled; the completed male pilot is reported above.
+
 ## What happened
 
 The long delay was infrastructure, not a training crash. The exact Caramel-2 teacher is extremely slow on CPU, and male/female teacher-audio generation workers were repeatedly stopped when this Devin VM suspended. The male corpus therefore had to be recovered from partial audited output rather than completed in one continuous run.

@@ -1,0 +1,124 @@
+{
+  "candidates": [
+    {
+      "voice": "female",
+      "checkpoint": "candidate-017-0.43162.ckpt",
+      "baseline": {
+        "fixed": {
+          "edits": 0,
+          "words": 165,
+          "wer": 0.0
+        },
+        "hard": {
+          "edits": 2,
+          "words": 136,
+          "wer": 0.014705882352941176
+        },
+        "female_cosine": 0.9682522416114807,
+        "male_cosine": 0.6935686469078064
+      },
+      "candidate": {
+        "fixed": {
+          "edits": 2,
+          "words": 165,
+          "wer": 0.012121212121212121
+        },
+        "hard": {
+          "edits": 2,
+          "words": 136,
+          "wer": 0.014705882352941176
+        },
+        "female_cosine": 0.9734075665473938,
+        "male_cosine": 0.6927320957183838
+      },
+      "baseline_combined_wer": 0.006644518272425249,
+      "candidate_combined_wer": 0.013289036544850499,
+      "candidate_runtime": {
+        "voice": "pilot-female",
+        "rtf": 0.04450026971507954,
+        "rss_mib": 360.21484375
+      },
+      "adopted": false
+    },
+    {
+      "voice": "female",
+      "checkpoint": "candidate-024-0.42825.ckpt",
+      "baseline": {
+        "fixed": {
+          "edits": 0,
+          "words": 165,
+          "wer": 0.0
+        },
+        "hard": {
+          "edits": 2,
+          "words": 136,
+          "wer": 0.014705882352941176
+        },
+        "female_cosine": 0.9682522416114807,
+        "male_cosine": 0.6935686469078064
+      },
+      "candidate": {
+        "fixed": {
+          "edits": 1,
+          "words": 165,
+          "wer": 0.006060606060606061
+        },
+        "hard": {
+          "edits": 8,
+          "words": 136,
+          "wer": 0.058823529411764705
+        },
+        "female_cosine": 0.9736570715904236,
+        "male_cosine": 0.70805823802948
+      },
+      "baseline_combined_wer": 0.006644518272425249,
+      "candidate_combined_wer": 0.029900332225913623,
+      "candidate_runtime": {
+        "voice": "candidate-female",
+        "rtf": 0.04616971413754328,
+        "rss_mib": 356.48046875
+      },
+      "adopted": false
+    },
+    {
+      "voice": "male",
+      "checkpoint": "candidate-018-0.43374.ckpt",
+      "baseline": {
+        "fixed": {
+          "edits": 0,
+          "words": 165,
+          "wer": 0.0
+        },
+        "hard": {
+          "edits": 3,
+          "words": 136,
+          "wer": 0.022058823529411766
+        },
+        "female_cosine": 0.6566691398620605,
+        "male_cosine": 0.958594024181366
+      },
+      "candidate": {
+        "fixed": {
+          "edits": 6,
+          "words": 165,
+          "wer": 0.03636363636363636
+        },
+        "hard": {
+          "edits": 8,
+          "words": 136,
+          "wer": 0.058823529411764705
+        },
+        "female_cosine": 0.6937718391418457,
+        "male_cosine": 0.9588115215301514
+      },
+      "baseline_combined_wer": 0.009966777408637873,
+      "candidate_combined_wer": 0.046511627906976744,
+      "candidate_runtime": {
+        "voice": "pilot-male",
+        "rtf": 0.044778251277332246,
+        "rss_mib": 351.7265625
+      },
+      "adopted": false
+    }
+  ]
+}
