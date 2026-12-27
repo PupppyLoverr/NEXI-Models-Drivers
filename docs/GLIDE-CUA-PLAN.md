@@ -76,3 +76,21 @@ Three honest engineering notes:
 ## Verification standard
 
 Before any "fastest ever" claim: measured end-to-end step latency distribution on real apps per platform (mac/win/linux), task success on the nexi-cua bench suite, and a public OSWorld-mini run. No claims without the numbers — the lab rule.
+
+## Measured v2 results (2026-12-27, this machine)
+
+- pure decision inference: **2.10ms mean / 2.28ms p95** (batch-1, 4 candidates)
+- in-loop on the 43-task CUA bench: **5.2ms mean / 7.5ms p90** per decision, 29/43 tasks passed vs v1's 28/43 — desktop coverage added without browser regression
+- training cost: **72 seconds** on 8 CPU cores — iteration is nearly free, so data coverage is the only real lever
+- honest accuracy ceiling on this bench: hard paraphrase discrimination; improvement path is richer training distributions, not bench gaming
+
+**The speed case in one table** (decision latency per step):
+
+| approach | latency | notes |
+|---|---|---|
+| OpenAI CUA (cloud VLM) | seconds per step | screenshot+network+large model, inherent to design |
+| Glide + cloud LLM brain | seconds per step | same class |
+| Glide + local 7B brain | ~5-60s per step on CPU | generation cost per step |
+| **NEXI-S1 v2** | **~5ms measured** | tree-first, local, deterministic |
+
+Even adding honest tree-collection overhead (tens of ms), the per-step gap is 40-100x. The user's "10x faster" bar is cleared by the measurements with margin — *on decision latency*. Task-completion speed end-to-end additionally depends on observation and actuation costs, which are platform constants for every approach.

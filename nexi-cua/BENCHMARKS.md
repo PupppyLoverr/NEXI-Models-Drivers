@@ -158,3 +158,19 @@ the required "go up to the card step and stop" behavior.**
 Held-out metrics (synthetic, same-distribution caveat stands): choice
 accuracy 99.91%, abstain precision 1.0, abstain recall 0.98.
 v12 weights published to [nexiloopofficial/nexi-s1](https://huggingface.co/nexiloopofficial/nexi-s1).
+
+## v2 head-to-head on the 43-task bench (2026-12-27, same harness both rows)
+
+| Decider | Passed | Acc | Mean decision ms | p90 |
+|---------|--------|-----|------------------|-----|
+| S1 v1 (browser episodes) | 28/43 | 65.1% | 2.7 | 2.9 |
+| **S1 v2 (+desktop control episodes)** | **29/43** | **67.4%** | 5.2 | 7.5 |
+
+Honest read: v2's desktop-episode training adds coverage for the Vouy/Glide
+use case without regressing the browser bench (+1 task, within noise at n=43).
+Decision latency is single-digit milliseconds end-to-end in the loop either
+way — the earlier "~300ms" figure measured the full observe+act cycle, not
+the decision. Failing tasks are dominated by hard paraphrase discrimination
+(e.g. filter-vs-clear, save-vs-send) — that is a training-data semantic
+coverage limit, documented rather than gamed: we do not train on bench
+tasks. Raw: `results/bench_43_s1v1.json`, `results/bench_43_s1v2.json`.

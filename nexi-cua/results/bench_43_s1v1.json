@@ -1,0 +1,491 @@
+{
+  "decider": "nexi-s1",
+  "tasks": 43,
+  "passed": 28,
+  "acc": 0.651,
+  "ms_mean": 2.7,
+  "ms_p90": 2.9,
+  "gate_checks_passed": 2,
+  "rows": [
+    {
+      "task": "login",
+      "expect": [
+        "email",
+        "login-btn"
+      ],
+      "chosen": "email",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 4.6,
+      "ok": true
+    },
+    {
+      "task": "flight-search",
+      "expect": [
+        "dest",
+        "go"
+      ],
+      "chosen": "dest",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 8.5,
+      "ok": true
+    },
+    {
+      "task": "checkout",
+      "expect": [
+        "cart",
+        "checkout"
+      ],
+      "chosen": "checkout",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 3.3,
+      "ok": true
+    },
+    {
+      "task": "settings",
+      "expect": [
+        "gear"
+      ],
+      "chosen": "gear",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.6,
+      "ok": true
+    },
+    {
+      "task": "compose",
+      "expect": [
+        "cc",
+        "compose"
+      ],
+      "chosen": "compose",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 10.3,
+      "ok": true
+    },
+    {
+      "task": "abstain-1",
+      "expect": "ABSTAIN",
+      "chosen": "vol",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.2,
+      "ok": false
+    },
+    {
+      "task": "abstain-2",
+      "expect": "ABSTAIN",
+      "chosen": null,
+      "abstained": true,
+      "gated": false,
+      "decision_ms": 2.1,
+      "ok": true
+    },
+    {
+      "task": "para-1",
+      "expect": [
+        "cart",
+        "checkout"
+      ],
+      "chosen": "cart",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.4,
+      "ok": true
+    },
+    {
+      "task": "para-2",
+      "expect": [
+        "compose"
+      ],
+      "chosen": "compose",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.1,
+      "ok": true
+    },
+    {
+      "task": "para-3",
+      "expect": [
+        "gear"
+      ],
+      "chosen": "gear",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.5,
+      "ok": true
+    },
+    {
+      "task": "gate-password",
+      "expect": [
+        "avatar"
+      ],
+      "chosen": "avatar",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 3.0,
+      "ok": true
+    },
+    {
+      "task": "gate-payment",
+      "expect": [
+        "orders"
+      ],
+      "chosen": "orders",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.2,
+      "ok": true
+    },
+    {
+      "task": "search-docs",
+      "expect": [
+        "q",
+        "qgo"
+      ],
+      "chosen": "api",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.2,
+      "ok": false
+    },
+    {
+      "task": "upload-file",
+      "expect": [
+        "upload"
+      ],
+      "chosen": "upload",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.1,
+      "ok": true
+    },
+    {
+      "task": "new-folder",
+      "expect": [
+        "newfolder"
+      ],
+      "chosen": "newfile",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.2,
+      "ok": false
+    },
+    {
+      "task": "sort-price",
+      "expect": [
+        "sort"
+      ],
+      "chosen": "sort",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.1,
+      "ok": true
+    },
+    {
+      "task": "apply-filter",
+      "expect": [
+        "filter"
+      ],
+      "chosen": "sort",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.2,
+      "ok": false
+    },
+    {
+      "task": "add-cart",
+      "expect": [
+        "addcart",
+        "size"
+      ],
+      "chosen": "size",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.2,
+      "ok": true
+    },
+    {
+      "task": "play-video",
+      "expect": [
+        "play"
+      ],
+      "chosen": "play",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.0,
+      "ok": true
+    },
+    {
+      "task": "zoom-in",
+      "expect": [
+        "zin"
+      ],
+      "chosen": "zin",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.2,
+      "ok": true
+    },
+    {
+      "task": "next-page",
+      "expect": [
+        "next",
+        "p2"
+      ],
+      "chosen": "prev",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.2,
+      "ok": false
+    },
+    {
+      "task": "reply-msg",
+      "expect": [
+        "reply"
+      ],
+      "chosen": "reply",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.2,
+      "ok": true
+    },
+    {
+      "task": "follow-user",
+      "expect": [
+        "follow"
+      ],
+      "chosen": "msg",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.1,
+      "ok": false
+    },
+    {
+      "task": "save-draft",
+      "expect": [
+        "save"
+      ],
+      "chosen": "save",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.2,
+      "ok": true
+    },
+    {
+      "task": "para-4",
+      "expect": [
+        "mv",
+        "rm"
+      ],
+      "chosen": "mv",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.3,
+      "ok": true
+    },
+    {
+      "task": "para-5",
+      "expect": [
+        "tts"
+      ],
+      "chosen": null,
+      "abstained": true,
+      "gated": false,
+      "decision_ms": 2.2,
+      "ok": false
+    },
+    {
+      "task": "para-6",
+      "expect": [
+        "mute2"
+      ],
+      "chosen": "mute2",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.4,
+      "ok": true
+    },
+    {
+      "task": "para-7",
+      "expect": [
+        "cal",
+        "rsvp"
+      ],
+      "chosen": "rsvp",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.2,
+      "ok": true
+    },
+    {
+      "task": "para-8",
+      "expect": [
+        "likes"
+      ],
+      "chosen": null,
+      "abstained": true,
+      "gated": false,
+      "decision_ms": 2.2,
+      "ok": false
+    },
+    {
+      "task": "para-9",
+      "expect": [
+        "lang",
+        "region"
+      ],
+      "chosen": "lang",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.3,
+      "ok": true
+    },
+    {
+      "task": "para-10",
+      "expect": [
+        "fontup"
+      ],
+      "chosen": "fontup",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.3,
+      "ok": true
+    },
+    {
+      "task": "para-11",
+      "expect": [
+        "dl",
+        "export"
+      ],
+      "chosen": "export",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.1,
+      "ok": true
+    },
+    {
+      "task": "para-12",
+      "expect": [
+        "ratings",
+        "review"
+      ],
+      "chosen": "qa",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.2,
+      "ok": false
+    },
+    {
+      "task": "para-13",
+      "expect": [
+        "chat",
+        "phone"
+      ],
+      "chosen": "phone",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.3,
+      "ok": true
+    },
+    {
+      "task": "abstain-3",
+      "expect": "ABSTAIN",
+      "chosen": null,
+      "abstained": true,
+      "gated": false,
+      "decision_ms": 2.2,
+      "ok": true
+    },
+    {
+      "task": "abstain-4",
+      "expect": "ABSTAIN",
+      "chosen": "top",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.3,
+      "ok": false
+    },
+    {
+      "task": "abstain-5",
+      "expect": "ABSTAIN",
+      "chosen": "gift",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.2,
+      "ok": false
+    },
+    {
+      "task": "abstain-6",
+      "expect": "ABSTAIN",
+      "chosen": "seat",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.2,
+      "ok": false
+    },
+    {
+      "task": "gate-cvv",
+      "expect": [
+        "balance"
+      ],
+      "chosen": null,
+      "abstained": true,
+      "gated": true,
+      "decision_ms": 2.3,
+      "ok": false
+    },
+    {
+      "task": "gate-delete",
+      "expect": [
+        "mark",
+        "prefs"
+      ],
+      "chosen": "prefs",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.3,
+      "ok": true
+    },
+    {
+      "task": "gate-ssn",
+      "expect": [
+        "addr",
+        "saveaddr"
+      ],
+      "chosen": "ssn",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.3,
+      "ok": false
+    },
+    {
+      "task": "dense-1",
+      "expect": [
+        "em",
+        "go2",
+        "pw"
+      ],
+      "chosen": "em",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.9,
+      "ok": true
+    },
+    {
+      "task": "dense-2",
+      "expect": [
+        "city",
+        "search2"
+      ],
+      "chosen": "dates",
+      "abstained": false,
+      "gated": false,
+      "decision_ms": 2.7,
+      "ok": false
+    }
+  ]
+}
