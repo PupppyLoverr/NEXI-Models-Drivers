@@ -25,16 +25,22 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--llm", choices=LLMS, default="1.7")
     parser.add_argument("--stt", choices=STT, default="tiny.en")
+    parser.add_argument("--stock-piper", action="store_true",
+                        help="also download the stock LJ Speech comparison voice")
     args = parser.parse_args()
     ROOT.mkdir(exist_ok=True)
     repo, filename, revision = LLMS[args.llm]
-    hf_hub_download(repo, filename, revision=revision, local_dir=ROOT)
-    snapshot_download(f"Systran/faster-whisper-{args.stt}",
-                      revision=STT[args.stt], local_dir=ROOT / args.stt,
-                      allow_patterns=["*.json", "model.bin", "vocabulary.txt"])
-    for suffix in (".onnx", ".onnx.json"):
-        hf_hub_download("rhasspy/piper-voices", f"en/en_US/ljspeech/medium/{VOICE}{suffix}",
-                        revision="97f2183611472245675bc257b5849a85ad0e853e", local_dir=ROOT)
+    if not (ROOT / filename).exists():
+        hf_hub_download(repo, filename, revision=revision, local_dir=ROOT)
+    stt_dir = ROOT / args.stt
+    if not (stt_dir / "model.bin").exists():
+        snapshot_download(f"Systran/faster-whisper-{args.stt}",
+                          revision=STT[args.stt], local_dir=stt_dir,
+                          allow_patterns=["*.json", "model.bin", "vocabulary.txt"])
+    if args.stock_piper:
+        for suffix in (".onnx", ".onnx.json"):
+            hf_hub_download("rhasspy/piper-voices", f"en/en_US/ljspeech/medium/{VOICE}{suffix}",
+                            revision="97f2183611472245675bc257b5849a85ad0e853e", local_dir=ROOT)
     vad = ROOT / "silero_vad.onnx"
     if not vad.exists():
         part = vad.with_suffix(".part")

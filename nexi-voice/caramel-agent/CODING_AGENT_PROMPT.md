@@ -4,7 +4,7 @@ Copy the following prompt verbatim into a coding agent on the target Windows PC:
 
 > Download the complete Hugging Face model repository
 > `nexiloopofficial/NEXI-Caramel-Agent` into `$HOME\Caramel-Agent`, including
-> the `voices` directory and Git LFS files. Use Python 3.12 x64. Run
+> the `voices` and `models` directories and Git LFS files. Use Python 3.12 x64. Run
 > `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\setup_windows.ps1`
 > from that folder. Then run
 > `.venv\Scripts\python.exe .\agent.py --text "How are you?" --voice caramel-female --out .\replies`

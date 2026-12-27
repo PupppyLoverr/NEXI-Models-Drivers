@@ -116,7 +116,9 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\setup_windows.ps1
 .\.venv\Scripts\python.exe .\agent.py --voice caramel-female --llm fast
 ```
 
-The setup script downloads the Qwen3 1.7B quality brain by default. To install
+The repository includes the pinned default runtime models: the Qwen3 1.7B
+quality brain, tiny.en speech recognition, Silero VAD, and both Caramel voices.
+The setup script verifies those files without redownloading them. To install
 the lower-latency Qwen2.5 1.5B balanced brain or the 0.5B fast brain instead or
 additionally, run:
 
@@ -153,8 +155,8 @@ Useful non-microphone smoke tests:
 .venv/bin/python agent.py --voice caramel-female --llm quality
 ```
 
-The script uses `python3.12` and downloads the Qwen3 1.7B quality brain by
-default. Override them as `PYTHON=/path/to/python3.12 LLM=1.5 ./setup_posix.sh`
+The script uses `python3.12` and verifies the included Qwen3 1.7B quality
+brain by default. Override them as `PYTHON=/path/to/python3.12 LLM=1.5 ./setup_posix.sh`
 when needed.
 
 For the lower-latency balanced brain or smaller fast brain:
