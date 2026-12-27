@@ -1,0 +1,23 @@
+seed_everything: 697
+trainer:
+  accelerator: gpu
+  devices: 1
+  max_epochs: 2000
+  max_time: "00:01:20:00"
+  enable_progress_bar: false
+  default_root_dir: /home/ubuntu/caramel_train_female_aug/piper-finetune
+data:
+  voice_name: caramel-female-aug
+  csv_path: /home/ubuntu/caramel_train_female_aug/piper-finetune/corpus/metadata.csv
+  audio_dir: /home/ubuntu/caramel_train_female_aug/piper-finetune/corpus/wav
+  cache_dir: /home/ubuntu/caramel_train_female_aug/piper-finetune/cache
+  config_path: /home/ubuntu/caramel_train_female_aug/piper-finetune/voice.json
+  espeak_voice: en-us
+  num_workers: 2
+  batch_size: 4
+  validation_split: 0.1
+  num_test_examples: 5
+model:
+  sample_rate: 22050
+  mos_metric: none
+  warmstart_ckpt: /home/ubuntu/caramel_train_female_aug/warmstart.ckpt

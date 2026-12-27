@@ -1,0 +1,31 @@
+{
+  "selected": {
+    "voice": "best016",
+    "fixed_wer": 0.0,
+    "generalization_wer": 0.014705882352941176,
+    "combined_wer": 0.0063025210084033615,
+    "female_cosine": 0.9613834619522095,
+    "fixed_rtf": 0.052013530958553524,
+    "generalization_rtf": 0.0527404383689964
+  },
+  "candidates": [
+    {
+      "voice": "best016",
+      "fixed_wer": 0.0,
+      "generalization_wer": 0.014705882352941176,
+      "combined_wer": 0.0063025210084033615,
+      "female_cosine": 0.9613834619522095,
+      "fixed_rtf": 0.052013530958553524,
+      "generalization_rtf": 0.0527404383689964
+    },
+    {
+      "voice": "last",
+      "fixed_wer": 0.012121212121212121,
+      "generalization_wer": 0.08823529411764706,
+      "combined_wer": 0.0447415329768271,
+      "female_cosine": 0.9725695252418518,
+      "fixed_rtf": 0.04413476978277818,
+      "generalization_rtf": 0.04859191034101065
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "gender": "female",
+  "perfect": 1517,
+  "rejected_or_unaudited": 1178,
+  "seconds": 5070.24,
+  "eval_text_exclusions": 35,
+  "warmstart": "/home/ubuntu/caramel_distill/lj-med_1000.ckpt"
+}
