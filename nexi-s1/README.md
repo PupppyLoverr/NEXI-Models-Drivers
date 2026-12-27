@@ -22,6 +22,33 @@ Downstream on the 12-task CUA DOM bench (`nexi-cua/bench_cua.py`):
 S1 75% vs heuristic-overlap baseline 67% — S1 wins all 3 paraphrase tasks,
 its 3 misses are recorded in `nexi-cua/results/s1_bench.json`.
 
+## v2 (2026-12-27) — desktop-control expansion + measured latency
+
+v2 trains on v1's browser episodes plus 16 desktop-application control episodes
+(menus, dialogs, file pickers, tabs, scroll/zoom, rename/trash/print,
+undo/clipboard) — the Vouy/Glide desktop-agent use case — plus harder
+unserved-goal abstain rows. Same 1.14M-param architecture.
+
+Measured (this machine, held-out n=1350 disjoint seed):
+
+| Metric | v1 | v2 |
+|--------|-----|-----|
+| choice_accuracy | 1.0000 | 0.9972 |
+| abstain precision / recall | 1.0 / 1.0 | 1.0 / 1.0 |
+| ECE | 0.0232 | 0.0427 |
+| pure inference latency (batch=1) | — | **2.10ms mean, 2.28ms p95** |
+| train time (8 CPU cores) | ~33 min | **72 s** |
+
+The 2ms number is the model forward pass only — the honest end-to-end step
+budget adds AX-tree collection (tens of ms per platform) and actuation.
+Even so, per-step decisions leave the LLM entirely: vs a cloud vision-model
+computer-use loop (multi-second steps), tree-first local decisions are
+40-100x faster on decision latency. See `docs/GLIDE-CUA-PLAN.md` for the
+full analysis and integration plan.
+
+Files: `s1_v2.pt` weights, `s1/data_v2.py` training data generator,
+`s1/train_v2.py` training script (~72s on 8 CPU cores).
+
 ## Honest scope
 
 The training distribution is synthetic and separable — 100% held-out is a

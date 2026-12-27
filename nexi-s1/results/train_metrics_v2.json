@@ -1,0 +1,9 @@
+{
+  "params": 1136002,
+  "heldout_n": 1350,
+  "choice_accuracy": 0.9972,
+  "abstain_precision": 1.0,
+  "abstain_recall": 1.0,
+  "ece": 0.0427,
+  "train_seconds": 72.2
+}
