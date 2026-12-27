@@ -2,6 +2,10 @@
 
 `teacher-*` files are Caramel-2 teacher references; augmented male and female references use the validated fp16 fast path rather than bit-exact CPU inference. `student-*` files are the fast packaged imitations. `stock-female-*` is the unmodified Piper LJ Speech comparison. `*-hard.wav` files use the same harder generalization sentence across teacher, student, and stock voices. `agent-*-memory-*` files are two-turn memory demonstrations: the user says the project is called Solyra, then asks what it is called. `agent-*-reply-*` files are complete agent replies to WAV-input benchmark questions.
 
+The agent replies and memory demos use the quality brain on two Linux CPU
+cores, with spoken-text normalization enabled. Download or play each WAV
+individually; no archive is needed.
+
 - [agent-female-memory-name](demos/agent-female-memory-name.wav)
 - [agent-female-memory-recall](demos/agent-female-memory-recall.wav)
 - [agent-female-reply-0](demos/agent-female-reply-0.wav)

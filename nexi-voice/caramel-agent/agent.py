@@ -16,6 +16,7 @@ from threading import Event, Thread
 from time import perf_counter
 
 import numpy as np
+from num2words import num2words
 from scipy.signal import resample_poly
 
 from download_models import ROOT, VOICE
@@ -36,8 +37,68 @@ PROMPT = (
     "offer such as What would you like to discuss next? When asked to remember something, "
     "only acknowledge it briefly. No markdown or lists."
 )
-BOUNDARY = re.compile(r'[.!?]+(?:["”]+)?(?=\s|$)')
-FIRST_CLAUSE = re.compile(r'[,;:](?=\s|$)')
+ABBREVIATIONS = {"dr": "Doctor", "mr": "Mister", "mrs": "Missus", "ms": "Miz",
+                 "prof": "Professor", "etc": "et cetera", "e.g": "for example", "i.e": "that is"}
+ABBREVIATION = re.compile(r"\b(" + "|".join(map(re.escape, ABBREVIATIONS)) + r")\.", re.I)
+BOUNDARY = re.compile(
+    "".join(r"(?<!\b" + re.escape(word) + ")" for word in ABBREVIATIONS)
+    + r'[.!?]+(?:["”]+)?(?=\s)', re.I)
+FIRST_CLAUSE = re.compile(r'[,;:](?=\s)')
+NUMBER = r"(?:\d{1,3}(?:,\d{3})+|\d+)"
+SPOKEN_VALUE = re.compile(
+    rf"(?<![\w.])(?:"
+    rf"(?P<currency>[$£€])(?P<amount>{NUMBER})(?:\.(?P<cents>\d{{1,2}}))?(?!\d)"
+    rf"|(?P<hour>[01]?\d|2[0-3]):(?P<minute>[0-5]\d)(?:\s*(?P<meridiem>[ap]\.?m\.?)(?!\w))?"
+    rf"|(?P<ordinal>{NUMBER})(?:st|nd|rd|th)"
+    rf"|(?P<number>[+-]?{NUMBER})(?:\.(?P<decimal>\d+))?(?P<percent>%)?"
+    rf")(?!\w)", re.I)
+
+
+def normalize_speech(text):
+    def speak(value):
+        return num2words(int(value.replace(",", "")))
+
+    def replace(match):
+        if symbol := match["currency"]:
+            unit, fraction = {"$": ("dollar", "cent"), "£": ("pound", "penny"),
+                              "€": ("euro", "cent")}[symbol]
+            amount = int(match["amount"].replace(",", ""))
+            cents = int((match["cents"] or "").ljust(2, "0"))
+            result = []
+            if amount or not cents:
+                result.append(f"{num2words(amount)} {unit}{'' if amount == 1 else 's'}")
+            if cents:
+                plural = "pence" if symbol == "£" else fraction + "s"
+                result.append(f"{num2words(cents)} {fraction if cents == 1 else plural}")
+            return " and ".join(result)
+        if match["hour"] is not None:
+            minute = int(match["minute"])
+            result = speak(match["hour"])
+            if minute:
+                result += (" oh " if minute < 10 else " ") + num2words(minute)
+            if match["meridiem"]:
+                result += " " + " ".join(match["meridiem"].lower().replace(".", ""))
+            elif not minute:
+                result += " o'clock"
+            return result
+        if match["ordinal"]:
+            return num2words(int(match["ordinal"].replace(",", "")), to="ordinal")
+        number = match["number"]
+        sign = "minus " if number.startswith("-") else "plus " if number.startswith("+") else ""
+        result = sign + speak(number.lstrip("+-"))
+        if decimal := match["decimal"]:
+            result += " point " + " ".join(map(speak, decimal))
+        return result + (" percent" if match["percent"] else "")
+
+    text = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", text)
+    text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)
+    text = re.sub(r"(?:https?://|www\.)[^\s<>]+", lambda m: m[0][len(m[0].rstrip(".,!?;:")):], text, flags=re.I)
+    text = re.sub(r"(?m)^\s*(?:#{1,6}|[-+*]|>)\s+", "", text)
+    text = re.sub(r"[*_~\x60]", "", text)
+    text = re.sub(r"[\U0001F000-\U0001FAFF\u2600-\u27BF\u200d\ufe0f\u20e3]", "", text)
+    text = ABBREVIATION.sub(lambda m: ABBREVIATIONS[m[1].lower()], text)
+    text = " ".join(SPOKEN_VALUE.sub(replace, text).split())
+    return re.sub(r"\s+([.,!?;:])", r"\1", text)
 
 
 def resample(samples, rate):
@@ -265,6 +326,9 @@ class Agent:
             stream.close()
 
     def synthesize(self, sentence):
+        sentence = normalize_speech(sentence)
+        if not sentence or not any(char.isalnum() for char in sentence):
+            return
         for chunk in self.voice.synthesize(sentence):
             yield resample(chunk.audio_float_array, chunk.sample_rate)
 

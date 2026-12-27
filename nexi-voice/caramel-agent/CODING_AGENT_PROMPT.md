@@ -15,6 +15,7 @@ Copy the following prompt verbatim into a coding agent on the target Windows PC:
 > voice. Report any errors verbatim.
 
 For lower latency use `--llm balanced`; for the lowest memory use `--llm fast`.
-The default quality mode uses the Qwen3 1.7B brain and measured about 2.3 GiB
-RAM, 2.3 s median time to first audio on 2 Linux CPU cores, and 1.7 s on 3 cores.
+The default quality mode uses the Qwen3 1.7B brain. The updated build measured
+about 2.25 GiB process RSS and 2.6 s median time to first audio on 2 Linux CPU
+cores in WAV mode.
 Windows results can differ; report the measurements instead of assuming they match.

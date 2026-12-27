@@ -2,8 +2,9 @@ import os
 from pathlib import Path
 from threading import Event
 import unittest
+from unittest.mock import Mock
 
-from agent import BLOCK, ROOT, Conversation, Endpoint, Playback, Silero, blocks, resample, resolve_llm, resolve_voice, sentences, strip_thinking
+from agent import BLOCK, ROOT, Agent, Conversation, Endpoint, Playback, Silero, blocks, normalize_speech, resample, resolve_llm, resolve_voice, sentences, strip_thinking
 
 REPO = Path(__file__).resolve().parent
 import numpy as np
@@ -11,6 +12,33 @@ import soundfile as sf
 
 
 class AgentTests(unittest.TestCase):
+    def test_normalize_speech(self):
+        self.assertEqual(normalize_speech(
+            "## **Dr.** Reyes paid $1,204.05 on the 21st at 8:05 p.m., a 12.5% saving. "
+            "See [details](https://example.com) 😊."),
+            "Doctor Reyes paid one thousand, two hundred and four dollars and five cents on the "
+            "twenty-first at eight oh five p m, a twelve point five percent saving. See details.")
+        self.assertEqual(normalize_speech("£0.01, €2, -4 and 07:00."),
+                         "one penny, two euros, minus four and seven o'clock.")
+        self.assertEqual(normalize_speech("Check https://example.com/2."), "Check.")
+
+    def test_abbreviation_does_not_split_tts_chunk(self):
+        self.assertEqual(list(sentences(iter(["Ask Dr.", " Reyes. "]), Event())),
+                         ["Ask Dr. Reyes."])
+
+    def test_partial_spoken_values_do_not_split_tts_chunk(self):
+        tokens = ["At 8:", "05, ", "pay $12.", "50. ", "Thanks."]
+        self.assertEqual(list(sentences(iter(tokens), Event())),
+                         ["At 8:05,", "pay $12.50.", "Thanks."])
+
+    def test_normalizes_before_piper(self):
+        agent = Agent.__new__(Agent)
+        agent.voice = Mock()
+        agent.voice.synthesize.return_value = []
+        list(agent.synthesize("At **4:00**."))
+        list(agent.synthesize("https://example.com"))
+        agent.voice.synthesize.assert_called_once_with("At four o'clock.")
+
     def test_named_voice_and_llm_resolution(self):
         self.assertEqual(resolve_voice(Path("caramel-female")), REPO / "voices/caramel-female.onnx")
         self.assertEqual(resolve_voice(Path("caramel-male")), REPO / "voices/caramel-male.onnx")

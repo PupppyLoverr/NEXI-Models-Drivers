@@ -78,16 +78,47 @@ generalization set, the female student scored **1.47%** WER versus **4.41%** for
 stock Piper. The female augmented corpus excluded rows exactly matching these
 evaluation phrases.
 
-The selected male checkpoint is `best016`. On the separate 15-phrase generalization set its WER was **2.21%**. The male voice was also benchmarked end to end with the Qwen3 1.7B quality brain on 2 cores: peak RSS **2.25 GiB** and **2.58 s** median end-to-first-audio over three WAV turns.
+### Two-thread CPU TTS comparison
 
-Final end-to-end benchmarks with the Qwen3 1.7B quality brain on 2 cores: female peak RSS **2.25 GiB** and **2.36 s** median; male peak RSS **2.26 GiB** and **2.30 s** median, over three WAV turns each.
+Same 20 fixed and 15 harder phrases for each voice on a Linux Xeon Platinum
+8259CL. These figures are for TTS alone, not the full agent. Cosine uses the
+mean embedding over all 35 phrases; it is not directly comparable to the
+fixed-only cosine above.
+
+| Voice | Fixed WER | Hard WER | Combined WER | RTF | Peak RSS (MiB) | Teacher cosine (female / male) |
+|---|---:|---:|---:|---:|---:|---:|
+| Caramel female | 0.00% | 1.47% | 0.66% | 0.054 | 378 | 0.9683 / 0.6936 |
+| Caramel male | 0.00% | 2.21% | 1.00% | 0.059 | 369 | 0.6567 / 0.9586 |
+| Piper LJ Speech medium | 1.21% | 3.68% | 2.33% | 0.050 | 357 | 0.6292 / 0.5559 |
+| Kokoro-82M v1.0 (af_heart) | 0.61% | 0.74% | 0.66% | 0.430 | 3348 | 0.6405 / 0.6013 |
+| Kitten TTS Nano 0.1 (expr-voice-2-f) | 3.64% | 2.21% | 2.99% | 0.120 | 222 | 0.6343 / 0.5311 |
+
+Caramel female tied Kokoro on combined WER in this run, with about one ninth
+the synthesis-process RSS. These tests compare selected voices on a small
+English phrase set, not naturalness or a global ranking.
 
 ## Latency and memory
 
 Linux Xeon Platinum 8259CL, WAV-file input, tiny.en STT, two or three
-inference threads. These rows measure the shared runtime path; exact final voice quality-brain measurements are above. They are honest CPU
-measurements on this server, not measurements on a particular 2020–2022 Core
-i7 laptop.
+inference threads. These are server measurements, not tests on a physical
+2020–2022 Core i7 laptop.
+
+With speech normalization enabled, a separate three-turn Qwen3 1.7B WAV
+benchmark on two cores measured **2,305.2 MiB / 2.605 s** median first audio
+for the female voice and **2,314.3 MiB / 2.598 s** for the male voice.
+
+| Pinned logical CPUs | Voice with Qwen2.5 0.5B fast | Peak RSS | End-to-first-audio median (range) |
+|---|---|---:|---:|
+| 1 | Female | 929.9 MiB | 1.048 s (1.011–1.247 s) |
+| 1 | Male | 925.0 MiB | 1.041 s (0.978–1.237 s) |
+| 2 | Female | 927.9 MiB | 0.779 s (0.716–0.812 s) |
+| 2 | Male | 934.9 MiB | 0.728 s (0.700–0.816 s) |
+
+Each row has three WAV turns. On one inference thread, Piper alone ran at
+RTF 0.078 (female) and 0.082 (male). CPU affinity limits core count, not
+clock speed, memory bandwidth, or the instruction set; AVX-512 was not disabled.
+
+Earlier Linux benchmarks:
 
 | CPU cores | Brain | Peak RSS | End-to-first-audio |
 |---|---|---:|---:|
@@ -96,6 +127,10 @@ i7 laptop.
 | 3 | Qwen2.5 1.5B balanced | **2.11 GiB** | **0.99 s median** |
 | 2 | Qwen3 1.7B quality | **2.25 GiB** | **2.36 s median** |
 | 3 | Qwen3 1.7B quality | **2.26 GiB** | **1.72 s median** |
+
+Before Piper synthesis, the agent expands English numbers, ordinals,
+currency, percentages, times, and common abbreviations. It strips URLs,
+common Markdown formatting, and emoji from speech output.
 
 A Windows Server 2022 VM test of the same agent architecture passed setup and
 WAV inference with roughly 0.93 GiB working set and 0.61 s median

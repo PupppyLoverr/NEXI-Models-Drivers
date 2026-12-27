@@ -5,8 +5,17 @@
 - Repository: https://huggingface.co/nexiloopofficial/NEXI-Caramel-Agent
 - Use the repository's current head for the latest files. This report and the training/evaluation artifacts were first published in revision `d3863dd63fe0044b6e9908e88a54d8d5d831ee70`.
 - Code/model validation revision: `37eccf4617a0c3d3e94d6cb69a5d57a3f65a7286`
-- Later revisions only correct documentation and add this report plus training/evaluation artifacts; runtime code, voices, demos, tests, and setup files are identical to the validated revision.
-- Exact Linux download of the final head contained 50 files, real LFS voice binaries, and passed all 9 unit tests.
+- The original Linux release download contained 50 files, real LFS voice binaries, and passed all 9 unit tests. The follow-up changes below postdate that validation.
+
+## Follow-up: speech normalization and comparison
+
+The agent now expands common spoken forms such as currencies, times, and
+abbreviations and removes URLs, common Markdown, and emoji before TTS. See
+[the README](README.md#two-thread-cpu-tts-comparison) for the common-prompt
+comparison against stock Piper, Kokoro, and Kitten TTS. On the same three WAV
+inputs, the updated quality brain measured 2.605 s median first audio and
+2,305.2 MiB peak RSS (female), and 2.598 s and 2,314.3 MiB (male), on two
+Linux cores. The Windows figures below describe the earlier published revision.
 
 ## What happened
 
@@ -79,7 +88,8 @@ The final memory demonstration correctly recalls “Solyra” in both voices. Th
 
 ## Demos
 
-The release includes teacher, student, stock-voice, hard-sentence, agent-reply, and memory-recall WAVs. See `DEMOS.md` in the repository. A local zip of the final demo set accompanies this report as `caramel-demos-final.zip`.
+The release includes individual teacher, student, stock-voice, hard-sentence,
+agent-reply, and memory-recall WAVs. See [DEMOS.md](DEMOS.md); no ZIP is needed.
 
 ## Setup prompt for a coding agent
 

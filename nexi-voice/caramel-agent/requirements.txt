@@ -6,3 +6,4 @@ soundfile
 scipy
 psutil
 huggingface-hub
+num2words==0.5.14
