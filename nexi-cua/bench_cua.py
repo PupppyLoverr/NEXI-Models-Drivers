@@ -341,10 +341,11 @@ class ReplayActuator:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--weights", default=None)
+    ap.add_argument("--s2", action="store_true")
     ap.add_argument("--json", default=None)
     a = ap.parse_args()
 
-    dec = dec_mod.load_decider(a.weights)
+    dec = dec_mod.load_decider(a.weights, s2=getattr(a, "s2", False))
     rows, t_all = [], []
     for t in TASKS:
         act = ReplayActuator(t["page"])

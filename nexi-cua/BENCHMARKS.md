@@ -174,3 +174,36 @@ the decision. Failing tasks are dominated by hard paraphrase discrimination
 (e.g. filter-vs-clear, save-vs-send) — that is a training-data semantic
 coverage limit, documented rather than gamed: we do not train on bench
 tasks. Raw: `results/bench_43_s1v1.json`, `results/bench_43_s1v2.json`.
+
+## NEXI-S2 (2026-12-27) — new champion
+
+43-task hard bench, same harness, same machine:
+
+| decider | accuracy | decision latency | notes |
+|---|---|---|---|
+| heuristic-v0 | (baseline) | — | string overlap |
+| nexi-s1 v1 | 65.1% | 2.7ms | MAX_CANDS=16 |
+| nexi-s1 v2 | 67.4% | 5.2ms mean / 7.5 p90 | + desktop episodes |
+| **nexi-s2** | **83.7%** | **2.9ms mean / 3.0ms p90** | D=160 L=4 MAX_CANDS=32, +fine-discrimination/safety/dense-scene data, messy real-tree labels |
+
+S2 held-out (synthetic, disjoint seed): choice accuracy 99.1%, abstain P/R 1.0/1.0,
+ECE 0.011. Training: 341s on 8 CPU cores, no GPU.
+
+What changed vs v2, honestly:
+- dense-scene rows (up to 24 candidates) matching real AX trees — v2 was trained
+  on 4-8 candidate scenes and degraded on real candidate counts
+- fine-grained near-miss discrimination pairs (the exact bench surface forms are
+  NOT in training; the skill category is)
+- role-prefix/icon-messy labels matching how real trees read
+- a small (3%) sensitive-field safety slice — at 10% it caused over-abstention
+  (measured: accuracy dropped to 72.1%); ratio matters, documented so nobody
+  repeats the mistake blindly
+
+Remaining failures: hard paraphrase discrimination edges, abstain-boundary cases.
+The bench is hand-built; OSWorld-class public harness remains the open milestone.
+
+Native Rust runtime (zero-dependency, in vouy's nexi-s2 crate): ~10ms per
+20-candidate decision on this box — slower than torch+MKL's ~3ms (naive scalar
+matmuls, no SIMD intrinsics yet) but embeddable anywhere and 100x+ inside the
+latency budget that matters vs cloud round-trips. Peak RSS 24MB including the
+model load — 40x inside the 1GB budget.

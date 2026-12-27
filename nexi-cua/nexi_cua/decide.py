@@ -66,7 +66,38 @@ class S1Decider:
         return out
 
 
-def load_decider(weights: str | None = None):
+
+
+class S2Decider:
+    """Trained NEXI-S2 weights (D=160, 4 layers, MAX_CANDS=32, FNV hash)."""
+    name = "nexi-s2"
+
+    def __init__(self, weights: str, model_dir: str):
+        import sys
+        import torch
+        sys.path.insert(0, model_dir)
+        from model_s2 import S1  # noqa: E402
+        self._m = S1()
+        ckpt = torch.load(weights, map_location="cpu", weights_only=False)
+        self._m.load_state_dict(ckpt.get("weights", ckpt))
+        self._m.eval()
+
+    def decide(self, goal: str, cands: list[dict]) -> dict:
+        d = self._m.decide(goal, cands, abstain_thresh=0.8)
+        probs = d["probs"][:len(cands)]
+        ranking = sorted(range(len(cands)), key=lambda i: -probs[i])
+        out = {"choice": d["choice"], "score": max(probs, default=0.0),
+               "abstain_prob": d["abstain_prob"],
+               "abstained": d["abstained"], "ranking": ranking}
+        out["candidate"] = None if d["abstained"] or d["choice"] is None \
+            else cands[d["choice"]]
+        if not d["abstained"] and (d["choice"] is None or d["choice"] < 0):
+            out["abstained"] = True
+        return out
+
+def load_decider(weights: str | None = None, s2: bool = False):
     if weights and os.path.exists(weights):
+        if s2:
+            return S2Decider(weights, os.environ.get("S2_MODEL_DIR", "/home/ubuntu/s2"))
         return S1Decider(weights)
     return HeuristicDecider()
