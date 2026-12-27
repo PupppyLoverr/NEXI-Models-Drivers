@@ -113,3 +113,9 @@ Voice/media:
 - [nexi-voice](https://huggingface.co/nexiloopofficial/nexi-voice), [nexi-image](https://huggingface.co/nexiloopofficial/nexi-image), [nexi-video](https://huggingface.co/nexiloopofficial/nexi-video) — media drivers + honest measurements
 
 Datasets: [nexi-inkling-traces](https://huggingface.co/datasets/nexiloopofficial/nexi-inkling-traces), [inkling-2-mini-improvement-kit](https://huggingface.co/datasets/nexiloopofficial/inkling-2-mini-improvement-kit)
+
+## NEXI-S2 — computer-use decision model (2026-12-27)
+
+- HF: [nexiloopofficial/nexi-s2](https://huggingface.co/nexiloopofficial/nexi-s2) — weights, portable bin, full training/data/export reproduction chain
+- 1.9M-param option-attention decision scorer; 83.7% on the 43-task hard bench (vs 67.4% S1-v2), 2.9ms mean in-loop decisions, abstain P/R 1.0/1.0, ECE 0.011
+- zero-dependency Rust runtime lives in the vouy repo (`nexi-s2/` crate), parity-tested against the PyTorch reference; integrated as Glide's fast path
