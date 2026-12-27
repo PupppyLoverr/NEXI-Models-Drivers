@@ -3,9 +3,9 @@
 ## Final release
 
 - Repository: https://huggingface.co/nexiloopofficial/NEXI-Caramel-Agent
-- Final published revision: `f596c81f838f43411926624524478ebeabf4c070`
+- Use the repository's current head for the latest files. This report and the training/evaluation artifacts were first published in revision `d3863dd63fe0044b6e9908e88a54d8d5d831ee70`.
 - Code/model validation revision: `37eccf4617a0c3d3e94d6cb69a5d57a3f65a7286`
-- The final head differs from the validated revision only in `README.md` and `CODING_AGENT_PROMPT.md`; code, voices, demos, tests, and setup files are identical.
+- Later revisions only correct documentation and add this report plus training/evaluation artifacts; runtime code, voices, demos, tests, and setup files are identical to the validated revision.
 - Exact Linux download of the final head contained 50 files, real LFS voice binaries, and passed all 9 unit tests.
 
 ## What happened
