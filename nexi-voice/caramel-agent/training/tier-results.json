@@ -1,0 +1,123 @@
+{
+  "cpu": "Xeon Platinum 8259CL",
+  "inference_threads": 2,
+  "fixed_phrases": 20,
+  "hard_phrases": 15,
+  "voices": {
+    "caramel-female": {
+      "model": "Caramel female (Piper medium)",
+      "voice": "caramel-female",
+      "rtf": 0.054235146001080876,
+      "rss_mib": 378.4296875,
+      "fixed": {
+        "edits": 0,
+        "words": 165,
+        "wer": 0.0
+      },
+      "hard": {
+        "edits": 2,
+        "words": 136,
+        "wer": 0.014705882352941176
+      },
+      "female_cosine": 0.9682522416114807,
+      "male_cosine": 0.6935686469078064,
+      "combined": {
+        "edits": 2,
+        "words": 301,
+        "wer": 0.006644518272425249
+      }
+    },
+    "caramel-male": {
+      "model": "Caramel male (Piper medium)",
+      "voice": "caramel-male",
+      "rtf": 0.0590407988874796,
+      "rss_mib": 368.9140625,
+      "fixed": {
+        "edits": 0,
+        "words": 165,
+        "wer": 0.0
+      },
+      "hard": {
+        "edits": 3,
+        "words": 136,
+        "wer": 0.022058823529411766
+      },
+      "female_cosine": 0.6566691398620605,
+      "male_cosine": 0.958594024181366,
+      "combined": {
+        "edits": 3,
+        "words": 301,
+        "wer": 0.009966777408637873
+      }
+    },
+    "stock": {
+      "model": "Stock Piper en_US-ljspeech-medium",
+      "voice": "stock",
+      "rtf": 0.050236856654902635,
+      "rss_mib": 356.96484375,
+      "fixed": {
+        "edits": 2,
+        "words": 165,
+        "wer": 0.012121212121212121
+      },
+      "hard": {
+        "edits": 5,
+        "words": 136,
+        "wer": 0.03676470588235294
+      },
+      "female_cosine": 0.6291667819023132,
+      "male_cosine": 0.5559011101722717,
+      "combined": {
+        "edits": 7,
+        "words": 301,
+        "wer": 0.023255813953488372
+      }
+    },
+    "kokoro": {
+      "model": "Kokoro-82M v1.0 af_heart",
+      "voice": "kokoro",
+      "rtf": 0.43022307034125234,
+      "rss_mib": 3348.18359375,
+      "fixed": {
+        "edits": 1,
+        "words": 165,
+        "wer": 0.006060606060606061
+      },
+      "hard": {
+        "edits": 1,
+        "words": 136,
+        "wer": 0.007352941176470588
+      },
+      "female_cosine": 0.6405211091041565,
+      "male_cosine": 0.6012739539146423,
+      "combined": {
+        "edits": 2,
+        "words": 301,
+        "wer": 0.006644518272425249
+      }
+    },
+    "kitten": {
+      "model": "Kitten TTS Nano 0.1 expr-voice-2-f",
+      "voice": "kitten",
+      "rtf": 0.120282830488957,
+      "rss_mib": 222.33203125,
+      "fixed": {
+        "edits": 6,
+        "words": 165,
+        "wer": 0.03636363636363636
+      },
+      "hard": {
+        "edits": 3,
+        "words": 136,
+        "wer": 0.022058823529411766
+      },
+      "female_cosine": 0.634315550327301,
+      "male_cosine": 0.5310626029968262,
+      "combined": {
+        "edits": 9,
+        "words": 301,
+        "wer": 0.029900332225913623
+      }
+    }
+  }
+}

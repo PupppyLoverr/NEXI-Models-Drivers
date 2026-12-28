@@ -4,6 +4,38 @@ All numbers measured on this machine: 8 vCPU, 31 GB RAM, CPU only (no GPU).
 Fresh-process peak RSS via `common.bench.measure` (50 ms sampling).
 Raw JSON in `nexi-voice/results/`.
 
+## Caramel Agent — dual-voice realtime voice companion (measured 2026-12-26)
+
+Complete package in [`caramel-agent/`](caramel-agent/) and published at
+`nexiloopofficial/NEXI-Caramel-Agent` revision `d3863dd63fe0044b6e9908e88a54d8d5d831ee70`.
+These are fast Piper student imitations of Caramel-2, not the exact teacher model.
+
+Automatic voice evaluation used faster-whisper `base.en` and Resemblyzer speaker
+cosine; WER is not a human MOS score.
+
+| Voice | Fixed WER (n=20) | Harder WER (n=15) | Speaker cosine | TTS RTF |
+|---|---:|---:|---:|---:|
+| `caramel-female` | 0.00% | 1.47% | 0.9614 | 0.052 |
+| `caramel-male` | 0.00% | 2.21% | 0.9741 | 0.073 |
+
+End-to-end WAV-input agent measurements use faster-whisper `tiny.en`, Qwen3-1.7B
+quality brain, and Piper output. Windows validation was a Windows Server 2022 VM
+(Xeon Platinum 8559C, 8 logical CPUs, 32 GiB RAM, Python 3.12.10 x64), 3 threads,
+6 turns per voice; Linux used a Xeon Platinum 8259CL machine.
+
+| Machine | Voice | Peak memory | Median end-of-speech → first audio |
+|---|---|---:|---:|
+| Windows VM | female | 2,263.5 MiB working set | 1.702 s |
+| Windows VM | male | 2,258.0 MiB working set | 1.736 s |
+| Linux, 2 cores | female | 2.25 GiB RSS | 2.36 s |
+| Linux, 2 cores | male | 2.26 GiB RSS | 2.30 s |
+| Linux, 3 cores | female | 2.26 GiB RSS | 1.72 s |
+
+Windows exact-revision validation passed setup, 9/9 unit tests, LFS hash checks,
+and non-silent smoke/benchmark audio. Remaining gaps: no physical 2020–2022
+Core i7 measurement, no live microphone test on a user machine, no acoustic echo
+cancellation, and no human blind listening/MOS evaluation.
+
 ## TTS — Kyutai Pocket TTS 4.0.1 (`pocket-tts` pip package)
 
 Text under test: 2-sentence call greeting (~130 chars), voice `alba`, 24 kHz

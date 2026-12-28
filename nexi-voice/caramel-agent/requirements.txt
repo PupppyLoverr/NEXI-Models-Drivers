@@ -1,0 +1,9 @@
+llama-cpp-python==0.3.38
+faster-whisper==1.2.1
+piper-tts==1.9.2
+sounddevice==0.5.3
+soundfile
+scipy
+psutil
+huggingface-hub
+num2words==0.5.14
